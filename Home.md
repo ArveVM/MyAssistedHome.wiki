@@ -15,7 +15,6 @@
 |[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
 |[[4-Functionality]] |About added functionality required to produce Solutions|
 |[[5-General-info]] |Yeah, some blabla|
-
 |||
 |||
 |[[9-Disclaimer]] |Because everyone has one ;)|
