@@ -1,0 +1,141 @@
+
+Inspiration/idea from ThomasH
+
+in addition to what is specified below,, I've also added the ha-catt-fix, see integrations/HACS-frontend
+
+slett catt:   root@unraid1:/config# pip uninstall catt  
+
+
+
+---
+Current test in packages:
+
+```ruby
+# https://community.home-assistant.io/t/google-nest-hub-as-dashboard-with-dashcast-add-on/460217
+# Mark that the auth_provider MUST be registered in configuration.yaml, and not included via packages :)
+
+
+
+shell_command:
+  # cast_living_room_display: "catt -d 'Living Room' cast_site 'http://192.168.1.x:8123/lovelace/0'"
+  hallway_nest_hub_cast1: "catt -d 'Hallway Nest Hub' cast_site 'http://192.168.2.141:8129/nest-hub/nest_hub'"
+
+input_boolean:
+  hallway_nest_hub_recast:
+    name: Hallway Nest Hub recast
+    icon: mdi:magic-staff
+
+
+script:
+  hallway_nest_hub:
+    alias: Hallway Nest Hub
+    sequence:
+      - choose:
+          - conditions:
+              - condition: template
+                value_template: "{{ state_attr('media_player.hallway_nest_hub', 'app_name') != 'DashCast' }}"
+              - condition: state
+                entity_id: input_boolean.hallway_nest_hub_recast
+                state: "on"
+            sequence:
+              - service: media_player.volume_set
+                data:
+                  volume_level: 0
+                target:
+                  entity_id: media_player.hallway_nest_hub
+              - service: shell_command.hallway_nest_hub_cast1
+              # - service: dash_cast.load_url
+              #   data:
+              #     entity_id: media_player.hallway_nest_hub
+              #     url: http://192.168.2.141:8129/nest-hub/nest_hub      # This URL should be viewable from 
+              #     force: true
+
+
+
+automation:
+  - id: 2a778068-6620-4ae7-8a29-ed7097509333
+    alias: "_Hallway nest hub recast"
+    description: ""
+    trigger:
+      - platform: template
+        value_template: "{{ state_attr('media_player.hallway_nest_hub', 'app_name') != 'DashCast' }}"
+    condition: 
+      - condition: state
+        entity_id: input_boolean.hallway_nest_hub_recast
+        state: "on"
+    action:
+      - service: script.hallway_nest_hub  # The script above
+        data: {}
+    mode: single
+
+```
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+cast nest hub  192.168.20.23
+
+
+guide used:  https://www.welcometothefuture.one/videos/catt-and-home-assistant
+
+testing on HA-core-test,, just using terminal from Core/docker
+
+pip3 install catt:
+
+<img width="739" alt="image" src="https://user-images.githubusercontent.com/96014323/218704974-f00bde59-a2a7-4679-8e4b-9afb562d0aa4.png">
+
+
+
+
+Add user
+
+
+https://community.home-assistant.io/t/using-catt/130332/578
+
+config;
+https://community.home-assistant.io/t/using-catt/130332/127
+
+
+
+display language:
+
+https://community.home-assistant.io/t/set-regional-locale-settings-when-casting-to-google-nest-hub/475019
+
+
+cast sh
+
+https://community.home-assistant.io/t/automatically-cast-home-assistant-to-nest-hub/132792/41
+
+
+catt-guide:
+https://vninja.net/2022/01/05/homeassistant-google-nest-hub-2nd-gen/
+
+
+
+auth_providers:
+https://www.home-assistant.io/docs/authentication/providers/
+
+
+
+bug-report:
+https://github.com/home-assistant/home-assistant.io/pull/26268?fbclid=IwAR3bdgx6O76Jwws-OqdoMXNJ5Ce_WTQc_UH4Z6DuMQkvsJJOxk61rZ6lSWA
+
+
+Dash-Cast integration (HACS):
+https://github.com/AlexxIT/DashCast
+
+
