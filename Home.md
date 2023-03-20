@@ -1,4 +1,4 @@
-# Home Assistant config
+# My Assisted Home; Home Assistant config, self-hosting and other stuff
 
 - This repo contains (part of) the working Home Assistant configuration for our home. It's clearly under development :)
 - Below you find an overview of the the configuration, and below that devices currently being used, links to blog/video posts, and other HA enthusists that provided inspiration and configs to help build this config. 
@@ -15,6 +15,8 @@
 |[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
 |[[4-Functionality]] |About added functionality required to produce Solutions|
 |[[5-General-info]] |Yeah, some blabla|
+
+|||
 |||
 |[[9-Disclaimer]] |Because everyone has one ;)|
 <br />
