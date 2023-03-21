@@ -27,9 +27,9 @@ Only those with some level of config or interest for myself/others are documente
 ### Those with YAML-config and/or documentation:
 |Name/link   |My Implementation | Why  |
 |------------|---------------|------|
-|[Deafult Config](https://www.home-assistant.io/integrations/default_config/) | [default_config.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/default_config.yaml)| Adding/tweeeking default HA-functionality,, ,se yaml-file for config/comments |
+|[Deafult Config](https://www.home-assistant.io/integrations/default_config/) | [default_config.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/default_config.yaml)| Adding/tweeeking default HA-functionality,, ,se yaml-file for config/comments |
 |[Template](https://www.home-assistant.io/integrations/template/)|All over| Create sensors based upon all sorts of other sensor-data/entities <br /> [Advanced Templating](https://www.home-assistant.io/integrations/template/) - is also used directly in triggers/states in automations/script/dashboards etc |
-|[Dashboard/Lovelace](https://www.home-assistant.io/dashboards) <br /> [Combine GUI and YAML-dashboards](https://www.home-assistant.io/dashboards/dashboards)|[lovelace.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/lovelace.yaml)| Enable both GUI and YAML-dashboard |
+|[Dashboard/Lovelace](https://www.home-assistant.io/dashboards) <br /> [Combine GUI and YAML-dashboards](https://www.home-assistant.io/dashboards/dashboards)|[lovelace.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/lovelace.yaml)| Enable both GUI and YAML-dashboard |
 |||
 |[Bluetooth](https://www.home-assistant.io/integrations/bluetooth) |[[Int-Bluetooth]]|Enable Bluetoot-functionality for other integrations|
 |[Inkbird](https://www.home-assistant.io/integrations/inkbird) |[[Int-Inkbird]]|Temp sensors for fridge/freezers and bbq|
@@ -71,7 +71,7 @@ Only those with some level of config or interest for myself/others are documente
 - Mobile App
 - Mosquitto broker (MQTT)   (note that Mosquitto is both an add-on and an integration :))
 - Netatmo
-- [Shelly](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/shelly.md) - Sun
+- [Shelly](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/shelly.md) - Sun
 - Uptime
 - WLED
 <br />
@@ -96,7 +96,7 @@ Doc-requ:
 |Name/link   |My Implementation | Why  |
 |------------|---------------|------|
 |[PriceAnalyzer](https://github.com/erlendsellie/priceanalyzer)|[[IntHACS-PriceAnalyzer]]|Nordpool-spot prices with a bunch of analytical input. <br /> Including blueprints etc for easy adoptation|
-|[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/powercalc.yaml)|Add power-sensors and power-aggregation|
+|[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/powercalc.yaml)|Add power-sensors and power-aggregation|
 |||
 
 
@@ -106,7 +106,7 @@ Doc-requ:
 
 
 
-- [EnergyScore](https://github.com/knudsvik/EnergyScore) - Some wodo-calculation of how well we manage to utilize cheapest hours - [PwrCtrl_EnergyScore.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/pwrctrl/pwrctrl_energyscore.yaml)
+- [EnergyScore](https://github.com/knudsvik/EnergyScore) - Some wodo-calculation of how well we manage to utilize cheapest hours - [PwrCtrl_EnergyScore.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/solutions/pwrctrl/pwrctrl_energyscore.yaml)
 - [Easee EV Charger](https://github.com/fondberg/easee_hass)
 - [Volkswagenn We Connect ID](https://github.com/mitch-dc/volkswagen_we_connect_id)
 - [Monitor Docker](https://github.com/ualex73/monitor_docker)
