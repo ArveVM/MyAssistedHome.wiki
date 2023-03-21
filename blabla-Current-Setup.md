@@ -2,7 +2,7 @@
 
 ### HA-hardware:
 - Dell optiplex 9020 SFF, i5-4590, 16GB ram -> unRaid
-- ConbeeII zigbee-stick - HA-addon
+- ~~ConbeeII zigbee-stick - HA-addon~~
 - Sonoff3p - unRaid-docker
 
 ### User-Devices:
@@ -11,6 +11,7 @@
 
 ### Networking:
 - Ubiquiti UniFi Dream Machine Pro
+- Ubiquiti UniFi Switch Lite 8 PoE
 - Ubiquiti UniFi USW Flex Mini
 - Ubiquiti UniFi 6 Lite
 - HP switch
