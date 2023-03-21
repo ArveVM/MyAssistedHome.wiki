@@ -41,11 +41,10 @@ Only those with some level of config or interest for myself/others are documente
 |[Notifications for Android TV](https://www.home-assistant.io/integrations/nfandroidtv)|[[Int-Notify-AndroidTV]] | Pass messages to GoogleTV |
 |||
 |Logger|[logger.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/logger.yaml) | Define log-level for HA and specific components|
+|[System Monitor](https://www.home-assistant.io/integrations/systemmonitor)| [system_monitor.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/system_monitor.yaml)| HA-internal measurement, cpu-use, disk free, memory usage|
 |Glances|add integration, no username/pwd|Metrics/KPI's from unRaid server|
 |[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
 - Google Assistant
-
-- system_monitor
 - tts
 - Homeassistant
 - Http
