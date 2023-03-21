@@ -44,12 +44,13 @@ Only those with some level of config or interest for myself/others are documente
 |[System Monitor](https://www.home-assistant.io/integrations/systemmonitor)| [system_monitor.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/system_monitor.yaml)| HA-internal measurement, cpu-use, disk free, memory usage|
 |Glances|add integration, no username/pwd|Metrics/KPI's from unRaid server|
 |[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
+|[tts](https://www.home-assistant.io/integrations/tts)|[tts.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/tts.yaml)| enable text to speeach on google-mini's|
+|[Time & Date](https://www.home-assistant.io/integrations/time_date)| [time_and_date.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/time_and_date.yaml)| Add "normal dates" to HA|
+|[Times of the day](https://www.home-assistant.io/integrations/tod/)|[times_of_the_day.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/times_of_the_day.yaml)| Add "time-definition-booleans" to HA|
+
 - Google Assistant
-- tts
 - Homeassistant
 - Http
-- Monitor_docker
-- Time_And_date
 - Times of the day
 <br />
 <br />
@@ -60,7 +61,6 @@ Only those with some level of config or interest for myself/others are documente
 
 - [AdGuard](https://www.home-assistant.io/integrations/adguard/) Integration to AdGuard docker in unRaid - see Adguard-solution for my usage
 
-- BTHome - get sensor-data from BThome s
 - ESPHome
 - Google Calendar
 - Google Cast
@@ -68,7 +68,6 @@ Only those with some level of config or interest for myself/others are documente
 - Mobile App
 - Mosquitto broker (MQTT)   (note that Mosquitto is both an add-on and an integration :))
 - Netatmo
-- [Shelly](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/shelly.md) 
 - Sun
 - Uptime
 - WLED
@@ -97,18 +96,13 @@ Doc-requ:
 |[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/powercalc.yaml)|Add power-sensors and power-aggregation|
 |[Lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) || enable passing of variables to cards (among othther brilliant functionality)|
 |||
-
+|[Monitor Docker](https://github.com/ualex73/monitor_docker)|[monitor_docker.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/monitor_docker.yaml)| Present status of a few unRaid-dockers in HA|
 
 - [Browser_mod2](https://github.com/thomasloven/hass-browser_mod) used "everywhere" for pop-up functionality 
-
 - [Frigate](https://github.com/blakeblackshear/frigate-hass-integration)
-
-
-
 - [EnergyScore](https://github.com/knudsvik/EnergyScore) - Some wodo-calculation of how well we manage to utilize cheapest hours - [PwrCtrl_EnergyScore.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/solutions/pwrctrl/pwrctrl_energyscore.yaml)
 - [Easee EV Charger](https://github.com/fondberg/easee_hass)
 - [Volkswagenn We Connect ID](https://github.com/mitch-dc/volkswagen_we_connect_id)
-- [Monitor Docker](https://github.com/ualex73/monitor_docker)
 - [start_time](https://github.com/AlexxIT/StartTime) - used in HAstats-integrations (to count number of integrations loaded, and present their startup-times
 - [OpenPlantbook](https://github.com/Olen/home-assistant-openplantbook) - Let Plant get data from openplantbook, input to thresholds
 - [Home Assistant Plant](https://github.com/Olen/homeassistant-plant) -  Create devices of plants, get data from openplantbook, create thresholds, present in card
