@@ -62,16 +62,14 @@ Only those with some level of config or interest for myself/others are documente
 
 - BTHome - get sensor-data from BThome s
 - ESPHome
-
 - Google Calendar
 - Google Cast
-- Supervisor
-- Logitec Harmony Hub
 - Meterologisk institutt
 - Mobile App
 - Mosquitto broker (MQTT)   (note that Mosquitto is both an add-on and an integration :))
 - Netatmo
-- [Shelly](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/shelly.md) - Sun
+- [Shelly](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/shelly.md) 
+- Sun
 - Uptime
 - WLED
 <br />
