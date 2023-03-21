@@ -3,10 +3,16 @@
 [[Home]]  
 [[Mentors-and-Inspirators]]  
 
-[[1-Configuration]]  
-[[2-Presentation]]  
-[[3-Solutions]]  
-[[4-Functionality]]  
+HomeAssistant:
+- [[1-Configuration]]  
+- [[2-Presentation]]  
+- [[3-Solutions]]  
+- [[4-Functionality]]
+
+
+Self-hosting:
+- insert about server/storage/virtualization
+- insert about network
 
 [[8-General-info]]
 
