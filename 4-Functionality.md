@@ -43,7 +43,6 @@ Only those with some level of config or interest for myself/others are documente
 |Glances|add integration, no username/pwd|Metrics/KPI's from unRaid server|
 |[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
 - Google Assistant
-- Logger
 - Recorder
 - system_monitor
 - tts
@@ -98,11 +97,12 @@ Doc-requ:
 |------------|---------------|------|
 |[PriceAnalyzer](https://github.com/erlendsellie/priceanalyzer)|[[IntHACS-PriceAnalyzer]]|Nordpool-spot prices with a bunch of analytical input. <br /> Including blueprints etc for easy adoptation|
 |[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/powercalc.yaml)|Add power-sensors and power-aggregation|
+|[Lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) || enable passing of variables to cards (among othther brilliant functionality)|
 |||
 
 
 - [Browser_mod2](https://github.com/thomasloven/hass-browser_mod) used "everywhere" for pop-up functionality 
-- [Lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) - enable passing of variables to cards (among othther brilliant functionality)
+
 - [Frigate](https://github.com/blakeblackshear/frigate-hass-integration)
 
 
@@ -116,7 +116,7 @@ Doc-requ:
 - [Home Assistant Plant](https://github.com/Olen/homeassistant-plant) -  Create devices of plants, get data from openplantbook, create thresholds, present in card
 - [Team Tracker](https://github.com/vasqued2/ha-teamtracker)
 - [Norwegian Tide](https://github.com/tmjo/ha-norwegiantide)
-
+- [Nordpool](https://github.com/custom-components/nordpool)
 **Huge thanks to the creators of those integrations!!**
 
 ---
