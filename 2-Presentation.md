@@ -37,8 +37,8 @@ By using YAML-dashboard it opens up a few more tools one can use:
    - HA-integration: Lovelace
  
 #### My implementation:
-   - [Dashboard-folder](https://github.com/ArveVM/HomeAssistantConfig4/tree/master/avm_yaml/dashboard)
-   - [lovelace.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/lovelace.yaml)
+   - [Dashboard-folder](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard)
+   - [lovelace.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/lovelace.yaml)
      - adding YAML-config in addition to GUI to my setup
 
  ---
@@ -60,8 +60,8 @@ By using YAML-dashboard it opens up a few more tools one can use:
    - YAML-dashboard enabled (see above)
  
 #### My implementation:
-   - use "!include" to map/reuse views; [mob_dashboard.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
-   - use "!include" to map/reuse cards; [home_mob_view.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/dashboard/views/home_mob_view.yaml) - adding multiple area-cards in one view 
+   - use "!include" to map/reuse views; [mob_dashboard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
+   - use "!include" to map/reuse cards; [home_mob_view.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/views/home_mob_view.yaml) - adding multiple area-cards in one view 
  --- 
 <br />
 <br />
@@ -89,7 +89,7 @@ By using YAML-dashboard it opens up a few more tools one can use:
  
 #### My implementation:
 
-   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
+   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
    - node_anchor to re-use code
 
  --- 
@@ -116,7 +116,7 @@ By using YAML-dashboard it opens up a few more tools one can use:
    - HACS; tabbed-card
  
 #### My implementation:
-   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
+   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
    - node_anchor to re-use code
    - area-cards, one card pr area with colored chips for status of most important stuff. 
     - Then drilldown with popups
