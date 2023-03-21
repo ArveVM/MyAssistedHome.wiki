@@ -39,6 +39,7 @@ Only those with some level of config or interest for myself/others are documente
 |[Logitech Harmony Hub](https://www.home-assistant.io/integrations/harmony)|[[Int-Logitech-Harmony-Hub]] | Hub for remote-control |
 |[Notifications for Android TV](https://www.home-assistant.io/integrations/nfandroidtv)|[[Int-Notify-AndroidTV]] | Pass messages to GoogleTV |
 |||
+|Logger|[logger.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/logger.yaml) | Define log-level for HA and specific components|
 |Glances|add integration, no username/pwd|Metrics/KPI's from unRaid server|
 |[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
 - Google Assistant
