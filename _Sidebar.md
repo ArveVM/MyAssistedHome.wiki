@@ -8,6 +8,6 @@
 [[3-Solutions]]  
 [[4-Functionality]]  
 
-[[5-General-info]]
+[[8-General-info]]
 
 [[9-Disclaimer]]
