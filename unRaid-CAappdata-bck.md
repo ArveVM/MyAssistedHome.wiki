@@ -1,3 +1,7 @@
+Backup of docker-appdata-folders
+stop selected dockers at 03:07 and copy appdata-folders to Array
+then start dockers
+
 
 
 
