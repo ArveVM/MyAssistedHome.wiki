@@ -12,6 +12,7 @@ HomeAssistant:
 
 Self-hosting:
 - insert about server/storage/virtualization
+- and restore/Backup
 - insert about network
 
 [[8-General-info]]
