@@ -2,12 +2,36 @@ Restore-Bck#
 
 Creating backups to be able to restore. Different types of backup for different requirements for restore
 
-# Disaster Recovery:
-In case of hardware failure, a local copy of data/config/setup is required
-just now, the plan is an usb-drive attached to server with rsync job with the most nessesary 
-guess 7days of nightly backup is.
-In case of site-failure (fire etc) it also need offsite sync.
+# Staging - "preparation"
+00:00 HA-backup-job,, create database-consistant tar-file with config and db each night
 
+03:37 unraid CA Appdata Backup:
+
+<details><summary>Click me</summary>
+
+  ### Functionality required:
+  1. HACS browser mod - for popup-functionality
+  4. Dashboard:
+    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card    
+</details>
+
+# Local Disaster Recovery (local_dr):
+In case of hardware failure, a local copy of data/config/setup is required for setup of new server.
+Just now, the plan is an usb-drive attached to server with rsync job with the most nessesary 
+guess 7days of nightly backup is.
+
+
+# offSite Disaster Recovery:
+In case of site-failure (fire etc) it also need offsite sync.
+As of now - managed with cloud point in time,,, not an ideal solution, but "good enough for now"
+
+
+# Local Point-in-time:
+In case of data delete/corruption, I need point-in-time recovery.
+using default Duplicacy-settings to concolidate data (with deduplication)
+-  0:1800 - Keep no revisions older than 1800 days
+-  7:60  - Keep a revision every 7 days for revisions older than 30 days
+-  1:14  - Keep a revision per (1) day for revisions older than 10 days
 
 
 # Point-in-time recovery:
@@ -56,6 +80,11 @@ Aiming for
 Backup of docker-appdata-folders
 stop selected dockers at 03:07 and copy appdata-folders to Array
 then start dockers
+
+
+
+Devices:  [WD WD10000EB035-01 Elements](https://www.amazon.co.uk/WD10000EB035-01-Elements-power-supply-adapter/dp/B004P1YF0G)
+
 
 
 Erlend's tips om sjekk av backup:
