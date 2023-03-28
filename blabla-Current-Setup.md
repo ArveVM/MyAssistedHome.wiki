@@ -1,9 +1,14 @@
 # Current setup
 
 ### HA-hardware:
-- Dell optiplex 9020 SFF, i5-4590, 16GB ram -> unRaid
+- Dell optiplex 9020 SFF, i5-4590, DDR3-16GB ram -> unRaid
 - ~~ConbeeII zigbee-stick - HA-addon~~
 - Sonoff3p - unRaid-docker
+- 128gb ssd for cashe/dockers
+- 128gb ssd for??
+- array
+- usb-drive 1TB for backup: WD WD10000EB035-01 Elements
+
 
 ### User-Devices:
 - Various Android Devices (phones, android-tablets)
