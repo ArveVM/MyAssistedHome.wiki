@@ -6,6 +6,10 @@ in addition to what is specified below,, I've also added the ha-catt-fix, see in
 slett catt:   root@unraid1:/config# pip uninstall catt  
 
 
+https://github.com/swiergot/ha-catt-fix
+
+
+
 
 ---
 Current test in packages:
