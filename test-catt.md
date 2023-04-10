@@ -10,6 +10,17 @@ https://github.com/swiergot/ha-catt-fix
 
 
 
+created dedicated user for casting
+added as auto-login on user in configuration.yaml (for test on livingroom_chromecast)
+
+
+then proceeded to removing top-bar and side-bar for that user using browser_mod:
+<img width="675" alt="image" src="https://user-images.githubusercontent.com/96014323/230908861-668982b0-a688-4123-b350-0ae17c257c3b.png">
+
+
+
+
+
 
 ---
 Current test in packages:
