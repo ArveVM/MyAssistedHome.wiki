@@ -1,10 +1,15 @@
 
+Restore prod to test:
+1. backup prod
+2 stop test-docker
+3. copy appdata from prod to test
+4 modify test-config:
+  - Modify external access &   - modify web-interace:
+    - secrets.yaml:   
+      - HA_server_port:
+      - HA_internal_url:
+      - HA_external_url:
 
-
-- Modify external access 
-  - secrets.yaml:   
-    - HA_internal_url:
-    - HA_external_url:
   - GUI: Settings / System / Network / HomeAssistantURL - update 'internet' to actual HA external URL  (leave local Network automatic)
 
 
