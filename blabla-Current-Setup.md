@@ -5,8 +5,8 @@
 - 128gb ssd for cashe/dockers
 - 128gb ssd for??- ~~ConbeeII zigbee-stick - HA-addon~~
 - LSI 9211-8i 6G SAS HBA
-- 10tb WD red plus (parity)
-- 2*4tb WD red (data)
+  - 10tb WD red plus (parity)
+  - 2*4tb WD red (data)
 - 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings
 - 1tb usb-drive for backup: WD WD10000EB035-01 Elements
 - Sonoff3p - unRaid-docker
