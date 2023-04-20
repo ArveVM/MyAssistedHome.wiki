@@ -132,5 +132,11 @@ Erlend's tips om sjekk av backup:
   - platform: command_line    
     command: find /home/erlends/privat -type f -mmin -720
 
+Kenneth's tips om unmounting devices:
+
+i unRaid console, bruk 'df -h' for å liste disker,,, sjå den du har problemer med unmounting på, og kjør så kommandoen 'umount /dev/sdb1 -f' (der dsb1 er indikator på local_dr som var issue med her,,,)
+
+<img width="428" alt="image" src="https://user-images.githubusercontent.com/96014323/233487321-f93ac59d-4050-4236-ada7-4435db836fd4.png">
+
 
 
