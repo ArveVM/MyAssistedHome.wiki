@@ -1,13 +1,15 @@
 # Current setup
 
 ### HA-hardware:
-- Dell optiplex 9020 SFF, i5-4590, DDR3-16GB ram -> unRaid
-- ~~ConbeeII zigbee-stick - HA-addon~~
-- Sonoff3p - unRaid-docker
+- Dell optiplex 9020 SFF, i5-4590, DDR3-16GB ram -> unRaid 6.11.5
 - 128gb ssd for cashe/dockers
-- 128gb ssd for??
-- array
-- usb-drive 1TB for backup: WD WD10000EB035-01 Elements
+- 128gb ssd for??- ~~ConbeeII zigbee-stick - HA-addon~~
+- LSI 9211-8i 6G SAS HBA
+- 10tb WD red plus (parity)
+- 2*4tb WD red (data)
+- 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings
+- 1tb usb-drive for backup: WD WD10000EB035-01 Elements
+- Sonoff3p - unRaid-docker
 
 
 ### User-Devices:
