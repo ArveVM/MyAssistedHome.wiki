@@ -1,7 +1,8 @@
 # Current setup
 
 ### HA-hardware:
-- Dell optiplex 9020 SFF, i5-4590, DDR3-16GB ram -> unRaid 6.11.5
+- [Dell optiplex 9020 SFF](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/system-board-components?guid=guid-f9b65300-4829-4b63-9770-237e6c10dcc7&lang=en-us), i5-4590, DDR3-16GB ram -> unRaid 6.11.5
+   
 - 128gb ssd for cashe/dockers
 - 128gb ssd for??- ~~ConbeeII zigbee-stick - HA-addon~~
 - LSI 9211-8i 6G SAS HBA
