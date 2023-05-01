@@ -47,6 +47,7 @@ Only those with some level of config or interest for myself/others are documente
 |[tts](https://www.home-assistant.io/integrations/tts)|[tts.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/tts.yaml)| enable text to speeach on google-mini's|
 |[Time & Date](https://www.home-assistant.io/integrations/time_date)| [time_and_date.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/time_and_date.yaml)| Add "normal dates" to HA|
 |[Times of the day](https://www.home-assistant.io/integrations/tod/)|[times_of_the_day.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/times_of_the_day.yaml)| Add "time-definition-booleans" to HA|
+|[Google Cast](https://www.home-assistant.io/integrations/cast/)|[Int-Google Cast)    (https://github.com/ArveVM/MyAssistedHome/wiki/Int-Google-Cast)
 
 - Google Assistant
 - Homeassistant
@@ -63,7 +64,6 @@ Only those with some level of config or interest for myself/others are documente
 
 - ESPHome
 - Google Calendar
-- Google Cast
 - Meterologisk institutt
 - Mobile App
 - Mosquitto broker (MQTT)   (note that Mosquitto is both an add-on and an integration :))
