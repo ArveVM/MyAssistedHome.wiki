@@ -1,16 +1,24 @@
 # Current setup
 
-### HA-hardware:
-- [Dell optiplex 9020 SFF](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/system-board-components?guid=guid-f9b65300-4829-4b63-9770-237e6c10dcc7&lang=en-us), i5-4590, DDR3-16GB ram -> unRaid 6.11.5
-   
-- 128gb ssd for cashe/dockers
-- 128gb ssd for??- ~~ConbeeII zigbee-stick - HA-addon~~
-- LSI 9211-8i 6G SAS HBA
-  - 10tb WD red plus (parity)
-  - 2*4tb WD red (data)
-- 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings
-- 1tb usb-drive for backup: WD WD10000EB035-01 Elements
-- Sonoff3p - unRaid-docker
+### HA-hardware/OS/Storage:
+- Dell optiplex 9020 SFF: [specs](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/specifications?guid=guid-0805b167-15c7-4302-a0b4-aabdc5e358a3&lang=en-us)  /  [User manual](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/system-board-components?guid=guid-f9b65300-4829-4b63-9770-237e6c10dcc7&lang=en-us)
+  - i5-4590 CPU @ 3.30GHz
+  - 4*4GB ram, DDR3 1600
+  - unRaid 6.11.5
+- Storage:
+  - mobo-connected:
+    - 128gb ssd for cashe/dockers
+    - 128gb ssd for??-
+  - LSI 9211-8i 6G SAS HBA
+    - 10tb WD red plus (parity)
+    - 2*4tb WD red (data)
+    - 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings
+  - USB-connected
+    - 1tb usb-drive for backup: WD WD10000EB035-01 Elements
+- other
+  - Zigbee USB-stick: Sonoff3p -> unRaid-docker
+  ~~ConbeeII zigbee-stick - HA-addon~~
+  - Edge TPU: Coral USB Accelerator -> Frigate-docker
 
 
 ### User-Devices:
@@ -22,11 +30,12 @@
 - Ubiquiti UniFi Switch Lite 8 PoE
 - Ubiquiti UniFi USW Flex Mini
 - Ubiquiti UniFi 6 Lite
-- HP switch
+~~- HP switch~~
 
 ### Media:
 - Google Chromecast
 - Google Mini
+- Google Nest Hub
 - Lenovo Smartwatch
 
 ### Pucks/Plugs:
@@ -52,54 +61,3 @@
 
 ### Integrations:
 _(info due to be migrated to int-section in wiki)_
-- Browser Mod
-- BTHome
-- ESPHome
-- Glances
-- Google Assistant
-- Google Calendar
-- Google Cast
-- Supervisor
-- Inkbird
-- Logitec Harmony Hub
-- Meterologisk institutt
-- Mobile App
-- Mosquitto broker (MQTT) (note that Mosquitto is both an add-on and an integration :))
-- Netatmo
-- [Shelly](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/shelly.md) 
-- Sun
-- Uptime
-- WLED
-#### HACS:
-- Easee EV Charger
-- Nordpool
-- Priceanalyzer
-- UI Lovelace Minimalist
-- Local Tuya (not working properly ;( ) - DISABLED
-- Volksvagen We Connect ID
-- Min renovasjon
-
-### Add-ons:
-- Chrony (NTP for Shellys on NoT)
-- Dnsmasq
-- ESPHome
-- File editor
-- Home Assistant Google Drive Backup
-- Mosquitto broker (MQTT)
-- Node-RED (not used, had a plan, came up with other plans,,,, )
-- Samba share
-- SQLite web (not used, had a plan, came up with other plans,,,, )
-- Studio Code Server (started using, also using to share config)
-- Terminal & SSH
-- Zigbee2mqtt
-
-####Blueprints:
-- Aquara qube: https://raw.githubusercontent.com/golles/Home-Assistant-Blueprints/main/zigbee2mqtt_aqara_magic_cube.yaml
-- PriceAnalyzer - Control Climate - https://github.com/erlendsellie/HomeAssistantConfig/blob/master/blueprints/automation/erlendsellie/priceanalyzer.yaml
-
-### Frontend:
-
-####HACS:
-- Custom button card: https://github.com/custom-cards/button-card
-- Custom apexcharts-card: https://github.com/RomRider/apexcharts-card
-- Custom charger-card: https://github.com/tmjo/charger-card
