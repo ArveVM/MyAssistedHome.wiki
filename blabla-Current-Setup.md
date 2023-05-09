@@ -26,18 +26,29 @@
 - Various Android Devices (phones, android-tablets)
 - Windows laptops
 
+
 ### Networking:
 - Ubiquiti UniFi Dream Machine Pro
+- Ubiquiti UniFi Switch US-16-150W
 - Ubiquiti UniFi Switch Lite 8 PoE
 - Ubiquiti UniFi USW Flex Mini
 - Ubiquiti UniFi 6 Lite
-~~- HP switch~~
+- ~~ HP switch~~
+
+
+### Cameras:
+ - 2 x Reolink RLC810A (4K, Poe)
+ - 1 x Reolink RLC520 (HD, PoE)
+ - 2 x D-link DCS-8302LH (HD, RJ45-nonPoW/wifi)
+ - 1 x old crappy D-link DCS-930L (low-low-res, RJ45-nonPoW/wifi)
+
 
 ### Media:
 - Google Chromecast
 - Google Mini
 - Google Nest Hub
 - Lenovo Smartwatch
+
 
 ### Pucks/Plugs:
 - [Shelly pucks](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/shelly.md)
@@ -49,6 +60,7 @@
 - Ikea styrbar
 - Ikea bulbs
 - Namron led-strip RGBW
+- Shelly Duo RGB
 - Some RF-controlled "kubbelys"
 
 ### Sensors:
@@ -59,6 +71,7 @@
 - Inkbird TH2/P01B 012
 - Inkbird iBBQ4
 - Eva meeter-reader (https://www.zigbee2mqtt.io/devices/HSE2905E.html#datek-hse2905e)
+
 
 ### Integrations:
 _(info due to be migrated to int-section in wiki)_
