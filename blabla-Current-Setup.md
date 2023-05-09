@@ -17,7 +17,7 @@
     - 1tb usb-drive for backup: WD WD10000EB035-01 Elements
 - other
   - Zigbee USB-stick: Sonoff3p -> unRaid-docker
-  ~~ConbeeII zigbee-stick - HA-addon~~
+  - ~~ConbeeII zigbee-stick - HA-addon~~
   - Edge TPU: Coral USB Accelerator -> Frigate-docker
 
 
