@@ -6,7 +6,7 @@
   - 4x4GB ram, DDR3 1600
   - unRaid 6.11.5
 - Storage:
-  - mobo-connected:
+  - motherboard connected:
     - 128gb ssd for cashe/dockers
     - 128gb ssd for??-
   - LSI 9211-8i 6G SAS HBA
