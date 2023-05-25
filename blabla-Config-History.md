@@ -14,7 +14,14 @@
 <br />
 <br />
 
-## v5: Wiki-doc, test-environment, Core, MariaDB, Statistics
+## v5: Wiki-doc, test-environment, Core, Statistics
+### May 2023;
+- Moved to HA-template for HA-core-docker in unRaid
+### April 2023;
+- Started listing issues in Github, for others to help solve - and to keep track of ideas and their lack of progress
+### March 2023;
+- Created new git-repository MyAssistedHome,, to have fresh start with config and wiki in same repository
+- A bit of work on HAOS vs Core,, moved to Core for production HA
 ### Feb 2023;
 - Moving documentation to wiki on github,, better structure and a few indexes,, might use this to document new Dockers as well?
   - documentation on Solutions moved from yaml-folder to wiki-page,, but structured in overview of solutions (within the wiki)
