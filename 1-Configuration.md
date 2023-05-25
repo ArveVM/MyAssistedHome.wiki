@@ -153,6 +153,11 @@ For each Solution documented, there should be referenced which functionality is 
    - create .gitignore-file to remove private or sensitive stuff (also remove db and other install-like stuff - it is only config that is interresting for others
    - use VS-code to push your seleced config to GitHub and start spreading the word and get feedback 
      - and whenever you change code,, vs-code will suggest to update your gitHub-repo
+   - Guidance:
+     - BeardedTinker:    https://www.youtube.com/watch?v=RAvdsVg0u3E
+     - HA documentaion:  https://community.home-assistant.io/t/sharing-your-configuration-on-github/195144
+     - drZs:             https://www.youtube.com/watch?v=Pe40iHjulMM
+     - PS: I'm only configuring/initializing from VS-code,, so there is no need for all the "terminal-stuff",,, VS-code will fix it all,, :)
 ---
 <br />
 <br /> 
