@@ -145,10 +145,17 @@ Stats of how many entities pr domain are in my HA-instance, by ArveVM
    Automations =  {{ states.automation | count}}
 
 # check ALL domain:
-   {%- for domain in states | map(attribute='domain') | unique %}
-   {{ domain ~ 's : ' ~ states[domain] | count }}
-   {%- endfor %}
-   {{ '  Total: ' ~ states | count }}     
+  {%- for domain in states | map(attribute='domain') | unique %}
+  {{ domain ~ 's : ' ~ states[domain] | count }}
+  {%- endfor %}
+  {{ '  Total: ' ~ states | count }}    
+
+# check ALL domain (sorted, but with lines between :( ):
+  {% for domain in states | map(attribute='domain') | unique | sort %}
+  {{ domain ~ 's : ' ~ states[domain] | count }}
+  {% endfor %}
+  {{ '  Total: ' ~ states | count }}
+ 
 ```
   
   <br />
