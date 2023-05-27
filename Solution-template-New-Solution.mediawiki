@@ -19,7 +19,9 @@ Focus so far have been on:
   
   #### Functionality required (other than what is builtin in my version of HA):
   - HACS: blabla
-  
+  - Browser mod for popup
+  - yaml-dashboard for use of of !include  :)
+
   #### Optional:
   - Dashboard:
     * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
@@ -55,12 +57,14 @@ Focus so far have been on:
 <br />
 <br />
 
-## HAstats-YAML line count
+### HAstats-YAML line count
 |Card preview | Card |Config  |
 | --------| ------------ |----- |
 |<img width="267" alt="image" src="https://user-images.githubusercontent.com/96014323/213894001-746ff150-d97b-44ce-b7d4-06a3b5f9f83e.png"> |[HAstats_yaml_lines_card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_yaml_lines_card.yaml) |
 
 
+<br />
+<br />
 
 ## improvements planned/project queue:
 - blabla
