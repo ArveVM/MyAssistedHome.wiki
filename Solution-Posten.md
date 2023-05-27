@@ -1,0 +1,73 @@
+                                               ArveVM, May.2023
+# Posten
+
+<br />
+
+## Intro:
+### Why  
+- Just because we can,, get some indicator of which days the postman is actually bringing post (every other day, shifting bi-weekly and according to holidays)
+
+Focus so far have been on: 
+- sensor and simple chip/card to display
+
+### Credits/inspiration:
+- Ronny Rusten, pretty close to 100% adoptation of his chip/cards :) https://github.com/RonnyRusten
+
+### Requirements/install tips:
+<details>
+  <summary> Click to unfold list of booring requirements, tips etc </summary>
+  
+  #### Functionality required (other than what is builtin in my version of HA):
+  - HACS: [Når kommer Posten](https://github.com/BobTheShoplifter/HomeAssistant-Posten)
+  
+  #### Optional:
+  - Dashboard:
+    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
+  
+  <br />
+ 
+  #### To install you should:
+  - first set up packages/solutions as specified elsewhere in my brilliant documentation. 
+  - then copy the 'solutions.yaml'-file specified below into a folder where it will be loaded as part of packages at next restart
+  - copy and insert code for card whereever suitable for your installation
+  - redo/change to your naming standards  :)
+  
+  <br />
+  
+  #### template-editor test-code:
+  nah,,
+  
+  <br />
+
+  #### Other info:
+  nah,,
+  
+  
+</details>
+
+<br />
+<br />
+
+## How it works (for me):
+- Initial setup:
+  - hacs install (see above)
+
+<br />
+<br />
+
+## Når kommer Posten - chip
+|Card preview | Card |Config  |
+| --------| ------------ |----- |
+|<img width="14" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/ec3c1dce-d37c-4871-91ea-e77712748801"> |[mail_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/mail_chip.yaml) | N/A,, UI-config of 'Når kommer posten'|
+
+
+## Når kommer Posten - card
+|Card preview | Card |Config  |
+| --------| ------------ |----- |
+|<img width="104" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/daf53248-4be2-4e1e-9cee-2da12911a54e">|[mail_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/mail_card.yaml) | N/A,, UI-config of 'Når kommer posten'|
+
+<br />
+<br />
+
+## improvements planned/project queue:
+- blabla
