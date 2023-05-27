@@ -98,6 +98,7 @@ Doc-requ:
 |||
 |[Monitor Docker](https://github.com/ualex73/monitor_docker)|[monitor_docker.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/monitor_docker.yaml)| Present status of a few unRaid-dockers in HA|
 
+### Those with GUI-config and/or no documentation:
 - [Browser_mod2](https://github.com/thomasloven/hass-browser_mod) used "everywhere" for pop-up functionality 
 - [Frigate](https://github.com/blakeblackshear/frigate-hass-integration)
 - [EnergyScore](https://github.com/knudsvik/EnergyScore) - Some wodo-calculation of how well we manage to utilize cheapest hours - [PwrCtrl_EnergyScore.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/solutions/pwrctrl/pwrctrl_energyscore.yaml)
@@ -109,6 +110,8 @@ Doc-requ:
 - [Team Tracker](https://github.com/vasqued2/ha-teamtracker)
 - [Norwegian Tide](https://github.com/tmjo/ha-norwegiantide)
 - [Nordpool](https://github.com/custom-components/nordpool)
+- [Posten](https://github.com/BobTheShoplifter/HomeAssistant-Posten)
+- [Min Renovasjon](https://github.com/eyesoft/home_assistant_min_renovasjon)
 **Huge thanks to the creators of those integrations!!**
 
 ---
