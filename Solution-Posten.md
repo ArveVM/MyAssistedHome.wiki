@@ -20,7 +20,9 @@ Focus so far have been on:
   
   #### Functionality required (other than what is builtin in my version of HA):
   - HACS: [Når kommer Posten](https://github.com/BobTheShoplifter/HomeAssistant-Posten)
-  
+  - Browser mod for popup
+  - yaml-dashboard for use of of !include  :)
+
   #### Optional:
   - Dashboard:
     * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
