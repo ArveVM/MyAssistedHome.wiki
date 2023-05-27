@@ -93,7 +93,7 @@ Using history-explorer-graph with long-term statistics enabled, so the configure
 ## HAstats-DB
 |Card preview | Card |Config  |
 | --------| ------------ |----- |
-|<img width="271" alt="image" src="https://user-images.githubusercontent.com/96014323/213894282-bc827093-113c-4884-a75d-47bc3b38f1ff.png">|[HAstats_db_card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_db_card.yaml) | [hastats_db.yaml](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/packages/solutions/hastats_db.yaml)|
+|<img width="267" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/20cab2b4-9475-4d23-a8f8-f184ed1804d5">|[HAstats_db_card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_db_card.yaml) | [hastats_db.yaml](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/packages/solutions/hastats_db.yaml)|
 
 
 |Input    | Created      | 
