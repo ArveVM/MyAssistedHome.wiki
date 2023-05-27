@@ -75,3 +75,4 @@ Focus so far have been on:
 
 ## improvements planned/project queue:
 - Need to coordinate with "home/away"-mode and automate booring stuff
+- complete the renaming of entities,, this looks crap :(
