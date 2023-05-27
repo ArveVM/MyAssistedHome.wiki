@@ -12,6 +12,7 @@ Focus so far have been on:
 
 ### Credits/inspiration:
 - Ronny Rusten, pretty close to 100% adoptation of his chip/cards :) https://github.com/RonnyRusten
+- Daniel Christensen, https://github.com/BobTheShoplifter
 
 ### Requirements/install tips:
 <details>
