@@ -6,9 +6,9 @@
   - 4x4GB ram, DDR3 1600
   - unRaid 6.11.5
 - Storage:
-  - motherboard connected:
-    - 128gb ssd for cashe/dockers
-    - 128gb ssd for??-
+  - motherboard sata connected:
+    - 128gb SSD for cashe/dockers: Lite-On LCS-128L9S - 520/320 MB/s Read/Write - 94K/75K IOPS
+    - 128gb SSD for??-: Kingston SV300S37A/120G - 450/450 MB/s Read/Write - 85K/55K IOPS
   - LSI 9211-8i 6G SAS HBA
     - 10tb WD red plus (parity)
     - 2*4tb WD red (data)
