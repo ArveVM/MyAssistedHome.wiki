@@ -1,7 +1,7 @@
 # Current setup
 
 ### HA-hardware/OS/Storage:
-- Dell optiplex 9020 SFF: [specs](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/specifications?guid=guid-0805b167-15c7-4302-a0b4-aabdc5e358a3&lang=en-us)  /  [User manual](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/system-board-components?guid=guid-f9b65300-4829-4b63-9770-237e6c10dcc7&lang=en-us)
+- Dell optiplex 9020 SFF: [specs](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/specifications?guid=guid-0805b167-15c7-4302-a0b4-aabdc5e358a3&lang=en-us)  /  [User manual](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/system-board-components?guid=guid-f9b65300-4829-4b63-9770-237e6c10dcc7&lang=en-us), [front&back-panel (usb2vs3 -> page3&4)](https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-9020-desktop_setup%20guide_en-us.pdf)
   - i5-4590 CPU @ 3.30GHz
   - 4x4GB ram, DDR3 1600
   - unRaid 6.11.5
