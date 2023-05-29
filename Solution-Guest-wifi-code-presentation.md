@@ -30,8 +30,6 @@ Focus so far have been on:
   <br />
  
   #### To install you should:
-  - first set up packages/solutions as specified elsewhere in my brilliant documentation. 
-  - then copy the 'solutions.yaml'-file specified below into a folder where it will be loaded as part of packages at next restart
   - copy and insert code for card whereever suitable for your installation
   - redo/change to your naming standards  :)
   
@@ -55,6 +53,7 @@ Focus so far have been on:
 - Initial setup:
   - Setup guest wifi on your router
   - Log on to guest wifi on your phone, and get to the "show wifi QR-code"
+    - or use https://www.qr-code-generator.com/solutions/wifi-qr-code/ to generate the QR-code
   - Save the screenshot in the local image folder in HA (/www/images for me)
   - then made chip just so show wifi-icon to add to different dashboards. Click on chip show popup with wifi card that holds QR-code and the wifi name/pwd
 
