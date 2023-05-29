@@ -1,5 +1,6 @@
                                                ArveVM, May.2023
-# my Guest wifi presentation
+
+# Guest wifi presentation
 
 <br />
 
@@ -60,14 +61,14 @@ Focus so far have been on:
 <br />
 
 ### Show guest wifi-code
-|Card preview | Card |Config  |
+|Card/chip preview | Dashboard-conf | Config  |
 | --------| ------------ |----- |
-|![image](https://github.com/ArveVM/MyAssistedHome/assets/96014323/2fbb990a-4a64-4888-9971-a5ce2690fd02)
-|[HAstats_yaml_lines_card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_yaml_lines_card.yaml) |
+| <img width="30" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/23c9bc34-f953-40cc-ae5b-6af03d574e1d"> |[guest_wifi_chip](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/guest_wifi_chip.yaml) | n/a|
+|<img width="200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/2fbb990a-4a64-4888-9971-a5ce2690fd02">|[guest_wifi_card](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/guest_wifi_card.yaml) | Only config in Router|
 
 
 <br />
 <br />
 
 ## improvements planned/project queue:
-- blabla
+- next level might be to adopt some youtubers auto-change password-scripts, so that UDMP is changing guest password every day, and create/upload new picture for the logon-card,, but that is really far down the project queue :)
