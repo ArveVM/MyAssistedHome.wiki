@@ -61,13 +61,13 @@ Focus so far have been on:
 ### Når kommer Posten - chip
 |Card preview | Card |Config  |
 | --------| ------------ |----- |
-|<img width="14" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/ec3c1dce-d37c-4871-91ea-e77712748801"> |[mail_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/mail_chip.yaml) | N/A,, UI-config of 'Når kommer posten'|
+|<img width="30" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/ec3c1dce-d37c-4871-91ea-e77712748801"> |[mail_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/mail_chip.yaml) | N/A,, UI-config of 'Når kommer posten'|
 
 
 ### Når kommer Posten - card
 |Card preview | Card |Config  |
 | --------| ------------ |----- |
-|<img width="104" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/daf53248-4be2-4e1e-9cee-2da12911a54e">|[mail_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/mail_card.yaml) | N/A,, UI-config of 'Når kommer posten'|
+|<img width="200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/daf53248-4be2-4e1e-9cee-2da12911a54e">|[mail_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/mail_card.yaml) | N/A,, UI-config of 'Når kommer posten'|
 
 <br />
 <br />
