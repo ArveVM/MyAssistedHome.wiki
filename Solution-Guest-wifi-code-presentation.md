@@ -56,6 +56,7 @@ Focus so far have been on:
   - Setup guest wifi on your router
   - Log on to guest wifi on your phone, and get to the "show wifi QR-code"
   - Save the screenshot in the local image folder in HA (/www/images for me)
+  - then made chip just so show wifi-icon to add to different dashboards. Click on chip show popup with wifi card that holds QR-code and the wifi name/pwd
 
 <br />
 <br />
