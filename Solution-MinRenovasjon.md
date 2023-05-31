@@ -11,6 +11,10 @@
 
 Focus so far have been on: 
 - Easy overview, short term in chip, medium/long.-term in popup.-calendar
+- testing out different "Min Renovasjon integrations"
+  - first one: https://github.com/Danielhiversen/home_assistant_min_renovasjon     - great at first, but did not update when changed fractions,, and used single sensors
+  - second one: https://github.com/eyesoft/home_assistant_min_renovasjon     - great improvement, better setup/guidance to adresses etc, but uses single sensors pr garbage-type
+  - This One;  https://github.com/giaever-online-iot/hacs-home-assistant-minrenovasjon       - a different take, puts all future vaste-dates into a local HA-calendar,, so it can be both viewed as a calendar, and calculate days until next etc.
 
 ### Credits/inspiration:
 - Ronny Rusten, copy concept of chip/count days
