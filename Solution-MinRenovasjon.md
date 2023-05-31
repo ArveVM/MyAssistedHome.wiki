@@ -26,7 +26,8 @@ Focus so far have been on:
   <summary> Click to unfold list of booring requirements, tips etc </summary>
   
   #### Functionality required (other than what is builtin in my version of HA):
-  - HACS: blabla
+  - HACS: Atomic-calendar-revive
+  - HACS: Mushroom cards
   - HACS: https://github.com/giaever-online-iot/hacs-home-assistant-minrenovasjon
   - Browser mod for popup
   - yaml-dashboard for use of of !include  :)
