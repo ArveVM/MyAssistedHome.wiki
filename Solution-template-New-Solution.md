@@ -1,9 +1,3 @@
-                                               ArveVM, November.2022
-# my "solution"
-
-<br />
-
-## Intro:
 ### Why  
 - Just write some words on why,,
 
@@ -54,8 +48,6 @@ Focus so far have been on:
 - Initial setup:
   - blabla
 
-<br />
-<br />
 
 ### HAstats-YAML line count
 |Card preview | Card |Config  |
@@ -66,5 +58,16 @@ Focus so far have been on:
 <br />
 <br />
 
-## improvements planned/project queue:
+## Improvements planned/project queue and history:
 - blabla
+<details>
+  <summary> Solution history </summary>
+  
+  ### Implementation/creation:
+  - May 2023
+
+  ### Improvement:
+  - June 2023:
+    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
+   
+</details>
