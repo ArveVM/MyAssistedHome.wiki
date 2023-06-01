@@ -75,7 +75,8 @@ Focus so far have been on:
 ## improvements planned/project queue:
 - blabla
 
-
+<br />
+<br />
 ## Legacy-solution(s):
 
 ### Old rest sensor from ThomasH:
