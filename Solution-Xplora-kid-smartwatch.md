@@ -66,5 +66,5 @@ Focus so far have been on:
 <br />
 <br />
 
-## improvements planned/project queue:
+## Improvements made/planned/project queue:
 - Implemented in des 2022,, no big improvements planned
