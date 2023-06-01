@@ -54,8 +54,7 @@ Focus so far have been on:
   - Add integration
   - create dashboard based upon sensors from integration.
 
-<br />
-<br />
+
 
 ### KidL Xplora
 |Card preview | Card |Config  |
@@ -66,5 +65,17 @@ Focus so far have been on:
 <br />
 <br />
 
-## Improvements made/planned/project queue:
-- Implemented in des 2022,, no big improvements planned
+## Improvements planned/project queue and history:
+- no improvements planned  
+
+<details>
+  <summary> Solution history </summary>
+  
+  ### Implementation/creation:
+  - Implemented in des 2022,, - May 2023
+
+  ### Improvement:
+  - June 2023:
+    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
+   
+</details>
