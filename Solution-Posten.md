@@ -74,3 +74,20 @@ Focus so far have been on:
 
 ## improvements planned/project queue:
 - blabla
+
+
+## Legacy-solution(s):
+
+### Old rest sensor from ThomasH:
+did exechange postCode=9999 for my real postCode,, but then Posten changed their API, and I started using Bob's integration
+
+```
+sensor:
+  - platform: rest
+    name: PostenDeliveryDays
+    resource: https://www.posten.no/levering-av-post/_/component/main/1/leftRegion/1?postCode=9999
+    headers:
+      x-requested-with: XMLHttpRequest
+    scan_interval: 57600
+    value_template: "{{ value_json.nextDeliveryDays }}"
+```
