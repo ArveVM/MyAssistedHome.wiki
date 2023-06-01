@@ -1,9 +1,3 @@
-                                              ArveVM, May.2023
-# my Xplora
-
-<br />
-
-## Intro:
 ### Why  
 - Wanted to integrate the Xplora-watch to HA, so I don't have to use the dreadful Xplora-app
 https://xplora.no/
@@ -73,4 +67,4 @@ Focus so far have been on:
 <br />
 
 ## improvements planned/project queue:
-- blabla
+- Implemented in des 2022,, no big improvements planned
