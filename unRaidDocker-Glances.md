@@ -1,5 +1,3 @@
-# Glances unRaid Docker
-
 ## Why?
 Get performance data from unRaid server to HA
 Enable web-overview of performance/metrics
