@@ -8,6 +8,7 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
 
 ### Credits/inspiration:
 - lots of assistance and guiding from ThomasH: so hjuge thanks ;)
+- https://www.juanmtech.com/block-ads-and-tracking-with-adguard-home-on-unraid-how-to/
 
 ### Requirements/install tips/troubleshooting:
 <details>
