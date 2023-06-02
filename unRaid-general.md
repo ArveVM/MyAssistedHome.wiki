@@ -9,4 +9,4 @@ Placeholder for unRaid tips and tricks
 
 **Plugin-list**
 
-<img width="269" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/e275820a-bb5d-4152-b912-1def484aa4c8">
+<img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/e275820a-bb5d-4152-b912-1def484aa4c8">
