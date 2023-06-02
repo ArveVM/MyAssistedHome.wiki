@@ -73,8 +73,8 @@ Focus so far have been on:
 ### MinRenovasjon
 |Card preview | Card |Config  |
 | --------| ------------ |----- |
-| <img width="30" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/19a79c7d-7ab2-40a1-8a0e-a0b89bf331e5">|[MinRenovasjon_chip](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/minrenovasjon_chip.yaml) | n/a |
-| <img width="238" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/232d00a9-0f46-40e0-b1b0-2a8f7506ebe1"> |[MinRenovasjon_card](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/minrenovasjon_card.yaml) || n/a |
+| <img width="40" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/19a79c7d-7ab2-40a1-8a0e-a0b89bf331e5">|[MinRenovasjon_chip](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/minrenovasjon_chip.yaml) | n/a |
+| <img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/232d00a9-0f46-40e0-b1b0-2a8f7506ebe1"> |[MinRenovasjon_card](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/minrenovasjon_card.yaml) || n/a |
 
 
 <br />
