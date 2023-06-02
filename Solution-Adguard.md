@@ -1,43 +1,15 @@
-                                                  ArveVM, November.2022
-# AdGuard
+
+### Why  
+- Need a way for the wife to control AdGuard (read; disable ad-blocking), so integrated it to HA and made a chip/popup from which we can control/disable adguard/filtering.
 
 #### What is AdGuard?  
 Adguard should be named "DNS and Adblocker", because that is the actual solution provided. However,, the wife have been presented Adguard at an earlier stage, and renaming to solution provided would cause confusion - so I'll stick to solution-name= tech which provides = Adguard
-
-## Why AdGuard?  
-- Need a way for the wife to control AdGuard (read; disable ad-blocking), so integrated it to HA and made a chip/popup from which we can control/disable adguard/filtering.
 <br />
 
-### Table of contents:
-|Chapter   | Description/purpose                |
-| --------| ----------------------------------- |
-|[How it works](#how-it-works-for-me)      |High level view - how it works|
-|[Adguard in HA](#adguard-in-HA)      |card|
-|[Requirements/install tipstroubleshooting](#requirementsinstall-tipstroubleshooting)|Some guidance on what is required and how to install (not at all my biggest priority to keep this up to date, but at least I have tried somehow ;)|
-|[Credits and inspiration](#creditsinspiration)|Listing the particular support, ideas, resources that I have to thank especially for this Solution|
-<br />
-<br />
+### Credits/inspiration:
+- lots of assistance and guiding from ThomasH: so hjuge thanks ;)
 
-## How it works (for me):
-- Add Adguard docker in unRaid. 
-- Add Adguard integration in HA (point to docker ip/port)
-- Add Adguard card (see below)
-  - use card to toggle on/off as needed  
-<br />
-<br />
-<br />
-
-
-### AdGuard in HA:
-|Card preview    |Card |Config|
-| --------| ------------ |----- |
-|<img width="199" alt="image" src="https://user-images.githubusercontent.com/96014323/213938301-1ce241f7-a418-4ed5-af3f-6f45afe2a957.png">|[AdGuard card](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/dashboard/solutions/camera_card.yaml)|- n/a <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid|
-<br />
-<br />
-<br />
-
-
-## Requirements/install tips/troubleshooting:
+### Requirements/install tips/troubleshooting:
 <details>
   <summary> Click to unfold list of booring requirements, tips etc </summary>
   
@@ -69,20 +41,29 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
   <br />
 
   #### Other info:
-  maybe someday I will document the docker-setup and adguard-config  ;),, just maybe,,,
-  
-  
+  maybe someday I will document the docker-setup and adguard-config  ;),, just maybe,,,  
 </details>
 
 <br />
 <br />
+
+## How it works (for me):
+- Add Adguard docker in unRaid. 
+- Add Adguard integration in HA (point to docker ip/port)
+- Add Adguard card (see below)
+  - use card to toggle on/off as needed  
+<br />
 <br />
 
-## Credits/inspiration:
-- lots of assistance and guiding from ThomasH: so hjuge thanks ;)
+### AdGuard in HA:
+|Card preview    |Card |Config|
+| --------| ------------ |----- |
+|<img width="400" alt="image" src="https://user-images.githubusercontent.com/96014323/213938301-1ce241f7-a418-4ed5-af3f-6f45afe2a957.png">|[AdGuard card](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/dashboard/solutions/camera_card.yaml)|- n/a <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid|
+
+
 <br />
 <br />
-<br />
+
 
 ## improvements planned/project queue:
 - Better documentation of server/docker setup
