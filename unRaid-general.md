@@ -4,7 +4,7 @@ Placeholder for unRaid tips and tricks
 
 **Startup-tips**
 - guide/knowhow unraid; https://www.youtube.com/watch?v=TYxhP7lYjZQ
-
+- [Ibracorp Unraid: Docker Tips & Tricks You Should Know in 6.9](https://www.youtube.com/watch?v=5djWF57B9LE)
 
 ### General Linux commands:
 <details>
