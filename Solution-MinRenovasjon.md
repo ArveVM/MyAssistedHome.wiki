@@ -81,4 +81,4 @@ Focus so far have been on:
 <br />
 
 ## improvements planned/project queue:
-- blabla
+- Perhaps check out https://github.com/mampfes/hacs_waste_collection_schedule ?   It has functionality to Min Renovasjon - according to ThomasH  :)
