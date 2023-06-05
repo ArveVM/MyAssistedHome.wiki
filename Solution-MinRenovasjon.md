@@ -1,9 +1,3 @@
-                                              ArveVM, May.2023
-# MinRenovasjon
-
-<br />
-
-## Intro:
 ### Why  
 - Had a couple of attempts on garbage collection,, which did not fulfill requirements:
   - Need to have chip to warn if garbage today, tomorrow or how many days (easy-peasy)
@@ -62,7 +56,8 @@ Focus so far have been on:
 
 ## How it works (for me):
 - Integration is set up to get data from MinRenovasjon-app to a calendar
-  - in the integration it is defined which types of garbage is added to my garbage-calendar, you need to pick them in the GUI-config
+  - All sensors renamed (removed adress from sensor-name)
+  - In the integration it is defined which types of garbage is added to my garbage-calendar, you need to pick them in the GUI-config
 - Then I've got a chip showing Orange the day before collection, and red the day of collection, else it is grey (OK)
   - click the chip, and you get a popup with the calendar-entries for the next 100 days
 
