@@ -37,23 +37,29 @@ Create copy of flash-drive and create tar-files with selected dockers appdata-fo
   1. unRaid-plugin CA Appdata backup/restore
   4. Target-folder for backups
 
-  ### Functionality required:
+  #### Setup CA-appdata:
   
-  <img width="854" alt="image" src="https://user-images.githubusercontent.com/96014323/228328410-c64b231e-071c-4276-94c9-f7c2b2a56343.png">
+  <img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/340f7faf-2217-47e6-a1d8-4b4836abe513">
 
+
+ 
   Excluded content:
   ```ruby
-  /mnt/user/appdata/HA-test/,
-  /mnt/user/appdata/ha-test2/,
-  /mnt/user/appdata/ha-test3/,
-  /mnt/user/appdata/ha6/,
-  /mnt/user/appdata/HAp6/,
-  /mnt/user/appdata/homeassistant/
+  /mnt/user/appdata/ha1/,/mnt/user/appdata/ha6
   ```
-<img width="715" alt="image" src="https://user-images.githubusercontent.com/96014323/228328533-14d8c237-1e6a-449c-b8ce-01ab893b3004.png">
 
-----
+  #### Setup CA-appdata-Advanced
+
+  Exclude the HA-dockers from restart - as they have seprate backup procedure
+
+  <img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/d2020dc4-6b2a-48ee-b710-a65b5d84dcec">
+
+  ---
+
+  <br />
+
 </details>
+<br />
 
 **03:47 unraid User Script**, create local_dr and some cleanup
 <details><summary>Click to see config/setup</summary>
