@@ -26,11 +26,17 @@ Using mostly default Duplicacy-settings to concolidate data (with deduplication)
 # Backup-jobs/tasks to enable restore:
 
 ## Staging - "preparation"
+Own SSD-drive with user-share /user/bck_staging/ where I first gather some data:
+
 **03:07 HA-backup-job**, create database-consistant tar-file with config and db each night: [backup.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/solutions/backup.yaml)
-Backup to folder on HA-docker
+Backup to folder /user/bck_staging/staging/ha_prod
 
 **03:37 unraid CA Appdata Backup**
-Create copy of flash-drive and create tar-files with selected dockers appdata-folders:
+Stop dockers, create copy of flash-drive and create tar-files with selected dockers appdata-folders:
+Backup appdata to folder /user/bck_staging/staging/appdata
+Backup flash to folder /user/bck_staging/flash_raw
+Tarball flash_raw-content to folder /user/bck_staging/staging/flash
+
 <details><summary>Click to see config/setup</summary>
 
   ### Functionality required:
