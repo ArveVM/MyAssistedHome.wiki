@@ -115,7 +115,7 @@ echo "# - Destination: - " $destination
 rsync -avzh $source $destination
 ```
 
-### Section1: Appdata
+### Section2: Appdata
 - make local_dr copy of Appdata
 - make Array-copy of Appdata
 
@@ -143,7 +143,7 @@ rsync -avzh $source $destination
 ```
 
 
-### Section1: HA-bck
+### Section3: HA-bck
 - make local_dr copy of HA-backup
 - make Array-copy of HA-backup
 
