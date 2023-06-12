@@ -193,10 +193,6 @@ echo "# - done for today"
 **03:27 - Cloud-backup HA**
 Duplicacy "ha6_gDrive" to gDrive   (HA's backup-folder to G-drive)
 
-**03:37 unraid CAbackup**
-  - Appdata, tar to /mnt/user/CAbackup/appdata_bck/
-  - Flash-drive (unraid base-setup and license) copy to /mnt/user/CAbackup/flash_bck/
-
 **04:07 CAbackup to G-drive**
   - Duplicacy "AppdataG-drive" to gDrive 
   - CAappdata copy every night to unraid-array /CAbackup/flash_bck
