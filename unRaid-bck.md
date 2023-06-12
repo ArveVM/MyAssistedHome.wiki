@@ -31,17 +31,16 @@ Own SSD-drive with user-share /user/bck_staging/ where I first gather some data:
 **03:07 HA-backup-job**, create database-consistant tar-file with config and db each night: [backup.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/solutions/backup.yaml)
 Backup to folder /user/bck_staging/staging/ha_prod
 
-**03:37 unraid CA Appdata Backup**
+**03:37 unraid CA Backup (appdata+flash)**
 Stop dockers, create copy of flash-drive and create tar-files with selected dockers appdata-folders:
 Backup appdata to folder /user/bck_staging/staging/appdata
 Backup flash to folder /user/bck_staging/flash_raw
-Tarball flash_raw-content to folder /user/bck_staging/staging/flash
 
 <details><summary>Click to see config/setup</summary>
 
   ### Functionality required:
-  1. unRaid-plugin CA Appdata backup/restore
-  4. Target-folder for backups
+  1. unRaid-plugin CA Backup/Restore Appdata
+  4. Target-folder for backups ( /user/bck_staging/ )
 
   #### Setup CA-appdata:
   
