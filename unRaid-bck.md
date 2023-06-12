@@ -67,48 +67,123 @@ Stop dockers, create copy of flash-drive and create tar-files with selected dock
 </details>
 <br />
 
-**03:47 unraid User Script**, create local_dr and some cleanup
+
+# Backup-jobs:
+
+**03:47 unraid User Script**, 
+- tarball flash - tarball - localDR - copy to Array
+- HA-backup - localDR - copy to Array - cleanup older than 10days in backup-folder
+- appdata - localDR - copy to Array
 <details><summary>Click to see config/setup</summary>
 
-- make tar-ball of the CA appdata backup of the Flash-drive
-  ```ruby
-  #### SECTION 1 ####------------------------------------------------------------------------------------------------------
-  # Make tar-archive of zip-folder that CAbackup created from the unraid-flash-drive. Name after time tar-file created
-  tar -cf /mnt/user/CABackup2/rsyncBck/flash_bck/flash_bck-`(date +%y-%m-%d_%H-%M-%S)`.tar /mnt/user/CAbackup/flash_bck/
-  tar -cf /mnt/disks/local_dr/flash_bck/flash_bck-`(date +%y-%m-%d_%H-%M-%S)`.tar /mnt/user/CAbackup/flash_bck/
-  ```
+### Section1: Flash-drive
+- make tar-ball of the 'CA Appdata backup' of the Flash-drive
+- make local_dr copy of tarball
+- make Array-copy of tarball
 
-- make local_dr copy of appdata backup 
-  ```ruby
-  #### SECTION 2 ####------------------------------------------------------------------------------------------------------
-  # sync zip-folders that CAbackup created from the unraid-flash-drive. 
-  # CAbackup is cleaning up - so old backups will be removed from source,,, so the destination should also be "synced clean" 
-  source="/mnt/user/CAbackup/appdata_bck/"
-  destination="/mnt/user/CABackup2/rsyncBck/appdata_bck/"
-  destination2="/mnt/disks/local_dr/appdata_bck/"
-  rsync -avzh $source $destination
-  rsync -avzh $source $destination2
-  ```
+```ruby
+#!/bin/bash
 
-- make local_dr copy of HA backup 
-  ```ruby
-  #### SECTION 3 ####------------------------------------------------------------------------------------------------------
-  # first sync backups that HA creates from scheduled tasks within HA
-  sourceHA="/mnt/user/appdata/ha6/backups/"
-  destinationHA="/mnt/user/CABackup2/rsyncBck/ha_bck/"
-  destinationHA2="/mnt/disks/local_dr/ha_bck/"
-  rsync -avzh $sourceHA $destinationHA
-  rsync -avzh $sourceHA $destinationHA2
 
-  # then cleanup source,, delete files older than 10days
-  # source: https://www.youtube.com/watch?v=MbNYSsVzWkM     https://drive.google.com/file/d/1igRb3tpUFVvvPngNnoiujJDhho5ThLoN/view    
-  #ENTER NUMERIC VALUE OF DAYS AFTER "-MTIME +"
-  find "$sourceHA"* -mtime +10 -exec rm -rfv {} \;
+#### SECTION 1 ####------------------------------------------------------------------------------------------------------
+# objective: AppdataBck is just copying the actual content of flash.drive,, 
+# so make an effort of creating just one backup-file pr day
+# pre-req:   
+#   - CA-backup have copied 'flash-drive' to folder defined in source_appdatabck_flash_raw
 
-  # then cleanup destination,, delete files older than 10days
-  find "$destinationHA"* -mtime +10 -exec rm -rfv {} \;
-  ```
+echo ""
+echo "### SECTION-1a: - Make tar-archive of CA-backup created unraid-flash-drive-copy. Name after time tar-file created"
+source="/mnt/user/bck_staging/flash_raw/"
+target_appdatabck_flash="/mnt/user/bck_staging/staging/flash/flash_bck-`(date +%y-%m-%d_%H-%M-%S)`.tar"
+echo "# - Source - - - " $source 
+echo "# - Target - - - " $target_appdatabck_flash
+#tar -cf $target_appdatabck_flash $source
 
+echo ""
+echo "### SECTION-1b: - rsync flash-tar to LocalDR usb-ntfs-drive"
+source="/mnt/user/bck_staging/staging/flash/"
+destination="/mnt/disks/local_dr/flash_bck/"
+echo "# - Source - - - - " $source 
+echo "# - Destination: - " $destination
+rsync -avzh $source $destination
+
+echo ""
+echo "### SECTION-1c: - rsync flash-tar to to Array"
+destination="/mnt/user/CABackup2/rsyncBck/flash_bck"
+echo "# - Source - - - - " $source 
+echo "# - Destination: - " $destination
+rsync -avzh $source $destination
+```
+
+### Section1: Appdata
+- make local_dr copy of Appdata
+- make Array-copy of Appdata
+
+```ruby 
+#### SECTION 2 ####------------------------------------------------------------------------------------------------------
+# objective: AppdataBck is stopping dockers and creating clean tarballs of config/appdata, 
+# which we want on Arra-bck and LocalDR
+# pre-req:   
+#   - CA-backup have copied 'appdata' in zipped-files pr docker into folder defined here as 'source'
+echo ""
+echo "### SECTION-2a: - rsync CAbackup-appdata-folder to LocalDR usb-ntfs-drive"
+source="/mnt/user/bck_staging/staging/appdata/"
+destination="/mnt/disks/local_dr/appdata_bck/"
+echo "# - Source - - - - " $source 
+echo "# - Destination: - " $destination
+rsync -avzh $source $destination
+
+echo ""
+echo "### SECTION-2b: - rsync CAbackup-appdata-folder to Array"
+destination="/mnt/user/CABackup2/rsyncBck/appdata_bck"
+echo "# - Source - - - - " $source 
+echo "# - Destination: - " $destination
+rsync -avzh $source $destination
+# lag slettejobb her også !!!
+```
+
+
+### Section1: HA-bck
+- make local_dr copy of HA-backup
+- make Array-copy of HA-backup
+
+
+```ruby 
+#### SECTION 3 ####------------------------------------------------------------------------------------------------------
+# objective: Automation within HA is creating nigthly backup of HA-db and config, which we want on Arra-bck and LocalDR
+# pre-req:   HA-automation have created backup-file into folder defined here as 'source'
+echo ""
+echo "### SECTION-3a: - rsync HA-backup-folder to LocalDR"
+source="/mnt/user/bck_staging/staging/ha_prod/"
+destination="/mnt/disks/local_dr/ha_bck/"
+echo "# - Source - - - - " $source
+echo "# - Destination: - " $destination
+rsync -avzh $source $destination
+
+echo ""
+echo "### SECTION-3b: - Then cleanup HA-backup-folder,, delete files older than 10days"
+# source: https://www.youtube.com/watch?v=MbNYSsVzWkM     https://drive.google.com/file/d/1igRb3tpUFVvvPngNnoiujJDhho5ThLoN/view    
+#ENTER NUMERIC VALUE OF DAYS AFTER "-MTIME +"
+echo "# - Source - - - - " $source
+find "$source"* -mtime +10 -exec rm -rfv {} \;
+
+
+echo ""
+echo "### SECTION-3c: - rsync HA-backup-folder to Array"
+destination="/mnt/user/CABackup2/rsyncBck/ha_bck"
+echo "# - Source - - - - " $source 
+echo "# - Destination: - " $destination
+rsync -avzh $source $destination
+
+echo "### SECTION-3d: - Then cleanup Array-backup-folder,, delete files older than 10days"
+# then cleanup destination,, delete files older than 30days
+echo "# - Destination: - " $destination
+find "$destination"* -mtime +30 -exec rm -rfv {} \;
+
+echo ""
+echo ""
+echo "# - done for today"
+```
 ----
 </details>
 
