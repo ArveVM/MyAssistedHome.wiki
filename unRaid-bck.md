@@ -29,12 +29,12 @@ Using mostly default Duplicacy-settings to concolidate data (with deduplication)
 Own SSD-drive with user-share /user/bck_staging/ where I first gather some data:
 
 **03:07 HA-backup-job**, create database-consistant tar-file with config and db each night: [backup.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/solutions/backup.yaml)
-Backup to folder /user/bck_staging/staging/ha_prod
+- Backup to folder /user/bck_staging/staging/ha_prod
 
 **03:37 unraid CA Backup (appdata+flash)**
 Stop dockers, create copy of flash-drive and create tar-files with selected dockers appdata-folders:
-Backup appdata to folder /user/bck_staging/staging/appdata
-Backup flash to folder /user/bck_staging/flash_raw
+- Backup appdata to folder /user/bck_staging/staging/appdata
+- Backup flash to folder /user/bck_staging/flash_raw
 
 <details><summary>Click to see config/setup</summary>
 
@@ -44,7 +44,8 @@ Backup flash to folder /user/bck_staging/flash_raw
 
   #### Setup CA-appdata:
   
-  <img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/340f7faf-2217-47e6-a1d8-4b4836abe513">
+  <img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/8f6154e4-b8a1-4fc4-b9ef-1c19dd50b652">
+
 
 
  
