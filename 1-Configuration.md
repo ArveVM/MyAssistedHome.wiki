@@ -36,14 +36,13 @@ This file is about my configuration, the principles I have selected to use.
 
 ### Why:
  - Read my config principles :) 
-   - [My config principles](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/blablabla/config_principles.md)
+   - [[blabla-Config-Principles]]
  
 ### How:
 
 #### Required Functionality:
    - [HA-intgration; Packages](https://www.home-assistant.io/docs/configuration/packages/)
    - Some way of editing yaml-files (my choice is vs-code, but FileManager addon and many others will do just fine)
-     - [VS-code-addon](https://community.home-assistant.io/t/home-assistant-community-add-on-visual-studio-code/107863)  
 
  
 #### My implementation:
