@@ -183,6 +183,7 @@ YAML-tutorials:
 - HA-dev-yaml-style-guide: https://developers.home-assistant.io/docs/documenting/yaml-style-guide
 
 
+
 ### Why?
 
 - understand what is a dictionary and what is a list ;)
