@@ -6,6 +6,16 @@ Placeholder for unRaid tips and tricks
 - guide/knowhow unraid; https://www.youtube.com/watch?v=TYxhP7lYjZQ
 - [Ibracorp Unraid: Docker Tips & Tricks You Should Know in 6.9](https://www.youtube.com/watch?v=5djWF57B9LE)
 
+
+### unRaid jobs:
+
+|Time | Type | Config  |
+| --------| ------------ |----- |
+| 00:07 | unRaid Plugin Auto Update | Settings/UserUtilities/AutoUpdateApplications, tick off selected unRaid plugins |
+| 03:27 | Appdata backup | Settings/UserUtilities/AutoUpdateApplications/Backup-RestoreAppdata |
+
+
+
 ### General Linux commands:
 <details>
   <summary> Click to unfold tips etc </summary>
@@ -33,4 +43,4 @@ Placeholder for unRaid tips and tricks
 
 **Plugin-list**
 
-<img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/e275820a-bb5d-4152-b912-1def484aa4c8">
+<img width="388" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/318071c6-a620-4d74-b2a0-f3b898fc3c01">
