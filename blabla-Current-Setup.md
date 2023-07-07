@@ -9,7 +9,7 @@
   - motherboard sata connected:
     - 128gb SSD for cashe/dockers: Lite-On LCS-128L9S - 520/320 MB/s Read/Write - 94K/75K IOPS
     - 128gb SSD for??-: Kingston SV300S37A/120G - 450/450 MB/s Read/Write - 85K/55K IOPS
-  - LSI 9211-8i 6G SAS HBA
+  - LSI 9211-8i 6G SAS HBA    (running at 5Gt/s due to pcieX4  (LnkSta: Speed 5GT/s, Width x4 (downgraded) [see Vlad's comment](https://www.facebook.com/groups/217132562182318/permalink/1383651422197087/)
     - 10tb WD red plus (parity)
     - 2*4tb WD red (data)
     - 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings
