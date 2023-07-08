@@ -37,8 +37,9 @@
 
 
 ### Cameras:
- - 2 x Reolink RLC810A (4K, Poe)
- - 1 x Reolink RLC520 (HD, PoE)
+ - 2 x Reolink RLC810A 4mm (4K, Poe)
+ - 1 x Reolink RLC520 4mm (HD, PoE)
+ - 1 x Simicam 2,8mm (HD, PoE)
  - 2 x D-link DCS-8302LH (HD, RJ45-nonPoW/wifi)
  - 1 x old crappy D-link DCS-930L (low-low-res, RJ45-nonPoW/wifi)
 
