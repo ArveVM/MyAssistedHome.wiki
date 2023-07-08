@@ -13,7 +13,9 @@ Placeholder for unRaid tips and tricks
 | --------| ------------ |----- |
 | 00:05 | unRaid Mover | Settings/Scheduler/Mover-settings, set time and frequency of Mover-runs |
 | 00:07 | unRaid Plugin Auto Update | Settings/UserUtilities/AutoUpdateApplications, tick off selected unRaid plugins |
-| 03:27 | Appdata backup | Settings/UserUtilities/AutoUpdateApplications/Backup-RestoreAppdata |
+| 03:27 | unRaid Appdata backup | Settings/UserUtilities/AutoUpdateApplications/Backup-RestoreAppdata |
+| 03:47 | unRaid UserScript (local_bck)| Settings/UserUtilities/UserScripts/local_bck-script |
+
 
 
 
