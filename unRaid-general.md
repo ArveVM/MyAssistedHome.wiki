@@ -11,6 +11,7 @@ Placeholder for unRaid tips and tricks
 
 |Time | Type | Config  |
 | --------| ------------ |----- |
+| 00:05 | unRaid Mover | Settings/Scheduler/Mover-settings, set time and frequency of Mover-runs |
 | 00:07 | unRaid Plugin Auto Update | Settings/UserUtilities/AutoUpdateApplications, tick off selected unRaid plugins |
 | 03:27 | Appdata backup | Settings/UserUtilities/AutoUpdateApplications/Backup-RestoreAppdata |
 
