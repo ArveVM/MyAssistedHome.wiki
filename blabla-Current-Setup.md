@@ -4,8 +4,7 @@
 ### HA-hardware/OS/Storage:
 - OS:     unRaid 6.12.2
 - Casing: 
-  - InterTech 4U-4408: [specs](https://www.inter-tech.de/productdetails-142/4U-4408_EN.html)
-      2x4 hot-swap bays 
+  - InterTech 4U-4408: [specs](https://www.inter-tech.de/productdetails-142/4U-4408_EN.html), 2x4 hot-swap bays with 2xSFF-8087
   - Corsair RM750e PSU
 - System:
   - Gigabyte Z690 Gaming X DDR4 rev1.1 [specs](https://www.gigabyte.com/Motherboard/Z690-GAMING-X-DDR4-rev-11#kf)
