@@ -1,6 +1,37 @@
 # Current setup
 
+
 ### HA-hardware/OS/Storage:
+- OS:     unRaid 6.12.2
+- Casing: 
+  - InterTech 4U-4408: [specs](https://www.inter-tech.de/productdetails-142/4U-4408_EN.html)
+      2x4 hot-swap bays 
+  - Corsair RM750e PSU
+- System:
+  - Gigabyte Z690 Gaming X DDR4 rev1.1 [specs](https://www.gigabyte.com/Motherboard/Z690-GAMING-X-DDR4-rev-11#kf)
+  - i5-13500 - stock cooler
+  - 2x8 GiB, Kingston FURY Beast RGB DDR4-3200
+- Storage:
+  - 1TB WD Black SN770 M.2 PCIe 4.0 NVMe » Appdata/System
+  - motherboard sata connected:
+    - 128gb SSD for cashe download: Lite-On LCS-128L9S - 520/320 MB/s Read/Write - 94K/75K IOPS
+    - 128gb SSD for backup-staging: Kingston SV300S37A/120G - 450/450 MB/s Read/Write - 85K/55K IOPS
+  - LSI 9211-8i 6G SAS HBA    (running at 5Gt/s due to pcieX4  (LnkSta: Speed 5GT/s, Width x4 (downgraded) [see Vlad's comment](https://www.facebook.com/groups/217132562182318/permalink/1383651422197087/)
+    - 10tb WD red plus (parity)
+    - 2*4tb WD red (data)
+    - 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings
+  - USB-connected
+    - 1tb usb-drive for backup: WD WD10000EB035-01 Elements
+- other
+  - USB:
+    - Zigbee USB-stick: Sonoff3p -> unRaid-docker
+    - Edge TPU: Coral USB Accelerator -> Frigate-docker
+
+
+<details>
+  <summary> Click to unfold old setup </summary>
+
+### HA-hardware/OS/Storage, until June-2023:
 - Dell optiplex 9020 SFF: [specs](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/specifications?guid=guid-0805b167-15c7-4302-a0b4-aabdc5e358a3&lang=en-us)  /  [User manual](https://www.dell.com/support/manuals/no-no/optiplex-9020-desktop/opt9020sffom-v2/system-board-components?guid=guid-f9b65300-4829-4b63-9770-237e6c10dcc7&lang=en-us), [front&back-panel (usb2vs3 -> page3&4)](https://dl.dell.com/manuals/all-products/esuprt_desktop/esuprt_optiplex_desktop/optiplex-9020-desktop_setup%20guide_en-us.pdf)
   - i5-4590 CPU @ 3.30GHz
   - 4x4GB ram, DDR3 1600
@@ -20,7 +51,10 @@
     - Zigbee USB-stick: Sonoff3p -> unRaid-docker
     - ~~ConbeeII zigbee-stick - HA-addon~~
     - Edge TPU: Coral USB Accelerator -> Frigate-docker
+  
+</details>
 
+<br />
 
 ### User-Devices:
 - Various Android Devices (phones, android-tablets)
@@ -33,7 +67,6 @@
 - Ubiquiti UniFi Switch Lite 8 PoE
 - Ubiquiti UniFi USW Flex Mini
 - Ubiquiti UniFi 6 Lite
-- ~~ HP switch~~
 
 
 ### Cameras:
