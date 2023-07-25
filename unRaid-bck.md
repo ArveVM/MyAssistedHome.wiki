@@ -78,7 +78,7 @@ Stop dockers, create copy of flash-drive and create tar-files with selected dock
 <br />
 
 
-# Backup-jobs:
+# Backup-jobs - Script:
 
 **03:47 unraid User Script**
 
@@ -185,7 +185,7 @@ echo "# - done for today"
 
 
 
-# Backup-jobs:
+# Backup-jobs - Duplicacy:
 
 **03:27 - Cloud-backup HA**
 Duplicacy "ha6_gDrive" to gDrive   (HA's backup-folder to G-drive)
