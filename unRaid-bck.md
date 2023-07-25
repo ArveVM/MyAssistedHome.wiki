@@ -80,15 +80,15 @@ Stop dockers, create copy of flash-drive and create tar-files with selected dock
 
 # Backup-jobs:
 
-**03:47 unraid User Script**, 
-**Functionality required:**
-1. unRaid-plugin UserScripts
-<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/8183e772-5858-4022-b10c-b8d4a6096ffd">
-
+**03:47 unraid User Script**
 
 - HA-backup - localDR - copy to Array - cleanup older than 10days in backup-folder
 - appdata - localDR - copy to Array
 <details><summary>Click to see config/setup</summary>
+
+**Functionality required:**
+1. unRaid-plugin UserScripts
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/8183e772-5858-4022-b10c-b8d4a6096ffd">
 
 ### Section1: Flash-drive
 - make tar-ball of the 'CA Appdata backup' of the Flash-drive
