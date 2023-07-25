@@ -81,7 +81,11 @@ Stop dockers, create copy of flash-drive and create tar-files with selected dock
 # Backup-jobs:
 
 **03:47 unraid User Script**, 
-- tarball flash - tarball - localDR - copy to Array
+**Functionality required:**
+1. unRaid-plugin UserScripts
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/8183e772-5858-4022-b10c-b8d4a6096ffd">
+
+
 - HA-backup - localDR - copy to Array - cleanup older than 10days in backup-folder
 - appdata - localDR - copy to Array
 <details><summary>Click to see config/setup</summary>
@@ -94,35 +98,9 @@ Stop dockers, create copy of flash-drive and create tar-files with selected dock
 ```ruby
 #!/bin/bash
 
-
 #### SECTION 1 ####------------------------------------------------------------------------------------------------------
 # objective: AppdataBck is just copying the actual content of flash.drive,, 
-# so make an effort of creating just one backup-file pr day
-# pre-req:   
-#   - CA-backup have copied 'flash-drive' to folder defined in source_appdatabck_flash_raw
-
-echo ""
-echo "### SECTION-1a: - Make tar-archive of CA-backup created unraid-flash-drive-copy. Name after time tar-file created"
-source="/mnt/user/bck_staging/flash_raw/"
-target_appdatabck_flash="/mnt/user/bck_staging/staging/flash/flash_bck-`(date +%y-%m-%d_%H-%M-%S)`.tar"
-echo "# - Source - - - " $source 
-echo "# - Target - - - " $target_appdatabck_flash
-#tar -cf $target_appdatabck_flash $source
-
-echo ""
-echo "### SECTION-1b: - rsync flash-tar to LocalDR usb-ntfs-drive"
-source="/mnt/user/bck_staging/staging/flash/"
-destination="/mnt/disks/local_dr/flash_bck/"
-echo "# - Source - - - - " $source 
-echo "# - Destination: - " $destination
-rsync -avzh $source $destination
-
-echo ""
-echo "### SECTION-1c: - rsync flash-tar to to Array"
-destination="/mnt/user/CABackup2/rsyncBck/flash_bck"
-echo "# - Source - - - - " $source 
-echo "# - Destination: - " $destination
-rsync -avzh $source $destination
+# until new version of appdata bck,, som removed section one to separate file "tarball etc etc"
 ```
 
 ### Section2: Appdata
@@ -159,6 +137,7 @@ rsync -avzh $source $destination
 
 
 ```ruby 
+
 #### SECTION 3 ####------------------------------------------------------------------------------------------------------
 # objective: Automation within HA is creating nigthly backup of HA-db and config, which we want on Arra-bck and LocalDR
 # pre-req:   HA-automation have created backup-file into folder defined here as 'source'
@@ -185,14 +164,15 @@ echo "# - Source - - - - " $source
 echo "# - Destination: - " $destination
 rsync -avzh $source $destination
 
-echo "### SECTION-3d: - Then cleanup Array-backup-folder,, delete files older than 10days"
-# then cleanup destination,, delete files older than 30days
+echo "### SECTION-3d: - Then cleanup Array-backup-folder,, delete files older than 30days"
+# then cleanup destination,, delete files older than 10days
 echo "# - Destination: - " $destination
 find "$destination"* -mtime +30 -exec rm -rfv {} \;
 
 echo ""
 echo ""
 echo "# - done for today"
+
 ```
 ----
 </details>
