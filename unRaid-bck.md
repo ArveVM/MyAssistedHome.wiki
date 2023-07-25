@@ -40,25 +40,35 @@ Stop dockers, create copy of flash-drive and create tar-files with selected dock
 
   ### Functionality required:
   1. unRaid-plugin CA Backup/Restore Appdata
-  4. Target-folder for backups ( /user/bck_staging/ )
+<img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/469035dd-64d4-4b20-be0b-543b977d24d9">
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/fc0e32fc-2757-4ab0-8e14-460f2523909b">
+
+
+  2. Target-folder for backups ( /user/bck_staging/ )
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/b7594846-a2ae-41d8-bb05-7da0f12f328f">
+
 
   #### Setup CA-appdata:
+
+  **Main:**
+
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/a209f7ce-4ae5-493f-8202-a6d0aaecad5f">
   
-  <img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/8f6154e4-b8a1-4fc4-b9ef-1c19dd50b652">
+  **Pr container:**
+  Skip=yes for HomeAssistant,, use HA's backup method
+  StartOrder,,, must start Mosquitto before Z2m and Frigate
+
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/cbb2cc4f-5c0d-4468-9ee6-b9fdb9772fa4">
 
 
+  Exclude updates on critical containers (ad-guard, Duplicacy, Frigate, HA, Mosquitto, Ngnix Proxy Manager, z2m )
 
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/a2628d3c-5aaf-4eef-9199-dac750b75631">
+
+
+  **Custom bla bla**
  
-  Excluded content:
-  ```ruby
-  /mnt/user/appdata/ha1/,/mnt/user/appdata/ha6
-  ```
-
-  #### Setup CA-appdata-Advanced
-
-  Exclude the HA-dockers from restart - as they have seprate backup procedure
-
-  <img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/d2020dc4-6b2a-48ee-b710-a65b5d84dcec">
+<img width="547" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/25290d55-2555-495f-8bd2-2cb44033b870">
 
   ---
 
