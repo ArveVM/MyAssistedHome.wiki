@@ -68,7 +68,7 @@ Stop dockers, create copy of flash-drive and create tar-files with selected dock
 
   **Custom bla bla**
  
-<img width="547" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/25290d55-2555-495f-8bd2-2cb44033b870">
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/25290d55-2555-495f-8bd2-2cb44033b870">
 
   ---
 
