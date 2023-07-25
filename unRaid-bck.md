@@ -174,8 +174,15 @@ echo ""
 echo "# - done for today"
 
 ```
+### Schedule:
+
+<img width="999" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/c04c9318-f803-414b-8917-34b83f6696ea">
+
+
 ----
 </details>
+
+
 
 
 # Backup-jobs:
