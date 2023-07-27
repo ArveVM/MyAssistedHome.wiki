@@ -4,10 +4,10 @@
 ### HA-hardware/OS/Storage:
 - OS:     unRaid 6.12.2
 - Casing: 
-  - InterTech 4U-4408: [specs](https://www.inter-tech.de/productdetails-142/4U-4408_EN.html), 2x4 hot-swap bays with 2xSFF-8087, - [manual}(https://download.gigabyte.com/FileList/Manual/mb_manual_z690-gx-series_e_1002.pdf?v=09160dc4b5477d99eca79de3eb05a70b)
+  - InterTech 4U-4408: [specs](https://www.inter-tech.de/productdetails-142/4U-4408_EN.html), 2x4 hot-swap bays with 2xSFF-8087
   - Corsair RM750e PSU
 - System:
-  - Gigabyte Z690 Gaming X DDR4 rev1.1 [specs](https://www.gigabyte.com/Motherboard/Z690-GAMING-X-DDR4-rev-11#kf)
+  - Gigabyte Z690 Gaming X DDR4 rev1.1 [specs](https://www.gigabyte.com/Motherboard/Z690-GAMING-X-DDR4-rev-11#kf) -- [manual](https://download.gigabyte.com/FileList/Manual/mb_manual_z690-gx-series_e_1002.pdf?v=09160dc4b5477d99eca79de3eb05a70b)
   - i5-13500 - stock cooler
   - 2x8 GiB, Kingston FURY Beast RGB DDR4-3200
 - Storage:
