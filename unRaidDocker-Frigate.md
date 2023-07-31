@@ -5,7 +5,24 @@ by downloading https://github.com/AlexxIT/go2rtc/releases/download/v1.6.2/go2rtc
 #thanksthomas
 
 ---
+move DB:
+1. create folder /appdata/frigate/db 
+2. add docker path
 
+<img width="491" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/18eb3ab3-a1d1-4685-8827-b0fe7db1c37e">
+
+3. add to config.yaml
+```
+# Move DB to NVME-disk - configure path to /db in docker-config
+database:
+  path: /db/frigate.db
+```
+
+
+<img width="1204" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/735664ca-caf9-47de-8204-7e5ee7445b7e">
+
+
+---
 
 
 
