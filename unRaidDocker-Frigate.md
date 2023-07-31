@@ -1,4 +1,14 @@
 
+Upgrading go2rtc 
+
+by downloading https://github.com/AlexxIT/go2rtc/releases/download/v1.6.2/go2rtc_linux_amd64 to /appdata/frigate (and rename to go2rtc - and restart docker)
+#thanksthomas
+
+---
+
+
+
+
 partly sharing the Frigate-config, for mrKim  :)
 
 
