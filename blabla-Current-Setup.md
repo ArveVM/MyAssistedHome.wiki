@@ -7,11 +7,12 @@
   - InterTech 4U-4408: [specs](https://www.inter-tech.de/productdetails-142/4U-4408_EN.html), 2x4 hot-swap bays with 2xSFF-8087
   - Corsair RM750e PSU
 - System:
-  - Gigabyte Z690 Gaming X DDR4 rev1.1 [specs](https://www.gigabyte.com/Motherboard/Z690-GAMING-X-DDR4-rev-11#kf) -- [manual](https://download.gigabyte.com/FileList/Manual/mb_manual_z690-gx-series_e_1002.pdf?v=09160dc4b5477d99eca79de3eb05a70b)
+  - Gigabyte Z690 Gaming X DDR4 rev1.1 [specs](https://www.gigabyte.com/Motherboard/Z690-GAMING-X-DDR4-rev-11#kf) and [manual](https://download.gigabyte.com/FileList/Manual/mb_manual_z690-gx-series_e_1002.pdf?v=09160dc4b5477d99eca79de3eb05a70b)
   - i5-13500 - stock cooler
   - 2x8 GiB, Kingston FURY Beast RGB DDR4-3200
 - Storage:
   - 1TB WD Black SN770 M.2 PCIe 4.0 NVMe » Appdata/System
+  - 1TB WD Black SN770 M.2 PCIe 4.0 NVMe » Download
   - motherboard sata connected:
     - 128gb SSD for cashe download: Lite-On LCS-128L9S - 520/320 MB/s Read/Write - 94K/75K IOPS
     - 128gb SSD for backup-staging: Kingston SV300S37A/120G - 450/450 MB/s Read/Write - 85K/55K IOPS
