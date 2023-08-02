@@ -26,6 +26,13 @@ Placeholder for unRaid tips and tricks
   #### No Linux-guy,, so need some guidance/cheatcodes:
   - https://kinsta.com/blog/linux-commands/#linux-commands-cheat-sheet
 
+  - PuTTY - client for external login unraid terminal 
+  - console/terminal is "different" for unRaid and for dockers,, so it contains only functionality "from where started"
+
+  - htop      for å sjå kva som skjer
+    - CTRL+C   for å avslutte
+
+
   - df -h
     ```
     root@unraid1:~# df -h
