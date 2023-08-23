@@ -1,6 +1,7 @@
 # Structured quick links:
 
 [[Home]]  
+
 [[1.0-Disclaimer]]   
 [[1.1-Mentors-and-Inspirators]]  
 [[1.2-Config-Principle]]  
