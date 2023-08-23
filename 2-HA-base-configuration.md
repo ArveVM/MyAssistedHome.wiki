@@ -1,4 +1,4 @@
-This file is about my configuration, the principles I have selected to use.
+This file is about my configuration, the implementation of principles I have selected to use.
 <br />
 
 <br />
