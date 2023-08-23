@@ -11,12 +11,10 @@
 [[2.2 HA Presentation]]   
 [[2.3 HA Functionality]]
 
-HomeAssistant:
-- [[3-Solutions]]  
+[[3-Solutions]]  
 
 
 Self-hosting:
 - insert about server/storage/virtualization
 - and restore/Backup
 - insert about network
-
