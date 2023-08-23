@@ -11,9 +11,10 @@
   - i5-13500 - stock cooler
   - 2x8 GiB, Kingston FURY Beast RGB DDR4-3200
 - Storage:
-  - 1TB WD Black SN770 M.2 PCIe 4.0 NVMe » Appdata/System
-  - 1TB WD Black SN770 M.2 PCIe 4.0 NVMe » Download
-  - motherboard sata connected:
+  - mobo PCIe 4.0 M.2 connected:
+    - 1TB WD Black SN770 M.2 PCIe 4.0 NVMe » Appdata/System
+    - 1TB WD Black SN770 M.2 PCIe 4.0 NVMe » Download
+  - mobo sata connected:
     - 128gb SSD for cashe download: Lite-On LCS-128L9S - 520/320 MB/s Read/Write - 94K/75K IOPS
     - 128gb SSD for backup-staging: Kingston SV300S37A/120G - 450/450 MB/s Read/Write - 85K/55K IOPS
   - LSI 9211-8i 6G SAS HBA    (running at 5Gt/s due to pcieX4  (LnkSta: Speed 5GT/s, Width x4 (downgraded) [see Vlad's comment](https://www.facebook.com/groups/217132562182318/permalink/1383651422197087/)
