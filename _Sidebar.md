@@ -1,7 +1,8 @@
 # Structured quick links:
 
 [[Home]]  
-[[Mentors-and-Inspirators]]  
+[[0.0-Disclaimer]]
+[[1.1-Mentors-and-Inspirators]]  
 
 HomeAssistant:
 - [[1-Configuration]]  
@@ -17,4 +18,3 @@ Self-hosting:
 
 [[8-General-info]]
 
-[[9-Disclaimer]]
