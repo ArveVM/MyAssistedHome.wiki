@@ -11,6 +11,7 @@
 |**Background/setup:**|
 |[[0.0-Disclaimer]] |Because everyone has one ;)|
 |[[1.1-Mentors-and-Inspirators]] |Well earned tribute to a bunch of people!!|
+|[[1.2-Config-Principle]] | My Config principle; 'Functionality and Solutions'|
 |||
 |[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
 |[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
