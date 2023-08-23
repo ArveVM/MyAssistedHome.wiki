@@ -8,7 +8,7 @@
 [[1.4-The-journey]]
 
 [[2.1-HA-base-configuration]]    
-[[2.2 HA Presentation]]
+[[2.2 HA Presentation]]   
 [[2.3 HA Functionality]]
 
 HomeAssistant:
