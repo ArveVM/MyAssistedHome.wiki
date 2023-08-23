@@ -89,7 +89,7 @@ By using YAML-dashboard it opens up a few more tools one can use:
  
 #### My implementation:
 
-   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
+   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/mob_dashboard.yaml) 
    - node_anchor to re-use code
 
  --- 
@@ -116,7 +116,7 @@ By using YAML-dashboard it opens up a few more tools one can use:
    - HACS; tabbed-card
  
 #### My implementation:
-   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/mob_dashboard.yaml) 
+   - use "!include" to map/reuse files; [mob_dashboard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/mob_dashboard.yaml) 
    - node_anchor to re-use code
    - area-cards, one card pr area with colored chips for status of most important stuff. 
     - Then drilldown with popups
