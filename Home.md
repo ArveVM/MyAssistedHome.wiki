@@ -16,7 +16,7 @@
 |[[1.4 The journey]] | Setup and configuration history |
 |||
 |[[2-HA-base-configuration]] | Basic startup and practical approach to principles |
-|[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
+|||
 |[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
 |[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
 |[[4-Functionality]] |About added functionality required to produce Solutions|
