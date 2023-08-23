@@ -16,7 +16,7 @@
 |[[1.4 The journey]] | Setup and configuration history |
 |||
 |[[2.1-HA-base-configuration]] | Basic startup and practical approach to principles |
-|[[2.2 HA Presentation]] | How |
+|[[2.2 HA Presentation]] | Dashboard and card setup / menhods |
 |||
 |[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
 |[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
