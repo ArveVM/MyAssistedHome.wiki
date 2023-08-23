@@ -10,6 +10,7 @@
 | V3 |[unRaid, UI Minimalist, All in on "Functionality & Solutions"](#v3-unraid-ui-minimalist-all-in-on-functionality--solutions)|
 | V4 |[Creating Solutions-trinity, Solutions GUI-input, Mushroom dashboard, Card-reuse, Node-anchors](#v4-creating-solutions-trinity-solutions-gui-input-mushroom-dashboard-card-reuse-node-anchors)|
 | V5 |[Wiki-doc, test-env, Core, MariaDB, Statistics](v5-wiki-doc-test-environment-core-mariadb-statistics)|
+| V6 |[Purify setup](v6-purify-setup)|
 
 <br />
 <br />
