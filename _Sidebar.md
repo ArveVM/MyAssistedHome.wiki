@@ -1,6 +1,6 @@
 # Structured quick links:
 
-[[Home]]  
+[[Home]]    
 
 [[1.0-Disclaimer]]   
 [[1.1-Mentors-and-Inspirators]]  
