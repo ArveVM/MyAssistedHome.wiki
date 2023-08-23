@@ -17,12 +17,16 @@
     - 128gb SSD for cashe download: Lite-On LCS-128L9S - 520/320 MB/s Read/Write - 94K/75K IOPS
     - 128gb SSD for backup-staging: Kingston SV300S37A/120G - 450/450 MB/s Read/Write - 85K/55K IOPS
   - LSI 9211-8i 6G SAS HBA    (running at 5Gt/s due to pcieX4  (LnkSta: Speed 5GT/s, Width x4 (downgraded) [see Vlad's comment](https://www.facebook.com/groups/217132562182318/permalink/1383651422197087/)
-    - 10tb WD red plus (parity)
-    - 2*4tb WD red (data)
-    - 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings
-  - USB-connected
-    - 1tb usb-drive for backup: WD WD10000EB035-01 Elements
+    - Array parity: 10tb WD red plus 7200rpm (WDC_WD101EFBX)
+    - Array data: 
+      - 10tb WD red plus 7200rpm (WDC_WD101EFBX)
+      - 2 x 4tb WD red 5400rpm (WDC_WD40EFAX)
+      - 1 x 4tb HGST 7200rpm (HGST_HUS724040ALA640)
+    - pool-Frigate: 80gb really old Segate Barracuda for Frigate NVR snapshots/recordings (ST380815AS)
+  - USB-connected:
+    - 1tb usb-drive for backup: (WDC_WD10EADS, Caviar Green 5400rpm in usb-enclosure, separate power-supply)
 - other
+  - m.2 pcie coral tpu 
   - USB:
     - Zigbee USB-stick: Sonoff3p -> zigbee2mqtt-docker
     - Edge TPU: Coral USB Accelerator -> Frigate-docker
