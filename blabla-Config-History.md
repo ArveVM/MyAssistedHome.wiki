@@ -14,6 +14,18 @@
 <br />
 <br />
 
+## v6: Purify setup
+### Aug 2023;
+- Re-arranged dashboard,, moved from avm_yaml/ to /config - to avoid confusion around the actuall purpose of avm_yaml (which was perfectly clear at one time,, but now seems silly ;) )
+- going to move screenshots of cards to dashboard-folder to keep better track of documentation, card-yaml and having local control of all!
+
+### July 2023;
+- Moved backup to separate disk, use unraid-script to cleanup number of backups and to enable local disaster recovery
+- Investigating restriction card for adding solution-cards where setup-parameters are not available for non-admin-users -> starting creating Kid-dashboards
+
+<br />
+<br />
+
 ## v5: Wiki-doc, test-environment, Core, Statistics
 ### May 2023;
 - Moved to HA-template for HA-core-docker in unRaid
