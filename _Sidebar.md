@@ -13,6 +13,9 @@
 [[2.3 HA Functionality]]
 
 [[3-Solutions]]  
+[3.1 General solutions](3-Solutions#general-solutions)
+
+
 
 
 Self-hosting:
