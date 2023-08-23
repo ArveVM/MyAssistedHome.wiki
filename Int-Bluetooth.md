@@ -1,4 +1,3 @@
-                                                  ArveVM, 11.sept.2022
 # Bluetooth-integration
 [Official HA-documentation](https://www.home-assistant.io/integrations/bluetooth/)
 
@@ -16,3 +15,4 @@ See furthter documentation on each integration
 
 
 
+                                                  ArveVM, 11.sept.2022
