@@ -1,7 +1,7 @@
 # Structured quick links:
 
 [[Home]]  
-[[0.0-Disclaimer]]
+[[0.0-Disclaimer]]   
 [[1.1-Mentors-and-Inspirators]]  
 
 HomeAssistant:
