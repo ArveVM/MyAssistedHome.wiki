@@ -2,7 +2,7 @@
 
 
 ### HA-hardware/OS/Storage:
-- OS:     unRaid 6.12.2
+- OS:     unRaid 6.12.3
 - Casing: 
   - InterTech 4U-4408: [specs](https://www.inter-tech.de/productdetails-142/4U-4408_EN.html), 2x4 hot-swap bays with 2xSFF-8087
   - Corsair RM750e PSU
