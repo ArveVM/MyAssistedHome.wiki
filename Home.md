@@ -15,7 +15,8 @@
 |[[1.3-Current-Setup]] | My current home server setup|
 |[[1.4 The journey]] | Setup and configuration history |
 |||
-|[[2-HA-base-configuration]] | Basic startup and practical approach to principles |
+|[[2.1-HA-base-configuration]] | Basic startup and practical approach to principles |
+|[[2.2 HA Presentation]] | How |
 |||
 |[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
 |[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
