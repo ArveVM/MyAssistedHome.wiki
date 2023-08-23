@@ -13,13 +13,10 @@
 
 HomeAssistant:
 - [[3-Solutions]]  
-- [[4-Functionality]]
 
 
 Self-hosting:
 - insert about server/storage/virtualization
 - and restore/Backup
 - insert about network
-
-[[8-General-info]]
 
