@@ -11,7 +11,6 @@
 [[2.2 HA Presentation]]
 
 HomeAssistant:
-- [[2-Presentation]]  
 - [[3-Solutions]]  
 - [[4-Functionality]]
 
