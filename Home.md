@@ -17,10 +17,9 @@
 |||
 |[[2.1-HA-base-configuration]] | Basic startup and practical approach to principles |
 |[[2.2 HA Presentation]] | Menhods around YAML-dashboard, Mushroom and Popup's|
+|[[2.3-HA Functionality]] |About added functionality required to produce Solutions|
 |||
-|[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
 |[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
-|[[4-Functionality]] |About added functionality required to produce Solutions|
 |||
 |[[8-General-info]] |Yeah, some blabla|
 |||
