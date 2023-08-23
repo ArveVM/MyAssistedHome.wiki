@@ -61,6 +61,19 @@
 <br />
 <br />
 
+
+
+## v5 config:
+- mrT - mentor extraordinare, pushed to move to ha-core-docker, github-issues and wiki-docs- thanks ;)
+<br />
+<br />
+
+## v6 config:
+- mrT - mentor extraordinare, pushed to move docker-doc to separate solution - thanks ;)
+<br />
+<br />
+
+
 **Further acknowlegement is added in config wherever appliacable**   
 
 **I've tried to add references to persons or sources whenever I've stolen something ;)**
