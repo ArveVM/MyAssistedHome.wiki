@@ -9,7 +9,7 @@
 |Chapters   |Description/purpose |
 |----------|-----------------------------|
 |**Background/setup:**|
-|[[Mentors-and-Inspirators]] |Well earned tribute to a bunch of people!!|
+|[[1.1-Mentors-and-Inspirators]] |Well earned tribute to a bunch of people!!|
 |||
 |[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
 |[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
