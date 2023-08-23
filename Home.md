@@ -21,7 +21,6 @@
 |||
 |[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
 |||
-|[[8-General-info]] |Yeah, some blabla|
 |||
 |||
 
