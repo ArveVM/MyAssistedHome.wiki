@@ -37,8 +37,8 @@ By using YAML-dashboard it opens up a few more tools one can use:
    - HA-integration: Lovelace
  
 #### My implementation:
-   - [Dashboard-folder](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard)
-   - [lovelace.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/integrations/lovelace.yaml)
+   - [Dashboard-folder](https://github.com/ArveVM/MyAssistedHome/tree/master/dashboard)
+   - [lovelace.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/integrations/lovelace.yaml)
      - adding YAML-config in addition to GUI to my setup
 
  ---
