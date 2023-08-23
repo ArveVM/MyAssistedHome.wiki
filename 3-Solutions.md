@@ -1,5 +1,5 @@
 Read more about solution in:
-- Configuration: [[1-Configuration#solutions-main]]
+- Configuration: [[2.1 HA base configuration#solutions main]]
 - My config principles: [[1.2 Config Principle]]
 <br />
 <br />
