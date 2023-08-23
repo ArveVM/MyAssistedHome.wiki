@@ -13,6 +13,7 @@
 |[[1.1-Mentors-and-Inspirators]] |Well earned tribute to a bunch of people!!|
 |[[1.2-Config-Principle]] | My Config principle; 'Functionality and Solutions'|
 |[[1.3-Current-Setup]] | My current home server setup|
+|[[1.4 The journey]] | Setup and configuration history |
 |||
 |[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
 |[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
