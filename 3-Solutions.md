@@ -1,6 +1,6 @@
 Read more about solution in:
 - Configuration: [[1-Configuration#solutions-main]]
-- My config principles: [[My-Config-principles]]
+- My config principles: [[[1.2 Config Principle]]
 <br />
 <br />
 
