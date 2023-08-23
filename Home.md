@@ -9,6 +9,7 @@
 |Chapters   |Description/purpose |
 |----------|-----------------------------|
 |**Background/setup:**|
+|[[0.0-Disclaimer]] |Because everyone has one ;)|
 |[[1.1-Mentors-and-Inspirators]] |Well earned tribute to a bunch of people!!|
 |||
 |[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
@@ -19,7 +20,7 @@
 |[[8-General-info]] |Yeah, some blabla|
 |||
 |||
-|[[9-Disclaimer]] |Because everyone has one ;)|
+
 <br />
 <br />
 
