@@ -36,7 +36,7 @@ This file is about my configuration, the implementation of principles I have sel
 
 ### Why:
  - Read my config principles :) 
-   - [[blabla-Config-Principles]]
+   - [[1.2-Config-Principle]]
  
 ### How:
 
@@ -46,8 +46,8 @@ This file is about my configuration, the implementation of principles I have sel
 
  
 #### My implementation:
-   - [packages-folder](https://github.com/ArveVM/HomeAssistantConfig4/tree/master/avm_yaml/packages)
-   - [configuration.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/configuration.yaml)
+   - [packages-folder](https://github.com/ArveVM/MyAssistedHome/tree/master/packages)
+   - [configuration.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/configuration.yaml)
  ---
 <br />
 <br />
@@ -97,7 +97,7 @@ For each Solution documented, there should be referenced which functionality is 
 
 ### Why:
  - Read my config principles :) 
-   - [My config principles](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/blablabla/config_principles.md) 
+   - [[1.2-Config-Principle]]
  <br /> 
 
 ### How:
@@ -146,7 +146,8 @@ For each Solution documented, there should be referenced which functionality is 
    - GitHub-repo to share to   (it's free, but you have to register an account)
  
 #### My implementation:
-   - [AVM_yaml-folder](https://github.com/ArveVM/HomeAssistantConfig4/tree/master/avm_yaml)
+   - Packages-folder for yaml-files with config
+   - Dashboard-folder with dashboards, views, cards and chips (and screenshot of them)
    - my own secrets.yaml - and config principle to store personally sensitive information there and refer to it, so that rest of config is sharable
    - create public GitHub repo
    - create .gitignore-file to remove private or sensitive stuff (also remove db and other install-like stuff - it is only config that is interresting for others
