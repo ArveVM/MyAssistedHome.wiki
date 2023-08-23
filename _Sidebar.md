@@ -7,7 +7,8 @@
 [[1.3-Current-Setup]]  
 [[1.4-The-journey]]
 
-[[2-HA-base-configuration]]
+[[2.1-HA-base-configuration]]
+[[2.2 HA Presentation]]
 
 HomeAssistant:
 - [[2-Presentation]]  
