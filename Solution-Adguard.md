@@ -70,5 +70,5 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
 <br />
 
 ## Solution history
-May 2023: Initial setup  
-Aug 2023: Improved card, better overview of timer, improved solution documentation
+- Aug 2023: Improved card, better overview of timer, improved solution documentation
+- May 2023: Initial setup  
