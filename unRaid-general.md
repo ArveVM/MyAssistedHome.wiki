@@ -30,8 +30,10 @@ Placeholder for unRaid tips and tricks
   - PuTTY - client for external login unraid terminal 
   - console/terminal is "different" for unRaid and for dockers,, so it contains only functionality "from where started"
 
-  - htop      for å sjå kva som skjer
-    - CTRL+C   for å avslutte
+  - htop       for å sjå kva som skjer
+    - CTRL+C   for å avslutte HTOP
+    - Issue:   htop viser prosesser som "heng"  
+      Fix:     kill -9 4482     (der 4489 = PID)
 
 
   - df -h
