@@ -57,7 +57,7 @@ Focus so far have been on:
 <br />
 
 ## Improvements planned/project queue and history:
-- blabla
+- n/a
 
 <br />
 
