@@ -15,17 +15,16 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
 <details>
   <summary> Click to unfold list of booring requirements, tips etc </summary>
   
-  #### Functionality required (other than what is builtin in my version of HA):
-  - Docker with Adguard (or Adguard-addon in HAOS/supervised)
+  #### Functionality used (other than what is builtin in my version of HA):
+  - Adguard Docker (or add-on in HAOS/supervised)
   - [Adguard-integration](https://www.home-assistant.io/integrations/adguard/)
   - HACS: browser mod - for popup-functionality (now updated to browser_mod v2)
   - HACS: custom:multiple-entity-row
   - HACS: custom:fold-entity-row
   - HACS: custom:auto-entities
-  - Packages-integration, to copy entire yaml-config in one file
-  Optional
-  - Dashboard:
-    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
+  - [Packages-folder] (https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#packages-core-structure), to copy entire yaml-config in one file
+  - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) 
+    - as an option you can copy dashboard-config to UI-dashboard/card - but not if !include is used,,
 
   <br />
  
