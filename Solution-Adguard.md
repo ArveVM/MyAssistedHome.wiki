@@ -21,7 +21,7 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
   ### Functionality used (other than what is builtin in my version of HA):
   - Adguard Docker (or add-on in HAOS/supervised)
   - [Adguard-integration](https://www.home-assistant.io/integrations/adguard/)
-  - HACS: browser mod - for popup-functionality (now updated to browser_mod v2)
+  - HACS: browser mod - for popup-functionality
   - HACS: custom:multiple-entity-row
   - HACS: custom:fold-entity-row
   - HACS: custom:auto-entities
