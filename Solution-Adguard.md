@@ -62,7 +62,13 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
 <br />
 
 
-## improvements planned/project queue:
+## Improvements planned/project queue:
 - Better documentation of server/docker setup
-- might do something with history/graphs  etc?
-- slight adjustment towards new layout (this is not good at all :( )
+- Might do something with history/graphs  etc?
+- Slight adjustment towards new layout (this is not good at all :( )
+
+<br />
+
+## Solution history
+May 2023: Initial setup  
+Aug 2023: Improved card, better overview of timer, improved solution documentation
