@@ -38,29 +38,29 @@ Focus so far have been on:
 <br />
 
 ## How it works (for me):
-- Initial setup:
-  - blabla
-
-
-### HAstats-YAML line count
-|Card preview | Card |Config  |
-| --------| ------------ |----- |
-|<img width="267" alt="image" src="https://user-images.githubusercontent.com/96014323/213894001-746ff150-d97b-44ce-b7d4-06a3b5f9f83e.png"> |[HAstats_yaml_lines_card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_yaml_lines_card.yaml) |
-
-
+- Adguard docker in unRaid. 
+- Adguard integration in HA (point to docker ip/port)
+- Adguard-yaml file with config for automation/pause
+- Adguard card (see below)
+  - use card to toggle on/off or pause filtering as needed  
+  - se stats for blockages etc
+  - link to github-wiki for further documentation
 <br />
+
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
+|  <img width="100" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_disabled.png"> | [adguard_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/cf0de17ac859307839b2e6dc53f9c2f600baf11a/dashboard/sol_cards/adguard_chip.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
+|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_compact.png"> |[adguard_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/adguard_card.yaml)|- n/a <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid <br /> - [adguard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/adguard.yaml) |Turn 'Protection' on/off <br/> Turn 'Filtering' on/off <br/> Pause 'Filtering' for timespan set in settings (expand line with timer to adjust pause-setting |
+|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_unfolded.png"> | | adguard_card.yaml unfolded |
+
 <br />
 
 ## Improvements planned/project queue and history:
 - blabla
-<details>
-  <summary> Solution history </summary>
-  
-  ### Implementation/creation:
-  - May 2023
 
-  ### Improvement:
-  - June 2023:
-    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
-   
-</details>
+<br />
+
+## Solution history
+May 2023: Initial setup  
+Aug 2023: Improved card, better overview of timer, improved solution documentation
+
