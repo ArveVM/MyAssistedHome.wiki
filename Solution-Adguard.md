@@ -14,8 +14,11 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
 ### Requirements/install tips/troubleshooting:
 <details>
   <summary> Click to unfold list of booring requirements, tips etc </summary>
-  
-  #### Functionality used (other than what is builtin in my version of HA):
+
+  ### [How to copy/install one of my solutions](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#how-to-copyinstall-one-of-my-solutions)
+  <br />
+
+  ### Functionality used (other than what is builtin in my version of HA):
   - Adguard Docker (or add-on in HAOS/supervised)
   - [Adguard-integration](https://www.home-assistant.io/integrations/adguard/)
   - HACS: browser mod - for popup-functionality (now updated to browser_mod v2)
@@ -29,7 +32,7 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
   <br />
  
   #### template-editor test-code:
-  nah,,
+  n/a
 
   ---
 
