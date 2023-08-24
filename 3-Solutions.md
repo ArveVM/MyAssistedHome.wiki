@@ -51,7 +51,7 @@ Read more about solution in:
 
 # Backend Solutions:
 - [[Solution-HAstats]] - my HA-instance's stats of sensor-count and yaml-line-count development  
-- [[Solution-AdGuard]] - Enable HA-control of AdGuard
+- [[Solution-AdGuard]] SL3- Enable HA-control of AdGuard
 - Network - capacity
 - [[Solution-HomeServer-tools]] - Server - load/capacity
 
