@@ -48,6 +48,7 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
 - Adguard card (see below)
   - use card to toggle on/off or pause filtering as needed  
   - se stats for blockages etc
+  - link to github-wiki for further documentation
 <br />
 <br />
 
