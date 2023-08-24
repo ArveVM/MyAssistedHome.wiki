@@ -50,9 +50,7 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
   - se stats for blockages etc
   - link to github-wiki for further documentation
 <br />
-<br />
 
-### AdGuard in HA:
 |Card preview    |Card |Config|
 | --------| ------------ |----- |
 |  ![](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_disabled.png) ![](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_red.png) | [adguard_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/cf0de17ac859307839b2e6dc53f9c2f600baf11a/dashboard/sol_cards/adguard_chip.yaml)  |   Adguard chip, red if filtering is off |
