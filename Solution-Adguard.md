@@ -16,44 +16,36 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
   <summary> Click to unfold list of booring requirements, tips etc </summary>
   
   #### Functionality required (other than what is builtin in my version of HA):
-  - https://www.home-assistant.io/integrations/adguard/
+  - Docker with Adguard (or Adguard-addon in HAOS/supervised)
+  - [Adguard-integration](https://www.home-assistant.io/integrations/adguard/)
   - HACS: browser mod - for popup-functionality (now updated to browser_mod v2)
-  - HACS: custom:button-card
+  - HACS: custom:multiple-entity-row
+  - HACS: custom:fold-entity-row
   - HACS: custom:auto-entities
+  - Packages-integration, to copy entire yaml-config in one file
   Optional
   - Dashboard:
     * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
 
   <br />
  
-  #### To install you should:
-  - Installed AdGuard docker
-  - Installed HA Adguard-integration
-  - add config to AdGuard-docker  
-  - created chip/popup to view status
-  - first set up packages/solutions as specified elsewhere in my brilliant documentation. 
-  - copy and insert code for card whereever suitable for your installation
-  - redo/change to your naming standards  :)
-
-  <br />
-  
   #### template-editor test-code:
   nah,,
 
-  <br />
+  ---
 
-  #### Other info:
-  maybe someday I will document the docker-setup and adguard-config  ;),, just maybe,,,  
 </details>
 
-<br />
+
 <br />
 
 ## How it works (for me):
-- Add Adguard docker in unRaid. 
-- Add Adguard integration in HA (point to docker ip/port)
-- Add Adguard card (see below)
-  - use card to toggle on/off as needed  
+- Adguard docker in unRaid. 
+- Adguard integration in HA (point to docker ip/port)
+- Adguard-yaml file with config for automation/pause
+- Adguard card (see below)
+  - use card to toggle on/off or pause filtering as needed  
+  - se stats for blockages etc
 <br />
 <br />
 
