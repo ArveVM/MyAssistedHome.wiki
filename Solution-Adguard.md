@@ -23,7 +23,7 @@ Adguard should be named "DNS and Adblocker", because that is the actual solution
   - HACS: custom:fold-entity-row
   - HACS: custom:auto-entities
   - [Packages-folder](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#packages-core-structure), to copy entire yaml-config in one file
-  - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) 
+  - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) - easy share config, can use !include and re-use cards
     - as an option you can copy dashboard-config to UI-dashboard/card - but not if !include is used,,
 
   <br />
