@@ -1,20 +1,49 @@
-                                                  ArveVM, November.2022
-# Kid S - change linen
-
-
-## Why Kid S change linen??  
+### Why??  
 Start of collecting repeatig tasks with warnings and alert. Kid S is a bit irregular in thimes of "now we need to change". 
-So this Solution is 
-- logging when last changed
-- setting for how long between changes
-- setting for creating todo or not   (prereq is the ToDo-Solution)
-- setting for how far ahead of due-date todo-task should be created
-- setting for creating alert if overdue
+So this Solution is enabling:
+- logg date when last changed
 - calculation of time to change
 - card which show how long time until next due-date
+- toggle to verify changed  (will reset timer and task set to done)
+- a few settings are nessesary:
+  - setting for how long between changes
+  - setting for creating todo or not   (prereq is the ToDo-Solution) 
+  - setting for how far ahead of due-date todo-task should be created
+  - setting for creating alert if overdue
 
 
-Todo-principle copied code from Remi theawsomegarage
+
+### Credits/inspiration:
+- Remi theawsomegarage, Facebook-group; Home Assistant
+
+
+### Requirements/install tips/troubleshooting:
+<details>
+  <summary> Click to unfold list of booring requirements, tips etc </summary>
+
+  ### [How to copy/install one of my solutions](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#how-to-copyinstall-one-of-my-solutions)
+  <br />
+
+  ### Functionality used (other than what is builtin in my version of HA):
+  - HACS: browser mod - for popup-functionality
+  - HACS: custom:multiple-entity-row
+  - HACS: custom:fold-entity-row
+  - HACS: custom:auto-entities
+  - [Packages-folder](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#packages-core-structure), to copy entire yaml-config in one file
+  - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) - easy share config, can use !include and re-use cards
+    - as an option you can copy dashboard-config to UI-dashboard/card - but not if !include is used,,
+
+  <br/>
+ 
+  #### template-editor test-code:
+  n/a
+
+  ---
+
+</details>
+
+<br/>
+
 
 
 ## Solution-Yaml:
@@ -54,21 +83,36 @@ Dropdown2 - change settings:
 ---
 
 
+
+<br/>
+
+## How it works (for me):
+- .yaml file with config for automation/reset etc
+- Chip/Card (see below)
+  - view how long til change is due
+  - use card to toggle changed linen
+  - configure settings (days, alerts/warnings on/off)
+  - link to github-wiki for further documentation
+
+<br />
+
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
+|  <img width="100" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_disabled.png"> | [adguard_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/cf0de17ac859307839b2e6dc53f9c2f600baf11a/dashboard/sol_cards/adguard_chip.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
+|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_compact.png"> |[adguard_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/adguard_card.yaml)|- [adguard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/adguard.yaml) <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid |Turn 'Protection' on/off <br/> Turn 'Filtering' on/off <br/> Pause 'Filtering' for timespan set in settings (expand line with timer to adjust pause-setting |
+|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_unfolded.png"> | | adguard_card.yaml unfolded |
+
+<br />
+
+## Improvements planned/project queue:
 # project queue - improvements planned:
 - fix alert side of things
 - node anchors and general prefix-text (hastely pulished as input to Remi :) )
 - quality check on prereq,, change to new std for folded-prereqs
 
+<br />
 
-# Credits/inspiration:
-- Remi theawsomegarage, Facebook-group; Home Assistant
- 
+## Solution history
+- Aug 2023: Improved card, better overview of timer, improved solution documentation
+- Nov 2022: Initial setup  
 
-# prereq:
-- browser mod - for popup-functionality
-- custom:multiple-entity-row - for multiple entities in one row in a card
-- custom:fold-entity-row     - for fold-entity-rows
-- UI minimalist - for templates (on chip),, should be easy to remove/adopt to your own themes
-
-# template-editor test-code:
-nah,,
