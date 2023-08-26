@@ -2,15 +2,11 @@
 Start of collecting repeatig tasks with warnings and alert. Kid S is a bit irregular in thimes of "now we need to change". 
 So this Solution is enabling:
 - logg date when last changed
-- calculation of time to change
+- calculation of time to next change (with setting of how long)
+- warning X-days before (todo-task to Solution-ToDo) (with setting of how long and on/off)
+- Alert if overdue (with setting on/off)
 - card which show how long time until next due-date
 - toggle to verify changed  (will reset timer and task set to done)
-- a few settings are nessesary:
-  - setting for how long between changes
-  - setting for creating todo or not   (prereq is the ToDo-Solution) 
-  - setting for how far ahead of due-date todo-task should be created
-  - setting for creating alert if overdue
-
 
 
 ### Credits/inspiration:
@@ -52,7 +48,7 @@ So this Solution is enabling:
 - automation to turn on todo when limit is reached
 - automation to reset date when todo is completed
 
-
+input_boolean
 
 ## Dashboard(s):
 Normal usage through the ToDo-solution,, with a chip that indicates there are tasks todo.
