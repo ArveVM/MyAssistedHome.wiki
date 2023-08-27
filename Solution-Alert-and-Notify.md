@@ -1,6 +1,8 @@
 ## Why
 gather information on alerts
 
+use concept from this guy??    https://community.home-assistant.io/t/simple-and-effective-alerting/394027
+
 Starting point is kitchen_fridge.yaml
 
 ... move toDo-soltion to "dismissable alerts"?
