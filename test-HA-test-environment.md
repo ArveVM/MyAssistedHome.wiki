@@ -6,10 +6,11 @@ Restore prod to test:
 4 modify test-config:
   - Modify external access &   - modify web-interace:
     - secrets.yaml:   
+      - HA_ip:
       - HA_server_port:
       - HA_internal_url:
       - HA_external_url:
-
+      - hallway_nest_hub_cast1:
   - GUI: Settings / System / Network / HomeAssistantURL - update 'internet' to actual HA external URL  (leave local Network automatic)
 
 
