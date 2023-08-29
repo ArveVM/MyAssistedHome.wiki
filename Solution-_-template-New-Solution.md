@@ -1,11 +1,17 @@
 ### Why  
 - Just write some words on why,,
 
+<br/>
+
 Focus so far have been on: 
 - clarify what has been priority
 
+<br/>
+
 ### Credits/inspiration:
 - add names/links
+
+<br/>
 
 ### Requirements/install tips/troubleshooting:
 <details>
