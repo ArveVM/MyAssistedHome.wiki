@@ -18,7 +18,7 @@ Read more about solution in:
 - [[Solution-ToDo]] - Create dynamic todo-list on other solutions status-entities (let other solutions poulate this card with tasks and status')
 - [[Solution-Mail]] SL3 - Which days do we get mail delivered ?
 - [[Solution-MinRenovasjon]] - When is the different types of garbage due for pickup ?
-- [[Solution-Guest-wifi-code-presentation]] - Present guest-wifi logon/QR
+- [[Solution Guest wifi code presentation]] SL3 - Present guest-wifi logon/QR
 - Whole house:
   - [[Solution-House-Lights]]
   - All heaters 
