@@ -1,4 +1,4 @@
-                                               ArveVM, May.2023
+                              
 # Posten
 
 <br />
@@ -92,3 +92,21 @@ sensor:
     scan_interval: 57600
     value_template: "{{ value_json.nextDeliveryDays }}"
 ```
+
+
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
+|  <img width="100" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/mail_chip"> | [mail_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/mail_chip.yaml)  |   Mushroom chip, gren if mail-day <br/> Click to show mail-card | Add to dashboard(s) as entry point for solution <br/> Easy view of mailday-status |
+|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/mail_card"> | [mail_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/mail_card.yaml)  |   Card to show next mail days | Add to dashboard(s) as entry point for solution <br/> Easy view of mailday-status |
+
+
+<br/>
+
+## Improvements planned/project queue:
+- n/a
+
+<br />
+
+## Solution history
+- Aug 2023: Improved card, better overview of timer, improved solution documentation
+- May 2023: Initial setup
