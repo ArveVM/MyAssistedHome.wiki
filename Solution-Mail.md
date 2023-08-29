@@ -54,6 +54,7 @@ Focus so far have been on:
 
 ## How it works (for me):
 - HACS-integration; [Homeassistant-Posten](https://github.com/BobTheShoplifter/HomeAssistant-Posten)
+  - Configure to fetch data for your home-adress
 - Card-Chip, green color and icon the day of mail-delivery.
 - Card with days ahead with post-delivery showing
 
