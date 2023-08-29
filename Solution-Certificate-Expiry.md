@@ -9,7 +9,7 @@ Focus so far have been on:
 <br/>
 
 ### Credits/inspiration:
-- add names/links
+- Thomas, both forh setup external access/certificates, and for the intro to the integration to monitor ;)
 
 <br/>
 
@@ -21,12 +21,9 @@ Focus so far have been on:
   <br/>
 
   ### Functionality used (other than what is builtin in my version of HA):
-  - Adguard Docker (or add-on in HAOS/supervised)
-  - [Adguard-integration](https://www.home-assistant.io/integrations/adguard/)
+  - Certificate expiry - integration
   - HACS: Lovelace-Mushroom card-package
   - HACS: browser mod - for popup-functionality
-  - HACS: custom:multiple-entity-row
-  - HACS: custom:fold-entity-row
   - HACS: custom:auto-entities
   - [Packages-folder](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#packages-core-structure), to copy entire yaml-config in one file
   - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) - easy share config, can use !include and re-use cards
@@ -55,9 +52,8 @@ Focus so far have been on:
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|  <img width="100" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_disabled.png"> | [adguard_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/cf0de17ac859307839b2e6dc53f9c2f600baf11a/dashboard/sol_cards/adguard_chip.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
-|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_compact.png"> |[adguard_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/adguard_card.yaml)|- [adguard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/adguard.yaml) <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid |Turn 'Protection' on/off <br/> Turn 'Filtering' on/off <br/> Pause 'Filtering' for timespan set in settings (expand line with timer to adjust pause-setting |
-|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_unfolded.png"> | | adguard_card.yaml unfolded |
+|  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/e19bd53c-a137-451e-8883-00b4138695c0"> | [cert_expiry_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/cert_expiry_chip.yaml)  |   Mushroom chip | Add to dashboard(s) as entry point for solution | 
+| <img width="1200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/0304fcac-fa8a-4898-aa1e-7a7640c5ee2c"> | [cert_expiry_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/cert_expiry_card.yaml)|Cert-expiry-integration configured in GUI | View list of certificates sorted by the one first to expire <br/> Link to Solution documentation|
 
 <br/>
 
