@@ -57,7 +57,7 @@ Focus so far have been on:
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
 | <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/23c9bc34-f953-40cc-ae5b-6af03d574e1d"> |[guest_wifi_chip](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/guest_wifi_chip.yaml) | n/a |  Mushroom chip | Add to dashboard(s) as entry point for solution |
-|<img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/2fbb990a-4a64-4888-9971-a5ce2690fd02">|[guest_wifi_card](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/sol_cards/guest_wifi_card.yaml) | Only config in Router|
+|<img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/2fbb990a-4a64-4888-9971-a5ce2690fd02">|[guest_wifi_card](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/guest_wifi_card.yaml) | Only config in Router|
 
 <br/>
 
