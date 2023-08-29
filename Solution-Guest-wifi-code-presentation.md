@@ -1,37 +1,32 @@
-                                               ArveVM, May.2023
-
-# Guest wifi presentation
-
-<br />
-
-## Intro:
 ### Why  
 - Present guest-wifi code to visitors, enable easy logon to wifi
 
 Focus so far have been on: 
 - create guest-wifi, enable sharing on HA-dashboard
 
+<br/>
+
 ### Credits/inspiration:
 - mrKim for simple solution to share in HA
 - Crosstalk solution for guides on setup guest-wifi 
 
-### Requirements/install tips:
+<br/>
+
+### Requirements/install tips/troubleshooting:
 <details>
   <summary> Click to unfold list of booring requirements, tips etc </summary>
-  
-  #### Functionality required (other than what is builtin in my version of HA):
-  - Browser mod for popup
-  - yaml-dashboard for use of of !include  :)
 
-  #### Optional:
-  - Dashboard:
-    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
-  
+  ### [How to copy/install one of my solutions](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#how-to-copyinstall-one-of-my-solutions)
+  <br/>
+
+  ### Functionality used (other than what is builtin in my version of HA):
+  - HACS: browser mod - for popup-functionality
+  - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) - easy share config, can use !include and re-use cards
   <br />
  
-  #### To install you should:
-  - copy and insert code for card whereever suitable for your installation
-  - redo/change to your naming standards  :)
+
+  ### Functionality used (other than what is builtin in my version of HA):
+  - HACS: Lovelace-Mushroom card-package
   
   <br />
   
@@ -57,18 +52,21 @@ Focus so far have been on:
   - Save the screenshot in the local image folder in HA (/www/images for me)
   - then made chip just so show wifi-icon to add to different dashboards. Click on chip show popup with wifi card that holds QR-code and the wifi name/pwd
 
-<br />
-<br />
+<br/>
 
-### Show guest wifi-code
-|Card/chip preview | Dashboard-conf | Config  |
-| --------| ------------ |----- |
-| <img width="30" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/23c9bc34-f953-40cc-ae5b-6af03d574e1d"> |[guest_wifi_chip](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/guest_wifi_chip.yaml) | n/a|
-|<img width="200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/2fbb990a-4a64-4888-9971-a5ce2690fd02">|[guest_wifi_card](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/guest_wifi_card.yaml) | Only config in Router|
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
+| <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/23c9bc34-f953-40cc-ae5b-6af03d574e1d"> |[guest_wifi_chip](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/guest_wifi_chip.yaml) | n/a |  Mushroom chip | Add to dashboard(s) as entry point for solution |
+|<img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/2fbb990a-4a64-4888-9971-a5ce2690fd02">|[guest_wifi_card](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/sol_cards/guest_wifi_card.yaml) | Only config in Router|
 
+<br/>
 
-<br />
-<br />
-
-## improvements planned/project queue:
+## Improvements planned/project queue:
 - next level might be to adopt some youtubers auto-change password-scripts, so that UDMP is changing guest password every day, and create/upload new picture for the logon-card,, but that is really far down the project queue :)
+- or implement new picture-entity and integration to unifi-controller somehow
+
+<br/>
+
+## Solution history
+- Aug 2023: Improved card, better overview of timer, improved solution documentation
+- May 2023: Initial setup 
