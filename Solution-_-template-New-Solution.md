@@ -42,7 +42,6 @@ Focus so far have been on:
 </details>
 
 <br/>
-<br/>
 
 ## How it works (for me):
 - Adguard docker in unRaid. 
