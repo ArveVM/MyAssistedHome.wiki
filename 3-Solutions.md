@@ -16,9 +16,9 @@ Read more about solution in:
 - [[Solution-Cameras]] - Setup Frigate, connection to cameras and card-setup
 - [[Solution-Plants]] - Get standard settings for each plant, and report thresholds - and present usefull info in cards
 - [[Solution-ToDo]] - Create dynamic todo-list on other solutions status-entities (let other solutions poulate this card with tasks and status')
-- [[Solution-Mail]] SL3 - Which days do we get mail delivered ?
+- [[Solution-Mail]] - Which days do we get mail delivered ?
 - [[Solution-MinRenovasjon]] - When is the different types of garbage due for pickup ?
-- [[Solution Guest wifi code presentation]] SL3 - Present guest-wifi logon/QR
+- [[Solution Guest wifi code presentation]] - Present guest-wifi logon/QR
 - Whole house:
   - [[Solution-House-Lights]]
   - All heaters 
@@ -50,8 +50,8 @@ Read more about solution in:
 <br />
 
 # Backend Solutions:
-- [[Solution-HAstats]] - my HA-instance's stats of sensor-count and yaml-line-count development  
-- [[Solution-AdGuard]] SL3- Enable HA-control of AdGuard
+- [[Solution HAstats]] - my HA-instance's stats of sensor-count and yaml-line-count development  
+- [[Solution AdGuard]] - Enable HA-control of AdGuard
 - Network - capacity
-- [[Solution-HomeServer-tools]] - Server - load/capacity
+- [[Solution HomeServer tools]] - Server - load/capacity
 
