@@ -60,6 +60,7 @@ Focus so far have been on:
 ## Improvements planned/project queue:
 - implement alert to warn if less then a month left
 - implement colour codes on chip
+- add link/navigation to integration in card ??
 
 <br/>
 
