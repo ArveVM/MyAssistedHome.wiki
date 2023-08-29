@@ -26,17 +26,13 @@ Focus so far have been on:
   <br/>
   
   #### template-editor test-code:
-  nah,,
-  
-  <br/>
+  n/a
 
-  #### Other info:
-  nah,,
-  
-  
+  ---
+
 </details>
 
-<br/>
+
 <br/>
 
 ## How it works (for me):
