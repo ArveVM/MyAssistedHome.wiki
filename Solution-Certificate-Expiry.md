@@ -53,12 +53,13 @@ Focus so far have been on:
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
 |  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/e19bd53c-a137-451e-8883-00b4138695c0"> | [cert_expiry_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/cert_expiry_chip.yaml)  |   Mushroom chip | Add to dashboard(s) as entry point for solution | 
-| <img width="1200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/0304fcac-fa8a-4898-aa1e-7a7640c5ee2c"> | [cert_expiry_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/cert_expiry_card.yaml)|Cert-expiry-integration configured in GUI | View list of certificates sorted by the one first to expire <br/> Link to Solution documentation|
+| <img width="1200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/0304fcac-fa8a-4898-aa1e-7a7640c5ee2c"> | [cert_expiry_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/cert_expiry_card.yaml)|Cert-expiry-integration configured in GUI | - View list of certificates sorted by the one first to expire <br/> - Link to Solution documentation|
 
 <br/>
 
 ## Improvements planned/project queue:
 - implement alert to warn if less then a month left
+- implement colour codes on chip
 
 <br/>
 
