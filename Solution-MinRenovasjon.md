@@ -62,8 +62,8 @@ Focus so far have been on:
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-| <img width="40" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/19a79c7d-7ab2-40a1-8a0e-a0b89bf331e5">|[MinRenovasjon_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/minrenovasjon_chip.yaml) | n/a | Mushroom chip, add to dashboard(s) as entry point for solution, <br/> click to expand card <br/> - red if bin-day <br/> - orange if tomorrow <br/> - else disabled |
-| <img width="400" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/232d00a9-0f46-40e0-b1b0-2a8f7506ebe1"> |[MinRenovasjon_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/minrenovasjon_card.yaml) || Overview of different types of trash-collection for  100 days <br/> (some limitation in integration on #of collections pr type!) |
+| <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/19a79c7d-7ab2-40a1-8a0e-a0b89bf331e5">|[MinRenovasjon_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/minrenovasjon_chip.yaml) | n/a | Mushroom chip, add to dashboard(s) as entry point for solution, <br/> click to expand card <br/> - red if bin-day <br/> - orange if tomorrow <br/> - else disabled |
+| <img width="1000" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/232d00a9-0f46-40e0-b1b0-2a8f7506ebe1"> |[MinRenovasjon_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/minrenovasjon_card.yaml) || Overview of different types of trash-collection for  100 days <br/> (some limitation in integration on #of collections pr type!) |
 
 <br/>
 
