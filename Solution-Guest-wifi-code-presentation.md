@@ -20,20 +20,15 @@ Focus so far have been on:
   <br/>
 
   ### Functionality used (other than what is builtin in my version of HA):
+  - HACS: Lovelace-Mushroom card-package
   - HACS: browser mod - for popup-functionality
   - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) - easy share config, can use !include and re-use cards
-  <br />
- 
-
-  ### Functionality used (other than what is builtin in my version of HA):
-  - HACS: Lovelace-Mushroom card-package
-  
-  <br />
+  <br/>
   
   #### template-editor test-code:
   nah,,
   
-  <br />
+  <br/>
 
   #### Other info:
   nah,,
@@ -41,8 +36,8 @@ Focus so far have been on:
   
 </details>
 
-<br />
-<br />
+<br/>
+<br/>
 
 ## How it works (for me):
 - Initial setup:
