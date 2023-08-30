@@ -50,8 +50,8 @@ Focus so far have been on:
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|  <img width="100" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_disabled.png"> | [adguard_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/cf0de17ac859307839b2e6dc53f9c2f600baf11a/dashboard/sol_cards/adguard_chip.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
-|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_compact.png"> |[adguard_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/adguard_card.yaml)|- [adguard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/adguard.yaml) <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid |Turn 'Protection' on/off <br/> Turn 'Filtering' on/off <br/> Pause 'Filtering' for timespan set in settings (expand line with timer to adjust pause-setting <br/> Link to Solution documentation|
+|  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/80414c2d-21bc-4355-8cbc-939495431f17"> | [team_tracker_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/team_tracker_chipcard.yaml)  |   Mushroom chip| Add to dashboard(s) as entry point for solution |
+|  <img width="1000" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/15a0a538-91df-4fab-907d-7521071d26e5">> |[team_tracker_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/team_tracker_chipcard.yaml)|Team Tracker-integration configured in GUI | Se when next game is <br/> Link to Solution documentation|
 
 <br/>
 
