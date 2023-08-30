@@ -50,8 +50,8 @@ Focus so far have been on:
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/80414c2d-21bc-4355-8cbc-939495431f17"> | [team_tracker_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/team_tracker_chipcard.yaml)  |   Mushroom chip| Add to dashboard(s) as entry point for solution |
-|  <img width="1000" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/15a0a538-91df-4fab-907d-7521071d26e5">> |[team_tracker_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/team_tracker_chipcard.yaml)|Team Tracker-integration configured in GUI | Se when next game is <br/> Link to Solution documentation|
+|  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/80414c2d-21bc-4355-8cbc-939495431f17"> | [team_tracker_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/team_tracker_chipcard.yaml)  |   Mushroom chip| Add to dashboard(s) as entry point for solution |
+|  <img width="1000" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/15a0a538-91df-4fab-907d-7521071d26e5">> |[team_tracker_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/team_tracker_chipcard.yaml)|Team Tracker-integration configured in GUI | Se when next game is <br/> Link to Solution documentation|
 
 <br/>
 
