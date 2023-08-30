@@ -41,7 +41,8 @@ Focus so far have been on:
 <br/>
 
 ## How it works (for me):
-- Setup integration with favourite league/team-combination
+- Setup integration in GUI with favourite league/team-combination
+  - it will create sensor with information which the card can visualize
 - Chips to get easy access
 - Card - from hacs to view status (pre-, during-, post-match)
   - link to github-wiki for further documentation
