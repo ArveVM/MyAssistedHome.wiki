@@ -19,6 +19,7 @@ Read more about solution in:
 - [[Solution-Mail]] - Which days do we get mail delivered ?
 - [[Solution-MinRenovasjon]] - When is the different types of garbage due for pickup ?
 - [[Solution Guest wifi code presentation]] - Present guest-wifi logon/QR
+- [[Solution Team Tracker]] - Favourite sport-team information
 - Whole house:
   - [[Solution-House-Lights]]
   - All heaters 
