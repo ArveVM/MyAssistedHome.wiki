@@ -3,7 +3,7 @@
 - Need a way for the wife to control AdGuard (read; disable ad-blocking), so integrated it to HA and made a chip/popup from which we can control/disable adguard/filtering.
 
 #### What is AdGuard?  
-Adguard should be named "DNS and Adblocker", because that is the actual solution provided. However,, the wife have been presented Adguard at an earlier stage, and renaming to solution provided would cause confusion - so I'll stick to solution-name= tech which provides = Adguard
+Adguard should be named "DNS and Adblocker", because that is the actual solution provided. However,, the wife have been presented Adguard at an earlier stage, and renaming to solution provided would cause confusion - so I'll stick to solution-name= tech which provides = Adguard   
 [About Adguard](https://adguard.com/en/welcome.html)
 <br />
 
