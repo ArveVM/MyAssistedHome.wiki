@@ -62,7 +62,8 @@ Stats of how many entities pr domain are in my HA-instance, by ArveVM
 - [HAstats-main](#hastats-main) - Gather all sub-solutions in one card. Tabbed card with sub-solutions on each tab. One tab with reference to this GitHub-repo for documentation-purposes
 - [HAstats-Integrations](#hastats-integrations) - Counter of integrations loaded. Graphed long term history. PopUp with list of all current integrations, with load-times at startup/reload|
 - [HAstats-Enteties By Domain](#hastats-entities-by-domain-ebd) - Counter of entities pr domain. Grouped and presented 5 most "important". Graphed long term history. PopUp with list of all current integrations, with load-times at startup/reload.
-- [HAstats-DB](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/packages/solutions/hastats.md#hastats-db) - Track size of Recorder DataBase. 
+- [HAstats Yaml line count](#hastats-yaml-line-count) - Count yaml-lines for config and dashboard. 
+- [HAstats-DB](#hastats-db) - Track size of Recorder DataBase. 
 <br />
 <br />
 
