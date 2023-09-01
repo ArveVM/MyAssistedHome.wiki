@@ -85,25 +85,29 @@ Stats of how many entities pr domain are in my HA-instance, by ArveVM
 <br/>
 
 ## HAstats-Integrations
-(sub-solution)  
-Start-time integration gives sensor with attributes of all loaded integration and their "startup-time".  
-Using history-explorer-graph with long-term statistics enabled, so the configured sensor with long term statistics enabled are visible.  
+- Sub-solution, own card and config-yaml
+- Start-time integration gives sensor with attributes of all loaded integration and their "startup-time".  
+- Using history-explorer-graph with long-term statistics enabled, so the configured sensor with long term statistics enabled are visible.  
 
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
 |   insert card-picture| insert card-link | link to yaml-config| list use-cases <br/>- Link to Solution documentation|
-|  <img width="268" alt="image" src="https://user-images.githubusercontent.com/96014323/213888773-1a695b5d-7955-4c1c-b4b0-12a4e21f83d2.png"> |[HAstats_integrations_card](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/hastats_integrations_card.yaml)|[HAstats_integrations.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hastats_integrations.yaml) | - view development in number of integrations <br/> - click to list all integrations |
-|<img width="316" alt="image" src="https://user-images.githubusercontent.com/96014323/213888991-09ed22f6-dd4e-4095-8800-51b47aae3da1.png">|Popup "Integrations by startup-time"|| - list all integrations <br/> - see startup-times (dependencies will heavily skew this!!) |
+|   <img width="600" alt="image" src="https://user-images.githubusercontent.com/96014323/213888773-1a695b5d-7955-4c1c-b4b0-12a4e21f83d2.png"> |[HAstats_integrations_card](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/hastats_integrations_card.yaml)|[HAstats_integrations.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hastats_integrations.yaml) | - view development in number of integrations <br/> - click to list all integrations |
+|   <img width="600" alt="image" src="https://user-images.githubusercontent.com/96014323/213888991-09ed22f6-dd4e-4095-8800-51b47aae3da1.png">|Popup "Integrations by startup-time"|| - list all integrations <br/> - see startup-times (dependencies will heavily skew this!!) |
 
 <br/>
 
 ## HAstats-Entities By Domain (ebd)
-|Card preview | Card |Config  |
-| --------| ------------ |----- |
-|<img width="261" alt="image" src="https://user-images.githubusercontent.com/96014323/213890691-5e39a084-b6c3-403b-a264-cbd3fb7a9aeb.png"> |[HAstats_ebd_card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_entities_by_domain_card.yaml) |[hastats_ebd.yaml](https://github.com/ArveVM/MyAssistedHome/tree/master/packages/solutions/hastats_ebd.yaml)|
-|<img width="301" alt="image" src="https://user-images.githubusercontent.com/96014323/213891309-5a815a73-2ceb-4997-a2c6-904856c35446.png">|Popup "Total"||
-|<img width="301" alt="image" src="https://user-images.githubusercontent.com/96014323/213891466-fa4ceb80-8916-4471-9b60-ac3b88dd609f.png">|Popup "Sensors"||
+- Sub-solution, own card and config-yaml
+- Manually created sensors to count entities pr respective domains.  
+- Using history-explorer-graph with long-term statistics enabled, so the configured sensor with long term statistics enabled are visible.  
+
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
+|   insert card-picture| insert card-link | link to yaml-config| list use-cases <br/>- Link to Solution documentation||<img width="261" alt="image" src="https://user-images.githubusercontent.com/96014323/213890691-5e39a084-b6c3-403b-a264-cbd3fb7a9aeb.png"> |[HAstats_ebd_card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_entities_by_domain_card.yaml) |[hastats_ebd.yaml](https://github.com/ArveVM/MyAssistedHome/tree/master/packages/solutions/hastats_ebd.yaml)|
+|   <img width="600" alt="image" src="https://user-images.githubusercontent.com/96014323/213891309-5a815a73-2ceb-4997-a2c6-904856c35446.png">|Popup "Total"||
+|   <img width="600" alt="image" src="https://user-images.githubusercontent.com/96014323/213891466-fa4ceb80-8916-4471-9b60-ac3b88dd609f.png">|Popup "Sensors"||
 |<img width="297" alt="image" src="https://user-images.githubusercontent.com/96014323/213891537-2f5b7a3b-3efd-4c7f-89aa-e55dd60b0765.png">|Popup "Automations"||
 ||etc on scripts and lights||
 
