@@ -85,20 +85,18 @@ Stats of how many entities pr domain are in my HA-instance, by ArveVM
 <br/>
 
 ## HAstats-Integrations
-(sub-solution)
-|Card preview | Card |Config  |
-| --------| ------------ |----- |
-|<img width="268" alt="image" src="https://user-images.githubusercontent.com/96014323/213888773-1a695b5d-7955-4c1c-b4b0-12a4e21f83d2.png"> |[HAstats_int_card](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/solutions/hastats_integrations_card.yaml)|[HAstats_integrations.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hastats_integrations.yaml) |
-|<img width="316" alt="image" src="https://user-images.githubusercontent.com/96014323/213888991-09ed22f6-dd4e-4095-8800-51b47aae3da1.png">|Popup "Integrations by startup-time"||
+(sub-solution)  
+Start-time integration gives sensor with attributes of all loaded integration and their "startup-time".  
+Using history-explorer-graph with long-term statistics enabled, so the configured sensor with long term statistics enabled are visible.  
 
-|Input    | Created      | 
-| --------| ------------ |
-|n/a      |sensor.hastats_db_size
 
-Using history-explorer-graph with long-term statistics enabled, so the configured sensor with long term statistics enabled are visible.
-<br />
-<br />
-<br />
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
+|   insert card-picture| insert card-link | link to yaml-config| list use-cases <br/>- Link to Solution documentation|
+|  <img width="268" alt="image" src="https://user-images.githubusercontent.com/96014323/213888773-1a695b5d-7955-4c1c-b4b0-12a4e21f83d2.png"> |[HAstats_integrations_card](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/hastats_integrations_card.yaml)|[HAstats_integrations.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hastats_integrations.yaml) | - view development in number of integrations <br/> - click to list all integrations |
+|<img width="316" alt="image" src="https://user-images.githubusercontent.com/96014323/213888991-09ed22f6-dd4e-4095-8800-51b47aae3da1.png">|Popup "Integrations by startup-time"|| - list all integrations <br/> - see startup-times (dependencies will heavily skew this!!) |
+
+<br/>
 
 ## HAstats-Entities By Domain (ebd)
 |Card preview | Card |Config  |
