@@ -134,7 +134,7 @@ NB; sensor.hastats_ebd_total_checksum   - counts sum of grouped-sensors in senso
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|   <img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/10485384-c5cb-42e2-bcf5-37b41071e44f">|[HAstats_db_card](https://github.com/ArveVM/MyAssistedHome/tree/master/dashboard/sol_cards/hastats_db_card.yaml) | [hastats_db.yaml](https://github.com/ArveVM/MyAssistedHome/tree/master/packages/solutions/hastats_db.yaml)| - view development in DB-size |
+|   <img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/10485384-c5cb-42e2-bcf5-37b41071e44f">|[HAstats_db_card](https://github.com/ArveVM/MyAssistedHome/tree/master/dashboard/sol_cards/hastats_db_card.yaml) | [hastats_db.yaml](https://github.com/ArveVM/MyAssistedHome/tree/master/packages/solutions/hastats_db.yaml)| view development in: <br/>- DB-size <br/>- states <br/>- longterm-statistics <br/>- short-term-statistics|
 
 <br/>
 
