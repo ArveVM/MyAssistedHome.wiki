@@ -91,7 +91,7 @@ Stats of how many entities pr domain are in my HA-instance, by ArveVM
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|   <img width="600" alt="image" src="https://user-images.githubusercontent.com/96014323/213888773-1a695b5d-7955-4c1c-b4b0-12a4e21f83d2.png"> |  [HAstats_integrations_card](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/hastats_integrations_card.yaml) | [HAstats_integrations.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hastats_integrations.yaml) | - view development in number of integrations <br/> - click to list all integrations |
+|   <img width="400" alt="image" src="https://user-images.githubusercontent.com/96014323/213888773-1a695b5d-7955-4c1c-b4b0-12a4e21f83d2.png"> |  [HAstats_integrations_card](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/hastats_integrations_card.yaml) | [HAstats_integrations.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hastats_integrations.yaml) | - view development in number of integrations <br/> - click to list all integrations |
 |   <img width="600" alt="image" src="https://user-images.githubusercontent.com/96014323/213888991-09ed22f6-dd4e-4095-8800-51b47aae3da1.png">|Popup "Integrations by startup-time" | - list all integrations <br/> - see startup-times (dependencies will heavily skew this!!) |
 
 <br/>
