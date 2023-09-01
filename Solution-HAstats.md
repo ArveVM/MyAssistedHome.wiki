@@ -142,8 +142,13 @@ NB; sensor.hastats_ebd_total_checksum   - counts sum of grouped-sensors in senso
 
 
 
-## improvements planned/project queue:
+## Improvements planned/project queue:
 - might want to move the system_monitor.yaml sensors here (as there is no config of the integration)
-- get some way to add yaml-sensors to statistics-graph (like the template-sensors with class measurement
 - change 'float(default=0)'  to 'float(0)'    - no reason to keep the default ?
 - change to monthly graphs when I get several months of data   (or just keep floating line?? )
+
+<br/>
+
+## Solution history
+- Aug 2023: Improved card, better overview, improved solution documentation
+- Sept 2022: Initial setup  
