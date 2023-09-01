@@ -1,17 +1,69 @@
-### Why Home Assistant Statistics??  
+### Why ??  
 - I'm actually rather fond of numbers and looking at development through history of a journey from an number perspective
 - So I googled a bit, and found something I found useful, and created a 'solution' for hastats. And then split it into a few sub-solutions just for structure.
-<br />
+
+<br/>
+
+### Credits/inspiration:
+- https://community.home-assistant.io/t/lazy-mans-entity-count-something-screwy/174886
+- Erlend Sellie's notions of "+10' lines config" - trigger "how big is mine?" - and if I end up with +400 automations - I can look back and see when it happened ;)
+
+<br/>
+
+### Requirements/install tips:
+<details>
+  <summary> Click to unfold list of booring requirements, tips etc </summary>
+  
+  ### [How to copy/install one of my solutions](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#how-to-copyinstall-one-of-my-solutions)
+  <br/>
+
+  #### Functionality required (other than what is builtin in my version of HA):
+  - HACS: Lovelace-Mushroom card-package
+  - HACS: browser mod - for popup-functionality
+  - HACS: Start_time
+  - HACS: custom:tabbed-card
+  - HACS: custom:auto-entities
+  - HACS: custom:history-explorer-card
+  - [Packages-folder](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#packages-core-structure), to copy entire yaml-config in one file
+  - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) - easy share config, can use !include and re-use cards
+    - as an option you can copy dashboard-config to UI-dashboard/card - but not if !include is used,,
+    
+  <br/>
+  
+  #### template-editor test-code:
+  (because HA-team is constantly adding new functionality/domains,, it is useful to get to check/verify that we actually got all configured with sensors,,,)
+```ruby
+_____________________________________________________________________
+Stats of how many entities pr domain are in my HA-instance, by ArveVM
+
+
+# check ONE specific domain:
+   Automations =  {{ states.automation | count}}
+
+# check ALL domain:
+  {%- for domain in states | map(attribute='domain') | unique %}
+  {{ domain ~ 's : ' ~ states[domain] | count }}
+  {%- endfor %}
+  {{ '  Total: ' ~ states | count }}    
+
+# check ALL domain (sorted, but with lines between :( ):
+  {% for domain in states | map(attribute='domain') | unique | sort %}
+  {{ domain ~ 's : ' ~ states[domain] | count }}
+  {% endfor %}
+  {{ '  Total: ' ~ states | count }}
+ 
+```
+
+</details>
+
+<br/>
 
 ### Table of contents:
-|Chapter   | Description/purpose                |
-| --------| ----------------------------------- |
-|[HAstats-main](#hastats-main)      |Gather all sub-solutions in one card   <br /> Tabbed card with sub-solutions on each tab <br /> One tab with reference to this GitHub-repo for documentation-purposes|
-|[HAstats-Integrations](#hastats-integrations)      |Counter of integrations loaded  <br /> Graphed long term history <br /> PopUp with list of all current integrations, with load-times at startup/reload|
-|[HAstats-Enteties By Domain](#hastats-entities-by-domain-ebd)      |Counter of entities pr domain <br /> Grouped and presented 5 most "important" <br /> Graphed long term history <br /> PopUp with list of all current integrations, with load-times at startup/reload|
-|[HAstats-DB](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/packages/solutions/hastats.md#hastats-db)|Track size of Recorder DataBase|
-|[Requirements&install-tips](#requirementsinstall-tips)|Some guidance on what is required and how to install (not at all my biggest priority to keep this up to date, but at least I have tried somehow ;)|
-|[Credits and inspiration](#creditsinspiration)|Listing the particular support, ideas, resources that I have to thank especially for this Solution|
+- [HAstats-main](#hastats-main) - Gather all sub-solutions in one card. Tabbed card with sub-solutions on each tab. One tab with reference to this GitHub-repo for documentation-purposes
+- [HAstats-Integrations](#hastats-integrations) - Counter of integrations loaded. Graphed long term history. PopUp with list of all current integrations, with load-times at startup/reload|
+- [HAstats-Enteties By Domain](#hastats-entities-by-domain-ebd) - Counter of entities pr domain. Grouped and presented 5 most "important". Graphed long term history. PopUp with list of all current integrations, with load-times at startup/reload.
+- [HAstats-DB](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/packages/solutions/hastats.md#hastats-db) - Track size of Recorder DataBase. 
+- [Requirements&install-tips](#requirementsinstall-tips) - Some guidance on what is required and how to install (not at all my biggest priority to keep this up to date, but at least I have tried somehow ;)
 <br />
 <br />
 
@@ -19,21 +71,18 @@
 - Created sensors to count different KPI's of my HA-installations "growth". Added sensors as long term statistics - so we can see (and graph) long term trends
 - Adding sub-solutions for each type of stats, so that it is easier to grasp concept of each "kpi-group"
   - Adding card for each sub-solution
-- Adding tabbed card to combine all sub-solutions in one card.
+- Adding tabbed card to combine all sub-solutions in one card - with link to documentation.
+  - and a chip to easily place link on dashboard.
 <br />
 <br />
 
 ## HAstats-main
-|Card preview | Card |Config  |
-| --------| ------------ |----- |
-|<img width="336" alt="image" src="https://user-images.githubusercontent.com/96014323/213890190-2dc63605-e8f2-4f1f-b031-0ab61f47931e.png"> |[HAstats-card](https://github.com/ArveVM/MyAssistedHome/tree/master/avm_yaml/dashboard/solutions/hastats_card.yaml) |- n/a |
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
+|   insert card-picture| insert card-link | link to yaml-config| list use-cases <br/>- Link to Solution documentation|
+|  <img width="336" alt="image" src="https://user-images.githubusercontent.com/96014323/213890190-2dc63605-e8f2-4f1f-b031-0ab61f47931e.png"> |[HAstats-card](https://github.com/ArveVM/MyAssistedHome/tree/master/dashboard/sol_cards/hastats_card.yaml)| n/a | - Overview of all cards in a tabbed-card <br/>- Link to Solution documentation |
 
-
-One tabbed card to gather sub-solutions in one view. Added one tab for documentation
-<br />
-<br />
-<br />
-
+<br/>
 
 ## HAstats-Integrations
 (sub-solution)
@@ -105,72 +154,6 @@ Using history-explorer-graph with long-term statistics enabled, so the configure
 
 
 
-
-## Requirements/install tips:
-<details>
-  <summary> Click to unfold list of booring requirements, tips etc </summary>
-  
-  #### Functionality required (other than what is builtin in my version of HA):
-  - HACS-frontend: Mushroom
-  - HACS-frontend: Tabbed-card
-  - HACS-frontend: Browser mod2 - for popup-functionality (now updated to browser_mod v2)
-  - HACS-frontend: Auto-entities
-  - HACS-frontend: History-explorer-card
-  - Hacs-int; start_time
-    
-  #### Optional:
-  - Dashboard:
-    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card 
-  
-  <br />
- 
-  #### To install you should:
-  - first set up packages/solutions as specified elsewhere in my brilliant documentation. 
-  - then copy the 'solutions.yaml'-file specified below into a folder where it will be loaded as part of packages at next restart
-  - copy and insert code for card whereever suitable for your installation
-  - redo/change to your naming standards  :)
-  
-  <br />
-  
-  #### template-editor test-code:
-  (because HA-team is constantly adding new functionality/domains,, it is useful to get to check/verify that we actually got all configured with sensors,,,)
-```ruby
-_____________________________________________________________________
-Stats of how many entities pr domain are in my HA-instance, by ArveVM
-
-
-# check ONE specific domain:
-   Automations =  {{ states.automation | count}}
-
-# check ALL domain:
-  {%- for domain in states | map(attribute='domain') | unique %}
-  {{ domain ~ 's : ' ~ states[domain] | count }}
-  {%- endfor %}
-  {{ '  Total: ' ~ states | count }}    
-
-# check ALL domain (sorted, but with lines between :( ):
-  {% for domain in states | map(attribute='domain') | unique | sort %}
-  {{ domain ~ 's : ' ~ states[domain] | count }}
-  {% endfor %}
-  {{ '  Total: ' ~ states | count }}
- 
-```
-  
-  <br />
-
-  #### Other info:
-  nah,,
-  
-  
-</details>
-<br />
-<br />
-<br />
-
-
-## Credits/inspiration:
-- https://community.home-assistant.io/t/lazy-mans-entity-count-something-screwy/174886
-- Erlend Sellie's notions of "+10' lines config" - trigger "how big is mine?" - and if I end up with +400 automations - I can look back and see when it happened ;)
 
 
 ## improvements planned/project queue:
