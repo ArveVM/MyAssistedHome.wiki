@@ -52,7 +52,7 @@ Focus so far have been on:
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
 |  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/6e721436-d4d7-4ecc-b06d-6d3db36679ba"> | [roberto_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/roberto_chip.yaml)  |   Mushroom chip, green if charging  | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
-|  <img width="600" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/1d54e42b-63ea-4832-a8b9-b15013b1f317"> | [roberto_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/roberto_card.yaml) |- [roberto.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/roberto.yaml) | Show status <br/> Link to Solution documentation|
+|  <img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/1d54e42b-63ea-4832-a8b9-b15013b1f317"> | [roberto_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/roberto_card.yaml) |- [roberto.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/roberto.yaml) | Show status <br/> Link to Solution documentation|
 
 <br/>
 
