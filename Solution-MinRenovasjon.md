@@ -69,6 +69,7 @@ Focus so far have been on:
 
 ## Improvements planned/project queue:
 - Perhaps check out https://github.com/mampfes/hacs_waste_collection_schedule ?   It has functionality to Min Renovasjon - according to ThomasH  :)
+- might gather card and chip together in a cardchip-file,, not really going to add that card anyware without starting from the chip- will I??
 
 <br/>
 
