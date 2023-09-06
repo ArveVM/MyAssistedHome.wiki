@@ -20,6 +20,7 @@ Read more about solution in:
 - [[Solution-MinRenovasjon]] - When is the different types of garbage due for pickup ?
 - [[Solution Guest wifi code presentation]] - Present guest-wifi logon/QR
 - [[Solution Team Tracker]] - Favourite sport-team information
+- [[Solution Battery-status]] - Sorted overview of sensor's battery-status
 - Whole house:
   - [[Solution-House-Lights]]
   - All heaters 
