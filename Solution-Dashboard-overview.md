@@ -48,7 +48,7 @@ Focus so far have been on:
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
 |  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/0030cc95-72ba-4c4d-a912-8282f8e79a94"> | [dashboard_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/dashboard_chipcard.yaml)  |   Mushroom chip | Add to dashboard(s) as entry point for solution |
-|  <img width="600" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/b0a0a4f6-d696-4fe0-aeee-fa837d6f91d1"> |dashboard_chipcard expanded | Click to navigate to dashboard/views <br/> Link to Solution documentation|
+|  <img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/b0a0a4f6-d696-4fe0-aeee-fa837d6f91d1"> |dashboard_chipcard expanded | Click to navigate to dashboard/views <br/> Link to Solution documentation|
 
 <br/>
 
