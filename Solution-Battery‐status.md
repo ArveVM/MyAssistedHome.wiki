@@ -50,7 +50,7 @@ Focus so far have been on:
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|  <img width="19" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/6d30b2e4-40b7-4ce5-a738-3d6c9a846f9a"> | [battery_status_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/battery_status_chip.yaml)  |   Mushroom chip | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
+|  <img width="200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/6d30b2e4-40b7-4ce5-a738-3d6c9a846f9a"> | [battery_status_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/battery_status_chip.yaml)  |   Mushroom chip | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
 | <img width="600" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/1642bda5-2fc5-4694-bc2a-b6e09c09bcbe">|[battery_status_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/battery_status_card.yaml)|- Entity-naing | Quick-view of most critical devices <br/> sorted overview of status on battery-sensors <br/> Link to Solution documentation|
 
 <br/>
