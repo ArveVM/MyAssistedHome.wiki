@@ -14,7 +14,8 @@ Read more about solution in:
 
 # General solutions:
 - [[Solution Dashboard overview]] - Overview of dashboards, navigate to selected views
-- [[Solution-Cameras]] - Setup Frigate, connection to cameras and card-setup
+- [[Solution Cameras]] - Setup Frigate, connection to cameras and card-setup
+- [[Solution Roberto]] - Semi-smartness for 'dumb' robotic lawn mover.
 - [[Solution-Plants]] - Get standard settings for each plant, and report thresholds - and present usefull info in cards
 - [[Solution-ToDo]] - Create dynamic todo-list on other solutions status-entities (let other solutions poulate this card with tasks and status')
 - [[Solution-Mail]] - Which days do we get mail delivered ?
