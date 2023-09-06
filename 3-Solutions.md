@@ -13,6 +13,7 @@ Read more about solution in:
 <br />
 
 # General solutions:
+- [[Solution Dashboard overview]] - Overview of dashboards, navigate to selected views
 - [[Solution-Cameras]] - Setup Frigate, connection to cameras and card-setup
 - [[Solution-Plants]] - Get standard settings for each plant, and report thresholds - and present usefull info in cards
 - [[Solution-ToDo]] - Create dynamic todo-list on other solutions status-entities (let other solutions poulate this card with tasks and status')
