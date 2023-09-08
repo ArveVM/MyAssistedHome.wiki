@@ -53,16 +53,15 @@ Focus so far have been on:
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|  <img width="100" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_disabled.png"> | [adguard_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/cf0de17ac859307839b2e6dc53f9c2f600baf11a/dashboard/sol_cards/adguard_chip.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
-|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_compact.png"> |[adguard_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/adguard_card.yaml)|- [adguard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/adguard.yaml) <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid |Turn 'Protection' on/off <br/> Turn 'Filtering' on/off <br/> Pause 'Filtering' for timespan set in settings (expand line with timer to adjust pause-setting <br/> Link to Solution documentation|
+|  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/f1272462-b876-4b0a-a6fe-fb3cb3ae6616"> | [z2m_offline_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/z2m_offline_chipcard.yaml)  |   Mushroom chip, red if offline devices | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
+|  <img width="600" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/6502802e-427e-41f7-934d-1f5d89e0b262"> | chipcard expanded |- [z2m_offline.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/z2m_offline.yaml) <br /> - Z2m-docker configured in GUI | Get overview <br/> Link to Solution documentation|
 
 <br/>
 
 ## Improvements planned/project queue:
-- n/a
+- Better info on card
 
 <br/>
 
 ## Solution history
-- Aug 2023: Improved card, better overview of timer, improved solution documentation
-- May 2023: Initial setup  
+- Sept 2023: Initial setup  
