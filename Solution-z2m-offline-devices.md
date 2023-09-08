@@ -59,7 +59,8 @@ Focus so far have been on:
 <br/>
 
 ## Improvements planned/project queue:
-- Better info on card
+- Better info on card, perhaps list one pr line?
+- link to z2m-dashboard
 
 <br/>
 
