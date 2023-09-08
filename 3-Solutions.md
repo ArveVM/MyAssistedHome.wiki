@@ -58,4 +58,5 @@ Read more about solution in:
 - [[Solution AdGuard]] - Enable HA-control of AdGuard
 - Network - capacity
 - [[Solution HomeServer tools]] - Server - load/capacity
+- [[Solution z2m offline devices]] - Zigbee2mqtt device online-check - count, warning, list
 
