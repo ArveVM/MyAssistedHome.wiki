@@ -73,19 +73,19 @@ entities:
      (se PrimarySetup #4)
 
 6. PC/mobile; Log into Shelly-device web intercface and re-configure the generic stuff:
-     WIFI:
-       Connect to wifi; 'NoT'      (= no internet, only access to HA-server, no global NTP)
-       Set static IP; xxx.xxx.30.deviceIP
-       Set network mask; 255.255.255.0
-       Set gateway;   xxx.xxx.30.1/
-     SNTP SERVER:
-       Server;        HA-server-IP  (chrony)
-     DEVICE NAME = 'insert name of device'
-     TIME ZONE AND GEO-LOCATION:
-       Automatically detect Time zone = OFF
-       Timezone Settings = Europe/Oslo
-     ECO MODE = ON     (disable if wifi is unstable at device location)
-     Run firmware upgrade (must enable internet to NoT on firewall first)
+    - WIFI:
+      - Connect to wifi; 'NoT'      (= no internet, only access to HA-server, no global NTP)
+      - Set dynamic IP; xxx.xxx.30.deviceIP
+     - SNTP SERVER:
+       - Server;        ntp.local  (unraid-server)
+     - DEVICE NAME = 'insert name of device'
+     - TIME ZONE AND GEO-LOCATION:
+       - Automatically detect Time zone = ON
+       - Timezone Settings = Europe/Oslo
+     - ECO MODE = ON     (disable if wifi is unstable at device location)
+     - TIMER:
+       - For applicances that should be on (freezers, dryer/washers): enable Timer: AutoOn (when off-turn on after 1 seconds) - or 
+     - Run firmware upgrade (must enable internet to NoT on firewall first)
 
 7. Restart ShellyDevice to enable HA autodiscover new device
      not quite sure why a restart is required - something with network zoning that is not quite right in my config ??
