@@ -52,20 +52,11 @@
 <br />
 
 ## Use overview
-|Card preview | Card |Config  |
-| --------| ------------ |----- |
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
 |<img width="224" alt="image" src="https://user-images.githubusercontent.com/96014323/221350637-1ab5aa45-7484-4a27-83f6-f2546ca94904.png"> | pwrctrl_use_price_card.yaml |- n/a |
 |<img width="252" alt="image" src="https://user-images.githubusercontent.com/96014323/221350710-f586fd62-60f6-4f4f-810a-1855be0b2094.png"> | pwrctrl_use_card.yaml |- n/a |
 |<img width="235" alt="image" src="https://user-images.githubusercontent.com/96014323/221351081-69be65de-e401-403a-8501-e4dff239cbe2.png">|pwrctrl_use_history_card.yaml| |
-
-
-<br/>
-
-
-| Card/chip preview |        Card      |    Config      |    Use case(s)    |
-| ----------------- | ---------------- |--------------- |------------------ |
-| X | |sensor.evahan_power| instant total consumption i W from power-meter - provided by zigbee2mqtt from the [Evahan]
-
 
 <br/>
 
