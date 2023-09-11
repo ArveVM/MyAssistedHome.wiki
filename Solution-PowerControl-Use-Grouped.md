@@ -9,7 +9,7 @@ Will try to calculate ungrouped
 
 ---
 
-                                                  ArveVM, February.2023
+                                               
 # Power Control Use
 ### Why??  
 - Get control over instant usage, grouped by major consumption-groups
@@ -46,8 +46,61 @@ One tabbed card to gather sub-solutions in one view. Added one tab for documenta
 <br />
 <br />
 
-|Inp  | Created | Name | Description |
-| ----|--------|------|-------------|
+### Why  
+- Just write some words on why,,
+
+<br/>
+
+Focus so far have been on: 
+- clarify what has been priority
+
+<br/>
+
+### Credits/inspiration:
+- add names/links
+
+<br/>
+
+### Requirements/install tips/troubleshooting:
+<details>
+  <summary> Click to unfold list of booring requirements, tips etc </summary>
+
+  ### [How to copy/install one of my solutions](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#how-to-copyinstall-one-of-my-solutions)
+  <br/>
+
+  ### Functionality used (other than what is builtin in my version of HA):
+  - Powercalc-integration
+  - HACS: Lovelace-Mushroom card-package
+  - HACS: browser mod - for popup-functionality
+  - HACS: custom:multiple-entity-row
+  - HACS: custom:fold-entity-row
+  - HACS: custom:auto-entities
+  - [Packages-folder](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#packages-core-structure), to copy entire yaml-config in one file
+  - [YAML-dashboard](https://github.com/ArveVM/MyAssistedHome/wiki/2.2-HA-Presentation#both-gui-and-yaml-dashboard) - easy share config, can use !include and re-use cards
+    - as an option you can copy dashboard-config to UI-dashboard/card - but not if !include is used,,
+
+  <br/>
+ 
+  #### template-editor test-code:
+  n/a
+
+  ---
+
+</details>
+
+<br/>
+
+## How it works (for me):
+- Powercalc integration to create groups. 
+- card (see below)
+  - se stats for blockages etc
+  - link to github-wiki for further documentation
+
+<br/>
+
+
+| Card/chip preview |        Card      |    Config      |    Use case(s)    |
+| ----------------- | ---------------- |--------------- |------------------ |
 | X | |sensor.evahan_power| instant total consumption i W from power-meter - provided by zigbee2mqtt from the [Evahan](https://www.zigbee2mqtt.io/devices/HSE2905E.html)|
 |     | X       |sensor.pwrctrl_use_inst_energy|create Energy from Power (EvaHan only updates Energy hourly, so need an instant energy-sensor)|
 |     | X       |sensor.pwrctrl_use_inst_energy_hourly | sum of used energy so far this hour|
@@ -57,4 +110,14 @@ One tabbed card to gather sub-solutions in one view. Added one tab for documenta
 |     | X       |sensor.hastats_ebd_total_checksum|   - counts sum of grouped-sensors in sensors against total number of sensors and if not 0 then you are missing sensor-count for one "entity-type"|
 
 
+<br/>
 
+## Improvements planned/project queue:
+- More graphs ?
+- Get wife and kids in on the actual consumption used,,
+
+<br/>
+
+## Solution history
+- Sept 2023: Moved grouped consumption to separate yaml. Improved card, better overview of timer, improved solution documentation
+- Februaryt 2023: Initial setup  
