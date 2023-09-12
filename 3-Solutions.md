@@ -33,6 +33,12 @@ Read more about solution in:
     - With local thermostat (with input to HA)
     - Without local thermostat
     - "smart-heaters"
+- Solution - 'Situational awareness'
+  - Weather forecast
+  - Sun and Moon
+  - Tide
+  - Pollen
+  - UV
 - [[Solution-PowerControl]] - Check/group/control power usage
   - [[Solution-PowerControl-Use]] - Grouping usage now
   - [[Solution-PowerControl-Limit-Hour]] - control hourly usage (within tarriff)  
