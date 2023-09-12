@@ -19,7 +19,7 @@ it is devided into sub-packages, which in themselves perform some kind of contro
 |Chapter   | Description/purpose                |
 | --------| ----------------------------------- |
 |Parent solution| High level view - how it works|
-|[PwrCtrl Use](#XXXXXXXXXXXXXXX) |sum total usage/grouped use |
+|[[Solution-PowerControl-Use-Grouped]] | current consumption grouped, create group power-sensors and utility meters |
 |[PwrCtrl Limit](#XXXXXXXXXXXXXXX)|Limit hourly usage|
 |[PwrCtrl Mainfuse](#XXXXXXXXXXXXXXX)|Limit mainfuse capacity usage|
 
