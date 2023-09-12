@@ -1,9 +1,3 @@
-                                               ArveVM, May.2023
-# my House Lights
-
-<br />
-
-## Intro:
 ### Why  
 - Collect usage of lights into one "packcage"
 - lights are defined and controlled pr area as primary function, but this allows a central view and control
@@ -61,7 +55,7 @@ Focus so far have been on:
 ### all lights count - chip
 |Card preview | Card |Config  |
 | --------| ------------ |----- |
-|<img width="31" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/1ecbc607-1508-4424-afd6-140fde7512f5"> |[house_light_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/dashboard/area/house_light_chip.yaml) | [house.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/solutions/areas/house.yaml)|
+|<img width="31" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/1ecbc607-1508-4424-afd6-140fde7512f5"> |[house_light_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/area/house_light_chip.yaml) | [house.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/avm_yaml/packages/sol_cards/areas/house.yaml)|
 
 ### all lights count - card
 |Card preview | Card |Config  |
@@ -75,3 +69,6 @@ Focus so far have been on:
 ## improvements planned/project queue:
 - Need to coordinate with "home/away"-mode and automate booring stuff
 - complete the renaming of entities,, this looks crap :(
+
+
+         ArveVM, May.2023
