@@ -5,6 +5,9 @@ Broadlink-integration
 ## How I use this integration:  
 - Use IR-function on LHH from HA.  
 
+tip to install/setup:  https://www.youtube.com/watch?v=lWCHZm9xWno
+
+
 l functions you want to mimic
   -   NB; can add "non standard" devices and add/teach functions from remotes
 - Prereqs:
