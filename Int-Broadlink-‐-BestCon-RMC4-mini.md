@@ -21,20 +21,9 @@ no config in this file,, just explenation on how to setup/reconfigure:
    - added to wifi (IoT)
 2. Unlock device in app
 3. In HA,, the device was auto-discovered:
+
 ![image](https://github.com/ArveVM/MyAssistedHome/assets/96014323/1542b3e8-c3f8-4c15-be9a-afb7af118a8d)
 
-3. Adding Harmony Hub integration in HA
-   look for new config-file "/config/harmony_12427489.conf"
-     in that file you will find the devices/commands you can use
 
 4. Then add service-calls to activate the codes/functions you want
-
-```ruby
-action: call-service
-service: remote.send_command
-service_data:
-  entity_id: remote.hubby
-  command: PowerOn
-  device: Vie Selected
-```
-
+see kitchen_remote.yaml for sample
