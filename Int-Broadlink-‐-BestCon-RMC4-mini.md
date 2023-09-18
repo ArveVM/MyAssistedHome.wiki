@@ -1,6 +1,7 @@
 Broadlink-integration
 [Official HA-documentation](https://www.home-assistant.io/integrations/broadlink)
 
+bought two of this: https://www.aliexpress.com/item/4000223680571.html
 
 ## How I use this integration:  
 - Use IR-function on LHH from HA.  
