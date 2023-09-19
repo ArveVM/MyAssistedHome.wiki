@@ -50,5 +50,8 @@ Focus so far have been on:
 - Need to coordinate with "home/away"-mode and automate booring stuff
 - complete the renaming of entities,, this looks crap :(
 
+<br/>
 
-         ArveVM, May.2023
+## Solution history
+- Sept 2023: Improved card, improved solution documentation
+- May 2023: Initial setup 
