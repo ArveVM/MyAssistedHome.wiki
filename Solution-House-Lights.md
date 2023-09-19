@@ -35,6 +35,7 @@ Focus so far have been on:
 <br/>
 
 ## How it works (for me):
+- Lights added to light-group (and sub-groups), so one control what is counted and not
 - Showing a chip with light on/ total lights - and when click - a popup with sorted lights appear
 
 <br />
