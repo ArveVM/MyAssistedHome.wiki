@@ -4,7 +4,8 @@ Broadlink-integration
 bought two of this: https://www.aliexpress.com/item/4000223680571.html
 
 ## How I use this integration:  
-- Use IR-function on LHH from HA.  
+- send IR-function/messages from HA.
+- remote turn on/off candle-lights and change effect
 
 tip to install/setup:  https://www.youtube.com/watch?v=lWCHZm9xWno
 
@@ -12,9 +13,9 @@ tip to install/setup:  https://www.youtube.com/watch?v=lWCHZm9xWno
 l functions you want to mimic
   -   NB; can add "non standard" devices and add/teach functions from remotes
 - Prereqs:
-  - Logitech Harmony Hub installed (it's a phyisical box)
-  - Logitech Harmony App installed on your mobile phone,, and account created
-  - Some IR-stuff that need HA controlling (within range of the Hub)
+  - BestXon RMC4 mini installed and powered on (it's a phyisical box)
+  - Broadcom App installed on your mobile phone,, and account created
+  - Some IR-stuff that need HA controlling (within range of the Hub) - with a remote to learn codes (or google-ability to get the codes
 
 no config in this file,, just explenation on how to setup/reconfigure:
 
