@@ -29,6 +29,8 @@ no config in this file,, just explenation on how to setup/reconfigure:
 
 ![image](https://github.com/ArveVM/MyAssistedHome/assets/96014323/1542b3e8-c3f8-4c15-be9a-afb7af118a8d)
 
+4. learn codes    https://www.home-assistant.io/integrations/broadlink/#learning-ir-codes
+( copy b64-codes from the .storage-folder and use them,, that way we dont need the secret-broadcom-device)
 
-4. Then add service-calls to activate the codes/functions you want
-see kitchen_remote.yaml for sample
+5. Then add service-calls to activate the codes/functions you want
+see kitchen_switch3.yaml for sample
