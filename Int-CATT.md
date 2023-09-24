@@ -7,12 +7,18 @@
 Focus so far have been on: 
 - Setup catt, get continously casting/recasting,, simple dashboard to nest-hub
 
+#### Optional integrations:
+- [Google Cast](https://www.home-assistant.io/integrations/cast/) - requrire setup external access 
+- [HACS Dash-Cast](https://github.com/AlexxIT/DashCast) - not tested, got assistance from my command-line-nijas to setup catt directly ;)
+
+
 <br/>
 
 ### Credits/inspiration:
 - ThomasH
 - https://github.com/skorokithakis
 - https://www.welcometothefuture.one/videos/catt-and-home-assistant
+
 
 <br/>
 
@@ -72,6 +78,23 @@ Install is configured and run from  Packages/Integrations-folder,, catt.yaml fil
 
 <br/>
 <br/>
+
+## Issues
+- sometimes CATT-process get stuck at 100% and re-launces another process - so it might kill the server
+- kick the process in terminal/commandline on server (replace PID with process ID of the catt-process(es) that is stuck at 100%
+```
+kill -9 [PID]
+```
+
+
+
+## Improvements planned/project queue:
+- Check why 
+
+[Solution history](https://github.com/ArveVM/MyAssistedHome/wiki/Solution-Battery%E2%80%90status#solution-history)
+Sept 2023: Improved card, improved solution documentation
+May 2023: Initial setup
+
 <br/>
 <br/>
 <br/>
@@ -213,7 +236,5 @@ bug-report:
 https://github.com/home-assistant/home-assistant.io/pull/26268?fbclid=IwAR3bdgx6O76Jwws-OqdoMXNJ5Ce_WTQc_UH4Z6DuMQkvsJJOxk61rZ6lSWA
 
 
-Dash-Cast integration (HACS):
-https://github.com/AlexxIT/DashCast
 
 
