@@ -16,7 +16,7 @@ Focus so far have been on:
 <br/>
 
 ## How it works (for me):
-- [[1. Install CATT]] install catt in the HA-core-doker 
+- [[1 Install CATT]] install catt in the HA-core-doker 
 - [HACS ha-catt-fix](https://github.com/swiergot/ha-catt-fix) to stop re-casting-blink each 10min?
 - Create dedicated HA-user for casting
 - Define HA-user in Browser-mod
@@ -29,7 +29,7 @@ Focus so far have been on:
 
 <br/>
 
-### 1. Install CATT
+### 1 Install CATT
 
 [catt.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/integrations/catt.yaml) 
 - Shell command to first uninstall and then install catt
