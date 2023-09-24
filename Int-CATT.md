@@ -46,20 +46,14 @@ _____________
 - Create dedicated HA-user for casting
   - only login from local network
   - not Admin
-<img width="212" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/66bcb424-9c98-45ce-bbd6-b2fc3b011c63">
+<img width="500" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/66bcb424-9c98-45ce-bbd6-b2fc3b011c63">
 
 
 <br/>
 
 ### 4 User menu-settings
 - Use [Browser Mod](https://github.com/thomasloven/hass-browser_mod) to Hide-header and Hide-sidebar, like this;
-<img width="407" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/d7a17979-1b83-4d86-84d2-904f67bf2fa3">
-
-<br/>
-
-### 4 User menu-settings
-- Use [Browser Mod](https://github.com/thomasloven/hass-browser_mod) to Hide-header and Hide-sidebar, like this;
-<img width="407" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/d7a17979-1b83-4d86-84d2-904f67bf2fa3">
+<img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/d7a17979-1b83-4d86-84d2-904f67bf2fa3">
 
 <br/>
 
@@ -67,7 +61,7 @@ _____________
 - for each device to cast to:
   - setup auth-providers: with IP of decvice as trusted_network in configuration.yaml
   - setup dedicated user as trusted user to enable auto-logon 
-<img width="425" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/856dbb9e-f22a-4a14-9f37-f5d321c2eedf">
+<img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/856dbb9e-f22a-4a14-9f37-f5d321c2eedf">
 
 
 
