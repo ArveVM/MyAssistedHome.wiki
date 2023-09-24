@@ -30,7 +30,7 @@ _____________
 
 ### 1 Install CATT
 
-[catt.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/integrations/catt.yaml) 
+Install is configured and run from  Packages/Integrations-folder,, catt.yaml file; [catt.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/integrations/catt.yaml) 
 - Shell command to first uninstall and then install catt
 - Automation to trigger install at startup (will ensure installation of latest version, even after updating HA-core
 
