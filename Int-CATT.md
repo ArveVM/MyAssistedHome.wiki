@@ -16,9 +16,10 @@ Focus so far have been on:
 <br/>
 
 ## How it works (for me):
-- [1 Install CATT](#1-install-catt) install catt in the HA-core-doker 
-- [HACS ha-catt-fix](https://github.com/swiergot/ha-catt-fix) to stop re-casting-blink each 10min?
-- Create dedicated HA-user for casting
+- [1 Install CATT](#1-install-catt) - install catt in the HA-core-doker 
+- [2 Install HA-catt-fix](#2 Install HA-catt-fix) 
+
+Create dedicated HA-user for casting
 - Define HA-user in Browser-mod
 
 - for each device to cast to:
@@ -35,7 +36,9 @@ Focus so far have been on:
 - Shell command to first uninstall and then install catt
 - Automation to trigger install at startup (will ensure installation of latest version, even after updating HA-core
 
-
+### 2 Install HA-catt-fix
+Use HACS, install [HACS ha-catt-fix](https://github.com/swiergot/ha-catt-fix) 
+This will to stop re-casting-blink each 10min?
 
 
 old shit:
