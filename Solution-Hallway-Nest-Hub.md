@@ -41,7 +41,7 @@ Focus so far have been on:
 
 ## How it works (for me):
 - CATT for local casting
-- Automation to start cast at startup, restart NestHub
+- Automation to start cast at startup and restart NestHub
 - Card (see below)
   - use card to toggle on/off or pause filtering as needed  
   - se stats for blockages etc
@@ -51,8 +51,8 @@ Focus so far have been on:
 
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
-|  <img width="100" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_chip_disabled.png"> | [adguard_chip.yaml](https://github.com/ArveVM/MyAssistedHome/blob/cf0de17ac859307839b2e6dc53f9c2f600baf11a/dashboard/sol_cards/adguard_chip.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
-|  <img width="1200" src="https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/sol_cards/adguard_card_compact.png"> |[adguard_card.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/solutions/adguard_card.yaml)|- [adguard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/adguard.yaml) <br /> - Adguard-integration configured in GUI <br /> - AdGuard Docker configured on unRaid |Turn 'Protection' on/off <br/> Turn 'Filtering' on/off <br/> Pause 'Filtering' for timespan set in settings (expand line with timer to adjust pause-setting <br/> Link to Solution documentation|
+|  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/f05d15ca-080d-42c3-a3e9-d4c46b2bb1ef"> | [hallway_nest_hub_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/area_cards/hallway_nest_hub_chipcard.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
+|  <img width="1200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/bdd544a4-8b5b-4a28-9719-197af3b7b1a3"> |[hallway_nest_hub_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/area_cards/hallway_nest_hub_chipcard.yaml) |  [hallway_nest_hub.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hallway_nest_hub.yaml) <br /> - [[Int CATT]] |Turn Casting on/off <br/> Show casting status <br/> Link to Solution documentation|
 
 <br/>
 
