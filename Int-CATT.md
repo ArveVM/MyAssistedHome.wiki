@@ -17,7 +17,7 @@ Focus so far have been on:
 
 ## How it works (for me):
 - [1 Install CATT](#1-install-catt) - install catt in the HA-core-doker 
-- [2 Install HA-catt-fix](#2 Install HA-catt-fix) 
+- [2 Install HA-catt-fix](#2-install-ha-catt-fix) 
 
 Create dedicated HA-user for casting
 - Define HA-user in Browser-mod
