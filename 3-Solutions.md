@@ -54,7 +54,8 @@ Read more about solution in:
 
 # Area-specific solutions:
 
-- [[Solution-KidS-linen]] - Settings of last changed linen, length until next, length until warning, create and complete todo 
+- [[Solution KidS linen]] - Settings of last changed linen, length until next, length until warning, create and complete todo 
+- [[Solution Hallway Nest Hub]] - Local Cast of dashboard to Nest Hub in Hallway
 ---
 <br />
 <br />
