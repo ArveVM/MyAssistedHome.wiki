@@ -35,12 +35,14 @@ Install is configured and run from  Packages/Integrations-folder,, catt.yaml fil
 - Automation to trigger install at startup (will ensure installation of latest version, even after updating HA-core
 
 <br/>
+<br/>
 
 ### 2 Install HA-catt-fix
 - Use HACS:
   - Frontend install; [ha-catt-fix](https://github.com/swiergot/ha-catt-fix) 
 - This will to stop re-casting-blink each 10min?
 
+<br/>
 <br/>
 
 ### 3 Dedicated HA-user
@@ -58,6 +60,7 @@ Install is configured and run from  Packages/Integrations-folder,, catt.yaml fil
 <br/>
 - Do the same with Hide-header
 
+<br/>
 <br/>
 
 ### 5 Cast-device settings
