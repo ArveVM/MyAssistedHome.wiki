@@ -73,7 +73,7 @@ Install is configured and run from  Packages/Integrations-folder,, catt.yaml fil
 - for each device to cast to:
   - setup auth-providers: with IP of decvice as trusted_network in configuration.yaml
   - setup dedicated user as trusted user to enable auto-logon 
-<img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/856dbb9e-f22a-4a14-9f37-f5d321c2eedf">
+<img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/68965a3d-3970-4b28-a095-fe63180b906e">
 
 
 <br/>
@@ -81,7 +81,7 @@ Install is configured and run from  Packages/Integrations-folder,, catt.yaml fil
 
 ## Issues
 - sometimes CATT-process get stuck at 100% and re-launces another process - so it might kill the server
-- kick the process in terminal/commandline on server (replace PID with process ID of the catt-process(es) that is stuck at 100%
+- kick the process in terminal/commandline on server (replace [PID] with process ID of the catt-process(es) that is stuck at 100%
 ```
 kill -9 [PID]
 ```
