@@ -12,6 +12,7 @@ Focus so far have been on:
 ### Credits/inspiration:
 - ThomasH
 - https://github.com/skorokithakis
+- https://www.welcometothefuture.one/videos/catt-and-home-assistant
 
 <br/>
 
@@ -66,21 +67,18 @@ _____________
 <img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/856dbb9e-f22a-4a14-9f37-f5d321c2eedf">
 
 
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 old shit:
 _____________
 
 
-
-slett catt:   root@unraid1:/config# pip uninstall catt  
-
-
-created dedicated user for casting
-added as auto-login on user in configuration.yaml (for test on livingroom_chromecast)
-
-
-then proceeded to removing top-bar and side-bar for that user using browser_mod:
-<img width="675" alt="image" src="https://user-images.githubusercontent.com/96014323/230908861-668982b0-a688-4123-b350-0ae17c257c3b.png">
 
 
 
