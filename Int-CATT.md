@@ -52,8 +52,10 @@ _____________
 <br/>
 
 ### 4 User menu-settings
-- Use [Browser Mod](https://github.com/thomasloven/hass-browser_mod) to Hide-header and Hide-sidebar, like this;
+- Use [Browser Mod](https://github.com/thomasloven/hass-browser_mod) to Hide-sidebar like this;
 <img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/d7a17979-1b83-4d86-84d2-904f67bf2fa3">
+<br/>
+- Do the same with Hide-header
 
 <br/>
 
