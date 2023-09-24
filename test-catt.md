@@ -1,7 +1,29 @@
+### Why  
+- Did not want to cast using Chromecast where initiation is not loacl
 
-Inspiration/idea from ThomasH
+<br/>
 
-in addition to what is specified below,, I've also added the ha-catt-fix, see integrations/HACS-frontend
+Focus so far have been on: 
+- clarify what has been priority
+
+<br/>
+
+### Credits/inspiration:
+- ThomasH
+
+
+
+## How it works (for me):
+- Shell-command to install catt in the HA-core-doker 
+- HACS ha-catt-fix to stop re-casting-blink each 10min?
+- setup dedicated user for casting
+
+- for each device to cast to
+  - setup auth-providers: with IP of decvice as trusted_network
+  - setup dedicated user as trusted user to enable auto-logon 
+
+
+
 
 slett catt:   root@unraid1:/config# pip uninstall catt  
 
@@ -19,8 +41,8 @@ then proceeded to removing top-bar and side-bar for that user using browser_mod:
 
 
 
-
-
+old shit:
+_____________
 
 ---
 Current test in packages:
