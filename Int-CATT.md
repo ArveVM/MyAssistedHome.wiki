@@ -1,5 +1,5 @@
 ### Why  
-- Did not want to cast using Chromecast where initiation is not loacl
+- For permanent cast to dashboard, want local solution as option to using Chromecast where initiation is not loacl
 - [CATT](https://github.com/skorokithakis/catt) enables local casting
 
 <br/>
