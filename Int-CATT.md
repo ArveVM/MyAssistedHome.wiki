@@ -1,35 +1,49 @@
 ### Why  
 - Did not want to cast using Chromecast where initiation is not loacl
+- [CATT](https://github.com/skorokithakis/catt) enables local casting
 
 <br/>
 
 Focus so far have been on: 
-- clarify what has been priority
+- Setup catt, get continously casting/recasting,, simple dashboard to nest-hub
 
 <br/>
 
 ### Credits/inspiration:
 - ThomasH
+- https://github.com/skorokithakis
 
-
+<br/>
 
 ## How it works (for me):
-- Shell-command to install catt in the HA-core-doker 
-- HACS ha-catt-fix to stop re-casting-blink each 10min?
-- setup dedicated user for casting
+- [[1. Install CATT]] install catt in the HA-core-doker 
+- [HACS ha-catt-fix](https://github.com/swiergot/ha-catt-fix) to stop re-casting-blink each 10min?
+- Create dedicated HA-user for casting
+- Define HA-user in Browser-mod
 
-- for each device to cast to
+- for each device to cast to:
   - setup auth-providers: with IP of decvice as trusted_network
   - setup dedicated user as trusted user to enable auto-logon 
 
 
 
+<br/>
+
+### 1. Install CATT
+
+[catt.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/integrations/catt.yaml) 
+- Shell command to first uninstall and then install catt
+- Automation to trigger install at startup (will ensure installation of latest version, even after updating HA-core
+
+
+
+
+old shit:
+_____________
+
+
 
 slett catt:   root@unraid1:/config# pip uninstall catt  
-
-
-https://github.com/swiergot/ha-catt-fix
-
 
 
 created dedicated user for casting
@@ -40,9 +54,6 @@ then proceeded to removing top-bar and side-bar for that user using browser_mod:
 <img width="675" alt="image" src="https://user-images.githubusercontent.com/96014323/230908861-668982b0-a688-4123-b350-0ae17c257c3b.png">
 
 
-
-old shit:
-_____________
 
 ---
 Current test in packages:
