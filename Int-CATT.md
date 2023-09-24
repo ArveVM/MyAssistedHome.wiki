@@ -18,15 +18,15 @@ Focus so far have been on:
 ## How it works (for me):
 - [1 Install CATT](#1-install-catt) - install catt in the HA-core-doker 
 - [2 Install HA-catt-fix](#2-install-ha-catt-fix) 
-
-Create dedicated HA-user for casting
-- Define HA-user in Browser-mod
+- [3 Dedicated HA-user](#3-dedicated-ha-user  
+- [4 User menu-settings](#4-user-menu-settings) - hide header and sidebar
 
 - for each device to cast to:
   - setup auth-providers: with IP of decvice as trusted_network
   - setup dedicated user as trusted user to enable auto-logon 
 
 
+_____________
 
 <br/>
 
@@ -36,9 +36,29 @@ Create dedicated HA-user for casting
 - Shell command to first uninstall and then install catt
 - Automation to trigger install at startup (will ensure installation of latest version, even after updating HA-core
 
+<br/>
+
 ### 2 Install HA-catt-fix
-Use HACS, install [HACS ha-catt-fix](https://github.com/swiergot/ha-catt-fix) 
-This will to stop re-casting-blink each 10min?
+- Use HACS:
+  - Frontend install; [ha-catt-fix](https://github.com/swiergot/ha-catt-fix) 
+- This will to stop re-casting-blink each 10min?
+
+<br/>
+
+### 3 Dedicated HA-user
+- Create dedicated HA-user for casting
+  - only login from local network
+  - not Admin
+<img width="212" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/66bcb424-9c98-45ce-bbd6-b2fc3b011c63">
+
+<br/>
+
+### 4 User menu-settings
+- Use [Browser Mod](https://github.com/thomasloven/hass-browser_mod) to Hide-header and Hide-sidebar, like this;
+<img width="407" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/d7a17979-1b83-4d86-84d2-904f67bf2fa3">
+
+
+
 
 
 old shit:
