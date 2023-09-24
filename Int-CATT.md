@@ -49,7 +49,7 @@ Install is configured and run from  Packages/Integrations-folder,, catt.yaml fil
   - not Admin
 <img width="500" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/66bcb424-9c98-45ce-bbd6-b2fc3b011c63">
 
-
+<br/>
 <br/>
 
 ### 4 User menu-settings
