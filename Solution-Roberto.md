@@ -43,6 +43,7 @@ Focus so far have been on:
 - Cameara pointed to charging-station. 
 - Smart-plug on charger, see how much power is consumed
   - template sensor to create status from current consumption
+  - alert when cutting for +90min (means stuck somewhere and need assistance)
 - Card (see below)
   - se stats for blockages etc
   - link to github-wiki for further documentation
