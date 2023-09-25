@@ -52,7 +52,7 @@ Focus so far have been on:
 | Card/chip preview |        Card      |    Config      |    Use case(s)    |
 | ----------------- | ---------------- |--------------- |------------------ |
 |  <img width="100" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/f05d15ca-080d-42c3-a3e9-d4c46b2bb1ef"> | [hallway_nest_hub_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/area_cards/hallway_nest_hub_chipcard.yaml)  |   Mushroom chip, red if filtering is off | Add to dashboard(s) as entry point for solution <br/> Easy view of filter status |
-|  <img width="1200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/bdd544a4-8b5b-4a28-9719-197af3b7b1a3"> |[hallway_nest_hub_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/area_cards/hallway_nest_hub_chipcard.yaml) |  [hallway_nest_hub.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/hallway_nest_hub.yaml) <br /> - [[Int CATT]] |Turn Casting on/off <br/> Show casting status <br/> Link to Solution documentation|
+|  <img width="1200" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/bdd544a4-8b5b-4a28-9719-197af3b7b1a3"> |[hallway_nest_hub_chipcard.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/dashboard/area_cards/hallway_nest_hub_chipcard.yaml) |  [hallway_nest_hub.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/solutions/areas/hallway_nest_hub.yaml) <br /> [[Int CATT]] |Turn Casting on/off <br/> Show casting status <br/> Link to Solution documentation|
 
 <br/>
 
