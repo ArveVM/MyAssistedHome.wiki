@@ -21,6 +21,7 @@ Focus so far have been on:
   <br/>
 
   ### Functionality used (other than what is builtin in my version of HA):
+  - [Lovelace.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/packages/integrations/lovelace.yaml) - defined for yaml-dashboards
   - HACS: Lovelace-Mushroom card-package
   - HACS: browser mod - for popup-functionality
   - [Packages-folder](https://github.com/ArveVM/MyAssistedHome/wiki/2.1-HA-base-configuration#packages-core-structure), to copy entire yaml-config in one file
