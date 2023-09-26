@@ -9,7 +9,8 @@ Focus so far have been on:
 <br/>
 
 ### Credits/inspiration:
-- Thomas H
+- Thomas H - for guiding into local cast with CATT ++
+- https://community.home-assistant.io/t/google-nest-hub-as-dashboard-with-dashcast-add-on/460217
 
 <br/>
 
