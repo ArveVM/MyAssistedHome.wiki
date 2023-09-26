@@ -40,6 +40,7 @@ Focus so far have been on:
 <br/>
 
 ## How it works (for me):
+- setup with both GUI and yaml-dashboards
 - Dahsboard chip-card (see below)
   - use chip to get to card, navigate to selected dash/view
   - link to github-wiki for further documentation
