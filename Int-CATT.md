@@ -73,6 +73,8 @@ Install is configured and run from  Packages/Integrations-folder,, catt.yaml fil
 - for each device to cast to:
   - in [configuration.yaml](https://github.com/ArveVM/MyAssistedHome/blob/master/configuration.yaml) setup the following:
     - setup auth-providers: with IP of decvice as trusted_network in configuration.yaml
+      - Be aware that the auth_provider MUST be registered in configuration.yaml, and not included via packages :)
+      - And the IP of hte nest-hub must be added under 'trusted_networks'
     - setup dedicated user as trusted user to enable auto-logon 
 <img width="800" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/68965a3d-3970-4b28-a095-fe63180b906e">
 
