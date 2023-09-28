@@ -6,3 +6,8 @@ https://iconduck.com/
 
 
 
+unraid API - dashboard
+https://github.com/ElectricBrainUK/UnraidAPI/wiki/Lovelace-Config
+
+
+
