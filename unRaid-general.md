@@ -35,6 +35,9 @@ Placeholder for unRaid tips and tricks
     - Issue:   htop viser prosesser som "heng"  
       Fix:     kill -9 4482     (der 4489 = PID)
 
+  - tips from Spaceinvader One:     https://www.youtube.com/watch?reload=9&app=desktop&v=u2iQACDuoeU
+    - restart the webservice:                     /etc/rc.d/rc.nginx restart
+    - create diagnostics file on flash-drive:     diagnostics
 
   - df -h
     ```
