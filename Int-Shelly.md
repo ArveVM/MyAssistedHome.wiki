@@ -51,7 +51,10 @@ entities:
 
 
 
-## ADD DEVICE TO HA:
+## ADD NEW DEVICE :
+
+### Add Shelly-device to network/firwall groups:
+
 1. Shelly-device; Power on
 
 2. PC/mobile: Connect to Shelly-device wifi 
@@ -69,10 +72,7 @@ entities:
      Firewall
        - Add IP to Firewall-group 'Shellys'
 
-5. HA; Add a record for new Shelly-device in card 'Shelly web-interfaces'    
-     (se PrimarySetup #4)
-
-6. PC/mobile; Log into Shelly-device web intercface and re-configure the generic stuff:
+5. PC/mobile; Log into Shelly-device web intercface and re-configure the generic stuff:
     - WIFI:
       - Connect to wifi; 'NoT'      (= no internet, only access to HA-server, no global NTP)
       - Set dynamic IP; xxx.xxx.30.deviceIP
@@ -87,8 +87,16 @@ entities:
        - For applicances that should be on (freezers, dryer/washers): enable Timer: AutoOn (when off-turn on after 1 seconds) - or 
      - Run firmware upgrade (must enable internet to NoT on firewall first)
 
-7. Restart ShellyDevice to enable HA autodiscover new device
+6. Restart ShellyDevice to enable HA autodiscover new device
      not quite sure why a restart is required - something with network zoning that is not quite right in my config ??
+
+
+### Add Shelly-device to HA:
+
+7. HA; Look for discovered devices,, if new device not found,, click 'add integration' type Shelly and type in IP for new device and add manually
+
+7. HA; Add a record for new Shelly-device in card 'Shelly web-interfaces'    
+     (se PrimarySetup #4)
 
 8. Might configure/enable some entities according to usage,,,
 
