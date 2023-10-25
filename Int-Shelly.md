@@ -147,10 +147,10 @@ Using GitHub as CMDB for Shellies, and as a backup to get to the web-interfaces 
 | Workshop | [Hotwater](http://192.168.30.20/) | Shelly1 | Solution = Hotwater temp |
 
 | Office     | [PM-mini](http://192.168.30.59/) | Shelly-pm-mini |  
+| Office     | [Office heater](http://192.168.30.22/)  | ShellyPlug S | Solution = Office heater |
 | ServerRoom | [FreezerDownstairs](http://192.168.30.120/) | ShellyPlugS |  
 | ServerRoom | [ServerRack](http://192.168.30.239/) | ShellyPlugS |  
 
-| Office | [Office heater](http://192.168.30.22/)  | ShellyPlug S | Solution = Office heater |
 
 | Outside  | [Roberto](http://192.168.30.95/) | ShellyPlugS |  
 
