@@ -118,8 +118,6 @@ Using GitHub as CMDB for Shellies, and as a backup to get to the web-interfaces 
 
 | Area       | Name	        |Type  | Description/purpose |
 |------------|------------------|-------|----------| 
-| Office     | [PM-mini](http://192.168.30.59/) | Shelly-pm-mini |  
-| ServerRoom |                  |       |           |
 | Laundry    | [Laundry dryer](http://192.168.30.14/) | ShellyPlug S | Solution = Laundry Dryer |
 | Laundry    | [Laundry freezer](http://192.168.30.196/) | ShellyPlugS | |
 | Laundry    | [Laundry washer puck](http://192.168.30.188/)  | Shelly+1pm | Solution = Laundry Washer |
@@ -131,26 +129,37 @@ Using GitHub as CMDB for Shellies, and as a backup to get to the web-interfaces 
 | KidM       | [Light Puck](http://192.168.30.37/) | Shelly+1 | |
 
 | Livingroom | [Livingroom light puck1](http://192.168.30.81/)  | Shelly1 | Solution = Livingroom |
+| Livingroom | [Livingroom switch S2](http://192.168.30.248/)  | Shelly+2pm | |
 
 | Bathroom   | [Bathroom heater puck](http://192.168.30.108/) | Shelly+1pm | Solution = Bathroom Heater |
-
-| Workshop | [Hotwater](http://192.168.30.20/) | Shelly1 | Solution = Hotwater temp |
 
 | Kitchen | [Dishwasher](http://192.168.30.252/)  | ShellyPlug S | Solution = Dishwasher |
 | Kitchen | [Light spot4](http://192.168.30.38/)  | Shelly1 | |
 | Kitchen | [Light switch1](http://192.168.30.38/)  | Shelly1 | Solution = Kitchen |
 | Kitchen | [Kitchen heatpump](http://192.168.30.149/)  | ShellyPlug S | |
+| Kitchen | [Kitchen heater](http://192.168.30.24/)  | ShellyPlug S | Solution = Office heater |
+
+| Hallway | [Hallway switch2](http://192.168.30.43/)  | Shelly2pm | Solution = Hallway |
+
+| KidL | [KidL light ](http://192.168.30.63/)  | Shelly1 | |
+
+| Workshop | [WorkshopWasher](http://192.168.30.246/)  | Shelly1pm | XXXXXXXXXXXXX feiler!!! |
+| Workshop | [Hotwater](http://192.168.30.20/) | Shelly1 | Solution = Hotwater temp |
+
+| Office     | [PM-mini](http://192.168.30.59/) | Shelly-pm-mini |  
+| ServerRoom | [FreezerDownstairs](http://192.168.30.120/) | ShellyPlugS |  
+| ServerRoom | [ServerRack](http://192.168.30.239/) | ShellyPlugS |  
+
+| Office | [Office heater](http://192.168.30.22/)  | ShellyPlug S | Solution = Office heater |
+
+| Outside  | [Roberto](http://192.168.30.95/) | ShellyPlugS |  
 
 
 
-| [Kitchen heater](http://192.168.30.24/)  | ShellyPlug S | Solution = Office heater |
 
 | [Bathroom2 heater puck](http://192.168.30.19/) | Shelly+1pm | Solution = Bathroom2 Heater |
-| [Office heater](http://192.168.30.22/)  | ShellyPlug S | Solution = Office heater |
 
 | [Shelly EM](http://192.168.30.39/)  | ShellyEM | Solution = ?? |
-| [Hallway switch2](http://192.168.30.43/)  | Shelly2pm | Solution = Hallway |
-| [Livingroom switch S2](http://192.168.30.248/)  | ShellyPlug S | Solution = Livingroom |
   
 
 </p>
