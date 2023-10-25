@@ -116,22 +116,41 @@ Using GitHub as CMDB for Shellies, and as a backup to get to the web-interfaces 
 <details><summary>List of hyperlinks to local web-access to my Shelly-devices</summary>
 <p>
 
-| Name	|Type  | Description/purpose |
-|-------|-------|----------| 
-| [Laundry dryer](http://192.168.30.14/)  | ShellyPlug S | Solution = Laundry Dryer |
-| [Bathroom2 heater puck](http://192.168.30.19/) | Shelly+1pm | Solution = Bathroom2 Heater |
-| [Hotwater](http://192.168.30.20/) | Shelly1 | Solution = Hotwater temp |
-| [Office heater](http://192.168.30.22/)  | ShellyPlug S | Solution = Office heater |
+| Area       | Name	        |Type  | Description/purpose |
+|------------|------------------|-------|----------| 
+| Office     | [PM-mini](http://192.168.30.59/) | Shelly-pm-mini |  
+| ServerRoom |                  |       |           |
+| Laundry    | [Laundry dryer](http://192.168.30.14/) | ShellyPlug S | Solution = Laundry Dryer |
+| Laundry    | [Laundry freezer](http://192.168.30.196/) | ShellyPlugS | |
+| Laundry    | [Laundry washer puck](http://192.168.30.188/)  | Shelly+1pm | Solution = Laundry Washer |
+| Laundry    | [Laundry heater puck](http://192.168.30.89/) | Shelly+1pm | Solution = Laundry Heater |
+| Laundry    | [Laundry light puck](http://192.168.30.51/)  | Shelly+1 | Solution = Laundry |
+| Loft       | [Loft Heater](http://192.168.30.249/) | ShellyPlugS | |
+| Loft       | [Loft Light](http://192.168.30.88/) | Shelly1 | |
+| KidM       | [ShellyBulb](http://192.168.30.238/) | ShellyBulb | |
+| KidM       | [Light Puck](http://192.168.30.37/) | Shelly+1 | |
+
+| Livingroom | [Livingroom light puck1](http://192.168.30.81/)  | Shelly1 | Solution = Livingroom |
+
+| Bathroom   | [Bathroom heater puck](http://192.168.30.108/) | Shelly+1pm | Solution = Bathroom Heater |
+
+| Workshop | [Hotwater](http://192.168.30.20/) | Shelly1 | Solution = Hotwater temp |
+
+| Kitchen | [Dishwasher](http://192.168.30.252/)  | ShellyPlug S | Solution = Dishwasher |
+| Kitchen | [Light spot4](http://192.168.30.38/)  | Shelly1 | |
+| Kitchen | [Light switch1](http://192.168.30.38/)  | Shelly1 | Solution = Kitchen |
+| Kitchen | [Kitchen heatpump](http://192.168.30.149/)  | ShellyPlug S | |
+
+
+
 | [Kitchen heater](http://192.168.30.24/)  | ShellyPlug S | Solution = Office heater |
-| [Kitchen switch1](http://192.168.30.38/)  | Shelly1 | Solution = Kitchen |
+
+| [Bathroom2 heater puck](http://192.168.30.19/) | Shelly+1pm | Solution = Bathroom2 Heater |
+| [Office heater](http://192.168.30.22/)  | ShellyPlug S | Solution = Office heater |
+
 | [Shelly EM](http://192.168.30.39/)  | ShellyEM | Solution = ?? |
 | [Hallway switch2](http://192.168.30.43/)  | Shelly2pm | Solution = Hallway |
-| [Laundry light puck](http://192.168.30.51/)  | Shelly+1 | Solution = Laundry |
-| [Livingroom light puck1](http://192.168.30.81/)  | Shelly1 | Solution = Livingroom |
-| [Laundry heater puck](http://192.168.30.89/) | Shelly+1pm | Solution = Laundry Heater |
-| [Laundry washer puck](http://192.168.30.188/)  | Shelly+1pm | Solution = Laundry Washer |
 | [Livingroom switch S2](http://192.168.30.248/)  | ShellyPlug S | Solution = Livingroom |
-| [Dishwasher](http://192.168.30.252/)  | ShellyPlug S | Solution = Dishwasher |
   
 
 </p>
