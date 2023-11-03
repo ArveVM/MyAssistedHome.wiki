@@ -4,7 +4,7 @@ PwrCtrl Limit:  (powerHourSave) - Define capacity-limit, calculate trend and adj
 
 
 Functionality required:
-1. Utility meter for hourly consumption (accumulated kWh so far this hour
+1. Utility meter for hourly consumption (accumulated kWh so far this hour)
 2. Lots of power-entities to be able to turn of to reduce consumption
 3. Dashboard:
    * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card    
@@ -14,6 +14,7 @@ Functionality required:
 - Create input-number as capacity-limit, 
   - and security treshold 
   - sum of which will give an actionable limit
+  - and a limit-level to granulate measures (Start soft then go harder if needed)
     
 - Calculate full hour trend, and current percentage towards trend (deducted security-treshold)
     
