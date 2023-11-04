@@ -91,6 +91,11 @@ Housekeeping:
 - kick the process in terminal/commandline on server (replace [PID] with process ID of the catt-process(es) that is stuck at 100%
 ```
 kill -9 [PID]
+
+or
+
+killall catt
+
 ```
 
 
@@ -98,7 +103,8 @@ kill -9 [PID]
 ## Improvements planned/project queue:
 - Check why 
 
-[Solution history](https://github.com/ArveVM/MyAssistedHome/wiki/Solution-Battery%E2%80%90status#solution-history)
+## Solution history:
+Nov 2023: Added functionality to track stray cats and to killall processes if stray cats appear (rogue catt processes - known bug)
 Sept 2023: Improved card, improved solution documentation
 May 2023: Initial setup
 
