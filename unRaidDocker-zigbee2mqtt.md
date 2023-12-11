@@ -13,3 +13,7 @@ add as docker,, see general unRaid
 
 make sure you add extra parameters in case there are some issues and z2m crash,, this extra parameter acts as HA-addon's watchdog
 
+
+**Config Docker:**
+
+View some Youtubers on configuration.yaml for z2m should be set up.  also z2m have guides on how to find/adress the usb-stick/coordinator
