@@ -13,11 +13,13 @@ Placeholder for unRaid tips and tricks
 | --------| ------------ |----- |
 | 00:05 | unRaid Mover | Settings/Scheduler/Mover-settings, set time and frequency of Mover-runs |
 | 00:07 | unRaid Plugin Auto Update | Settings/UserUtilities/AutoUpdateApplications, tick off selected unRaid plugins |
+| 02:07 | HomeAssistant | automation.recorder_purge_noizy_entities|
 | 03:07 | HomeAssistant | Backup to Cashe_bck |
 | 03:27 | unRaid Appdata backup | Settings/UserUtilities/AutoUpdateApplications/Backup-RestoreAppdata |
 | 03:30 | kemon | test offsite bck |
 | 03:47 | unRaid UserScript (local_bck)| Settings/UserUtilities/UserScripts/local_bck-script |
 | 04:07 | Duplicacy - Appdata to gDrive | see Duplicacy |
+| 04:12 | HomeAssistant | Recorder purge states |
 | 04:27 | Duplicacy - LocalArrayOLD | see Duplicacy |
 | 04:37 | Duplicacy - LocalArray | see Duplicacy |
 | 04:37 | Duplicacy - LocalArray | see Duplicacy |
