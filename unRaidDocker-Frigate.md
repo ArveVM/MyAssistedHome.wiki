@@ -8,7 +8,7 @@ https://github.com/AlexxIT/go2rtc/releases/  to /appdata/frigate
 - make sure file is executable, and owner=nobody
 - restart Frigate-docker)
 
-thanks to Thomas and kenneth :)
+thanks to Thomas and Kenneth :)
 
 ---
 ## move DB:
