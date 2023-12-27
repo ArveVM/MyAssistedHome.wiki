@@ -24,6 +24,15 @@ gratitudes to KennethM for vlan tutorials and troubleshooting
 
 ## Setup in UnifiDreamMachinePRO:
 
+Network:
+
+<img width="428" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/69c11157-5310-4a70-bae5-46b9ec701fa5">
+
+<img width="418" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/81d37e65-6347-4434-936e-569300a5198b">
+
+<img width="372" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/2b847c18-f589-471e-8e4a-0a7c79c704b4">
+
+
 Port-group:
 
 <img width="492" alt="image" src="https://github.com/ArveVM/MyAssistedHome/assets/96014323/3aed177f-42bd-42f9-891b-5137ee2c1734">
