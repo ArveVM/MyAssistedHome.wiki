@@ -16,13 +16,14 @@ each vlan have separate port-definitions and firewall rules for that particular 
 Limit connectivity/control,, like the Sonos-app and control of sonos-devices through the app is only available in the new vlan,, so not from my normal mobile/pc vlan. However, Spotify and HA see the sonos-devices on the new vlan just perfectly
 
 ## How?
-General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto, DNS=192.168.2.141 and 192.168.2.1
+General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto, DNS=192.168.2.141 and 192.168.2.1, if NTP then 192.168.2.141
  
-|VlanID   |Description <br /> purpose | Multi <br /> -cast | AllowTo | Deny | Comment |
-|----------|-------------------|------|------|-----|--|
-| default | blaIoT-sonos | | ||
-| 20 | IoT general | Yes ||||
-| 21 | IoT-sonos | Yes | Protocol=TCP <br /> Address Group=HA servers <br /> Port Group=IoT-sonos (1440, 1443) | Address Group=All Local IP | Sonos-app work only in this vlan!
+|VlanID|Description/ <br />purpose | Multi- <br />cast|NTP|AllowTo |Deny |Comment |
+|------|-------------------|------|------|-----|--|--|
+|Default | bla | | |||
+| 20 | IoT 'general' | Yes |||||
+| 21 | IoT-sonos | Yes |n/a| Protocol=TCP <br /> Address Group=HA servers <br /> Port Group=IoT-sonos (1440, 1443) | Address Group=All Local IP | Sonos-app work only in this vlan!
+| 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
 
 
 Wlan;        Anfield with PPSK to 
