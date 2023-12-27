@@ -20,6 +20,6 @@ General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto,
 | 20 | IoT 'general' | Yes |||||
 | 21 | IoT-sonos | Yes |n/a| Protocol=TCP <br /> Address Group=HA servers <br /> Port Group=IoT-sonos (1440, 1443) | Address Group=All Local IP | Sonos-app work only in this vlan!
 | 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
-| 31 | NoT-simicam | Yes |Yes |AddressGroup=HA server<br /> Port Group=NoT-simicam (544) |Port/IPgroup-Any-Any||
+| 31 | NoT-simicam | Yes |Yes |n/a, only Established&related|Port/IPgroup-Any-Any||
 
 NoT-simicam
