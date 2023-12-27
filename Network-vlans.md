@@ -6,11 +6,7 @@ Separate vlan for Sonos/Symfonisk devices,,, since they require internet and is 
 Separate vlan for different type of devices. 
 Since my network-skills are rather limited, and to simplify future maintenance (and understanding), I've chosen a bit more granular and detailed segregation which is a bit hazzle to set up. Hopefully will give better overview of rules in the long run.
 
-each vlan have separate port-definitions and firewall rules for that particular type/manufacturers devices, so it is easier to control what is alowed:
-- Vlan has internet access (for firmware etc)
-- Multicast
-- Allow established and related (other vlans see and can contact)
-- port 1400 and 1443 allowed to HA-server
+each vlan have separate port-definitions and firewall rules for that particular type/manufacturers devices, so it is easier to control what is alowed
 
 ## Drawback:
 Limit connectivity/control,, like the Sonos-app and control of sonos-devices through the app is only available in the new vlan,, so not from my normal mobile/pc vlan. However, Spotify and HA see the sonos-devices on the new vlan just perfectly
@@ -24,9 +20,6 @@ General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto,
 | 20 | IoT 'general' | Yes |||||
 | 21 | IoT-sonos | Yes |n/a| Protocol=TCP <br /> Address Group=HA servers <br /> Port Group=IoT-sonos (1440, 1443) | Address Group=All Local IP | Sonos-app work only in this vlan!
 | 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
+| 31 | NoT-simicam | Yes |Yes |AddressGroup=HA server<br /> Port Group=NoT-simicam (544) |Port/IPgroup-Any-Any||
 
-
-Wlan;        Anfield with PPSK to 
-vlan;        IoT-sonos   vlanID=21
-portgroup;   IoT-sonos   ports=1400, 1443
-
+NoT-simicam
