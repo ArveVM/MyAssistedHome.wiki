@@ -23,5 +23,5 @@ General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto,
 | 29 | guest | Yes |Auto | n/a, only Established&related | Port/IPgroup-Any-Any||
 | 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
 | 31 | NoT-simicam | Yes |Yes |n/a, only Established&related|Port/IPgroup-Any-Any||
+| 32 | NoT-espHome | Yes | Yes |n/a, only Established&related|Port/IPgroup-Any-Any||
 
-NoT-simicam
