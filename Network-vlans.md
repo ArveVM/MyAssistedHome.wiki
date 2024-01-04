@@ -13,15 +13,17 @@ Limit connectivity/control,, like the Sonos-app and control of sonos-devices thr
 
 ## How?
 General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto, DNS=192.168.2.141 and 192.168.2.1, if NTP then 192.168.2.141
+
+E&R=EstablishedAndRelated
  
 |VlanID|Description/ <br />purpose | Multi- <br />cast|NTP|AllowTo |Deny |Comment |
 |------|-------------------|------|------|-----|--|--|
 |Default | bla | | |||
 | 20 | IoT 'general' | Yes |||||
 | 21 | IoT-sonos | Yes |n/a| Protocol=TCP <br /> Address Group=HA servers <br /> Port Group=IoT-sonos (1440, 1443) | Address Group=All Local IP | Sonos-app work only in this vlan!
-| 22 | IoT-gCast | Yes |Auto | n/a, only Established&related | Port/IPgroup-AllLocalIP-Any||
-| 29 | guest | Yes |Auto | n/a, only Established&related | Port/IPgroup-Any-Any||
+| 22 | IoT-gCast | Yes |Auto | n/a, only E&R | Port/IPgroup-AllLocalIP-Any||
+| 29 | guest | Yes |Auto | n/a, only E&R | Port/IPgroup-Any-Any||
 | 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
-| 31 | NoT-simicam | Yes |Yes |n/a, only Established&related|Port/IPgroup-Any-Any||
-| 32 | NoT-espHome | Yes | Yes |n/a, only Established&related|Port/IPgroup-Any-Any||
+| 31 | NoT-simicam | Yes |Yes |n/a, only E&R |Port/IPgroup-Any-Any||
+| 32 | NoT-espHome | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
 
