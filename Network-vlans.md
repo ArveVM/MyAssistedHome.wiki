@@ -26,4 +26,5 @@ E&R=EstablishedAndRelated
 | 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
 | 31 | NoT-simicam | Yes |Yes |n/a, only E&R |Port/IPgroup-Any-Any||
 | 32 | NoT-espHome | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
+| 32 | NoT-reolink | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
 
