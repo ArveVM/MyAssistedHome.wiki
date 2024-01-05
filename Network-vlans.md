@@ -26,5 +26,5 @@ E&R=EstablishedAndRelated
 | 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
 | 31 | NoT-simicam | Yes |Yes |n/a, only E&R |Port/IPgroup-Any-Any||
 | 32 | NoT-espHome | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
-| 33 | NoT-reolink | NO | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
+| 33 | NoT-reolink | NO | Yes |n/a, only E&R |Port/IPgroup-Any-Any|IP reservations, IP in Frigate/go2rtc-config|
 
