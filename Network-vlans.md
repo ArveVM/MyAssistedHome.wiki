@@ -16,15 +16,15 @@ General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto,
 
 E&R=EstablishedAndRelated
  
-|VlanID|Description/ <br />purpose | Multi- <br />cast|NTP|AllowTo |Deny |Comment |
-|------|-------------------|------|------|-----|--|--|
-|Default | bla | | |||
-| 20 | IoT 'general' | Yes |||||
-| 21 | IoT-sonos | Yes |n/a| Protocol=TCP <br /> Address Group=HA servers <br /> Port Group=IoT-sonos (1440, 1443) | Address Group=All Local IP | Sonos-app work only in this vlan!
-| 22 | IoT-gCast | Yes |Auto | n/a, only E&R | Port/IPgroup-AllLocalIP-Any||
-| 29 | guest | Yes |Auto | n/a, only E&R | Port/IPgroup-Any-Any||
-| 30 | NoT 'general' | Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
-| 31 | NoT-simicam | Yes |Yes |n/a, only E&R |Port/IPgroup-Any-Any||
-| 32 | NoT-espHome | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
-| 33 | NoT-reolink | NO | Yes |n/a, only E&R |Port/IPgroup-Any-Any|IP reservations, IP in Frigate/go2rtc-config|
+|VlanID|Description/ <br />purpose | DNS | Multi- <br />cast|NTP|AllowTo |Deny |Comment |
+|------|---------------------------|-----|------------------|---|--------|-----|--------|
+|Default | bla | | ||||
+| 20 | IoT 'general' |Yes | Yes |||||
+| 21 | IoT-sonos |n/a | Yes |n/a| Protocol=TCP <br /> Address Group=HA servers <br /> Port Group=IoT-sonos (1440, 1443) | Address Group=All Local IP | Sonos-app work only in this vlan!
+| 22 | IoT-gCast | n/a | Yes |Auto | n/a, only E&R | Port/IPgroup-AllLocalIP-Any||
+| 29 | guest | n/a | Yes |Auto | n/a, only E&R | Port/IPgroup-Any-Any||
+| 30 | NoT 'general' |ha| Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
+| 31 | NoT-simicam | ??| Yes |Yes |n/a, only E&R |Port/IPgroup-Any-Any||
+| 32 | NoT-espHome | n/a | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
+| 33 | NoT-reolink | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any|IP reservations, IP in Frigate/go2rtc-config|
 
