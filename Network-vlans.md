@@ -1,5 +1,5 @@
 ## Why?
-Separate vlan for Sonos/Symfonisk devices,,, since they require internet and is a device that has some firmware and a supplier that can push firmware - it is safest to do some network segregation
+Separate vlan for different manufacturers devices,,, since some require internet and is a device that has some firmware and a supplier that can push firmware - it is safest to do some network segregation
 
 
 ## What?
@@ -24,6 +24,7 @@ E&R=EstablishedAndRelated
 | 22 | IoT-gCast | n/a | Yes |Auto | n/a, only E&R | Port/IPgroup-AllLocalIP-Any||
 | 29 | guest | n/a | Yes |Auto | n/a, only E&R | Port/IPgroup-Any-Any||
 | 30 | NoT 'general' |ha| Yes |Yes |AddressGroup=HA server|Port/IPgroup-Any-Any||
+| 43 | NoT 'general' |ha| Yes |Yes |AddressGroup=HA server|Shelly||
 | 31 | NoT-simicam | ??| Yes |Yes |n/a, only E&R |Port/IPgroup-Any-Any||
 | 32 | NoT-espHome | n/a | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any||
 | 33 | NoT-reolink | Yes | Yes |n/a, only E&R |Port/IPgroup-Any-Any|IP reservations, IP in Frigate/go2rtc-config|
