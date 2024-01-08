@@ -35,3 +35,8 @@ General rules:
 | 33 | NoT-reolink                 |  X  |                |    | E&R | Any-Any      | IP reservations, IP in Frigate/go2rtc-config|
 | 43 | NoT 'shelly-test'           |  X  |   X            |Yes | E&R <br/> HA server, Shelly | Any-Any | |
 
+
+
+## Thanks - support
+- KennethM - personal support-  knowledge-transfer  :)
+- NetworkChuck [Docker networking](https://www.youtube.com/watch?v=bKFMS5C4CG0&t=10s) 
