@@ -16,7 +16,8 @@ General rules for all vlans: IP-range=vlanID, domain=local,Default Gateway=Auto,
 
 if NTP then 192.168.2.141 
 if DNS then allow-rule for range to dns-server/port 
-E&R=EstablishedAndRelated
+E&R=EstablishedAndRelated 
+
  
 |VlanID|Description/ <br />purpose | DNS | Multi-<br/>cast|NTP|Allow | Deny         |Comment |
 |------|---------------------------|-----|----------------|---|------|--------------|--------|
