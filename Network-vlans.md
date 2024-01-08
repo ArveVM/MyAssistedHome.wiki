@@ -29,9 +29,9 @@ General rules:
 | 21 | IoT-sonos                   |     |   X            |   | E&R <br/> HA_servers: TCP, SonosPorts(1440,1443,4444) | All_Local_IP | Sonos-app work only in this vlan!
 | 22 | IoT-gCast                   |     |   X            |   | E&R  | All_Local_IP |        |
 | 29 | guest (IoT)                 |     |                |   |      | All_Local_IP |        |
-| 30 | IoT-shelly'                 |  X  |   X            | X | E&R <br/> HA_servers: UDP, PortGr=Shelly(5683) <br/>HA_servers:PortGr=MQTT(1883) | Any-Any||
+| 30 | IoT-shelly                  |  X  |   X            | X | E&R <br/> HA_servers: UDP, PortGr=Shelly(5683) <br/>HA_servers:PortGr=MQTT(1883) | Any-Any||
 | 31 | NoT-simicam                 |     |                |Yes | E&R | Any-Any      | manually configured ntp-ip |
 | 32 | NoT-espHome                 |     |   X            |Yes | E&R | Any-Any      |        |
 | 33 | NoT-reolink                 |  X  |                |    | E&R | Any-Any      | IP reservations, IP in Frigate/go2rtc-config|
-| 43 | NoT 'test'                  |  X  |   X            |Yes | E&R <br/> HA server, Shelly | Any-Any | |
+| 43 | NoT 'shelly-test'           |  X  |   X            |Yes | E&R <br/> HA server, Shelly | Any-Any | |
 
