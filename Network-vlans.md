@@ -25,7 +25,7 @@ E&R=EstablishedAndRelated
 | 11 | Kidz                        |  X  |   X            | X |      |              |        |
 |    |                             |     |                |   |      |              |        |
 | 20 | IoT 'general'               |  X? |   X   ??       |   | E&R  | All_Local_IP |        |
-| 21 | IoT-sonos                   |     |   X            |   | E&R <br/> HA_servers: TCP, PortGr=IoT-sonos(1440,1443,4444) | All_Local_IP | Sonos-app work only in this vlan!
+| 21 | IoT-sonos                   |     |   X            |   | E&R <br/> HA_servers: TCP, SonosPorts(1440,1443,4444) | All_Local_IP | Sonos-app work only in this vlan!
 | 22 | IoT-gCast                   |     |   X            |   | E&R  | All_Local_IP |        |
 | 29 | guest (IoT)                 |     |                |   |      | All_Local_IP |        |
 | 30 | IoT-shelly'                 |  X  |   X            | X | E&R <br/> HA_servers: UDP, PortGr=Shelly(5683) <br/>HA_servers:PortGr=MQTT(1883) | Any-Any||
