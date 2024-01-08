@@ -23,7 +23,7 @@ E&R=EstablishedAndRelated
 |Default|Gateway, server/HA, switches| X |   X            | X |      |              |        |
 | 10 | Family                      |  X  |   X            | X |      |              | igmp?  |
 | 11 | Kidz                        |  X  |   X            | X |      |              |        |
-|------|---------------------------|-----|----------------|---|------|--------------|--------|
+|    |                             |     |                |   |      |              |        |
 | 20 | IoT 'general'               |  X? |   X   ??       |   | E&R  | All_Local_IP |        |
 | 21 | IoT-sonos                   |     |   X            |   | E&R <br/> HA_servers: TCP, PortGr=IoT-sonos(1440,1443,4444) | All_Local_IP | Sonos-app work only in this vlan!
 | 22 | IoT-gCast                   |     |   X            |   | E&R  | All_Local_IP |        |
