@@ -31,5 +31,5 @@ E&R=EstablishedAndRelated
 | 31 | NoT-simicam                 |     |                |Yes | E&R | Any-Any| manually configured ntp-ip |
 | 32 | NoT-espHome                 |     |   X            |Yes | E&R | Any-Any| |
 | 33 | NoT-reolink                 |  X  |                |    | E&R | Any-Any| IP reservations, IP in Frigate/go2rtc-config|
-| 43 | NoT 'test'                  |  X  |   X            |Yes | E&R <br/> HA server, Shelly||
+| 43 | NoT 'test'                  |  X  |   X            |Yes | E&R <br/> HA server, Shelly | Any-Any | |
 
