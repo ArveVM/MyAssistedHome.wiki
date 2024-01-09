@@ -28,6 +28,7 @@ General rules:
 | 20 | IoT 'general'               |  X? |   X   ??       |   | E&R  | All_Local_IP |        |
 | 21 | IoT-sonos                   |     |   X            |   | E&R <br/> HA_servers: TCP, SonosPorts(1440,1443,4444) | All_Local_IP | Sonos-app work only in this vlan!
 | 22 | IoT-gCast                   |     |   X            |   | E&R <br/> Nesthub to HA,<br/> - lots of ports | All_Local_IP |        |
+| 23 | IoT-dLink   (NoT?)          |  X  |                |   | E&R  | Any-Any |        |
 | 29 | guest (IoT)                 |     |                |   |      | All_Local_IP |        |
 | 30 | IoT-shelly                  |  X  |   X            | X | E&R <br/> HA_servers: UDP, PortGr=Shelly(5683) <br/>HA_servers:PortGr=MQTT(1883) | Any-Any||
 | 31 | NoT-simicam                 |     |                |Yes | E&R | Any-Any      | manually configured ntp-ip |
