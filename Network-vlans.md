@@ -38,7 +38,9 @@ General rules:
 
 ## Shelly
 IP's for fw-update, added to group ShellyCloudFW update
-ShellyPlugS 23.251.142.183
+
+Gen1 - ShellyPlugS 23.251.142.183 
+Gen2 - Shelly+1    34.79.102.148
 
 
 ## Thanks - support
