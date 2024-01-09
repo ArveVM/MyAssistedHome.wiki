@@ -36,6 +36,10 @@ General rules:
 | 43 | NoT 'shelly-test'           |  X  |   X            |Yes | E&R <br/> HA server, Shelly | Any-Any | |
 
 
+## Shelly
+IP's for fw-update, added to group ShellyCloudFW update
+ShellyPlugS 23.251.142.183
+
 
 ## Thanks - support
 - KennethM - personal support-  knowledge-transfer  :)
