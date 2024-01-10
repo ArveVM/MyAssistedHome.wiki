@@ -17,24 +17,26 @@ General rules:
 - if NTP then 192.168.2.141 
 - if DNS then allow-rule for range to dns-server/port 
 - E&R=EstablishedAndRelated 
+- all internal ranges start with 192.168.
 
  
-|VlanID|Description/ <br />purpose | DNS | Multi-<br/>cast|NTP|Allow | Deny         |Comment |
-|------|---------------------------|-----|----------------|---|------|--------------|--------|
-|Default|Gateway, server/HA, switches| X |   X            | X |      |              |        |
-| 10 | Family                      |  X  |   X            | X |      |              | igmp?  |
-| 11 | Kidz                        |  X  |   X            | X |      |              |        |
-|    |                             |     |                |   |      |              |        |
-| 20 | IoT 'general'               |  X? |   X   ??       |   | E&R  | All_Local_IP |        |
-| 21 | IoT-sonos                   |     |   X            |   | E&R <br/> HA_servers: TCP, SonosPorts(1440,1443,4444) | All_Local_IP | Sonos-app work only in this vlan!
-| 22 | IoT-gCast                   |     |   X            |   | E&R <br/> Nesthub to HA,<br/> - lots of ports | All_Local_IP |        |
-| 23 | IoT-dLink   (NoT?)          |  X  |                |   | E&R  | Any-Any |        |
-| 29 | guest (IoT)                 |     |                |   |      | All_Local_IP |        |
-| 30 | IoT-shelly                  |  X  |   X            | X | E&R <br/> HA_servers: UDP, PortGr=Shelly(5683) <br/>HA_servers:PortGr=MQTT(1883) | Any-Any||
-| 31 | NoT-simicam                 |     |                |Yes | E&R | Any-Any      | manually configured ntp-ip |
-| 32 | NoT-espHome                 |     |   X            |Yes | E&R | Any-Any      |        |
-| 33 | NoT-reolink                 |  X  |                |    | E&R | Any-Any      | IP reservations, IP in Frigate/go2rtc-config|
-| 43 | NoT 'shelly-test'           |  X  |   X            |Yes | E&R <br/> HA server, Shelly | Any-Any | |
+|Vlan|Range|Description/ <br />purpose | DNS | Multi-<br/>cast|NTP|Allow | Deny         |Comment |
+|----|-----|---------------------------|-----|----------------|---|------|--------------|--------|
+|Default|2.0/24|Gateway, server/HA, switches| X |   X            | X |      |              |        |
+|  4 | 4.0/24| VPN L2TP                |  X  |   X            | X |      |              | igmp?  |
+| 10 |10.0/24| Clients-non-filtered    |  X  |   X            | X |      |              | igmp?  |
+| 11 |11.0/24| Kidz                    |  X  |   X            | X |      |              |        |
+|    |       |                         |     |                |   |      |              |        |
+| 20 |20.0/24| IoT 'general'           |  X? |   X   ??       |   | E&R  | All_Local_IP |        |
+| 21 |21.0/24| IoT-sonos               |     |   X            |   | E&R <br/> HA_servers: TCP, SonosPorts(1440,1443,4444) | All_Local_IP | Sonos-app work only in this vlan!
+| 22 |22.0/24| IoT-gCast               |     |   X            |   | E&R <br/> Nesthub to HA,<br/> - lots of ports | All_Local_IP |        |
+| 23 |23.0/24| IoT-dLink   (NoT?)      |  X  |                |   | E&R  | Any-Any |        |
+| 29 |29.0/24| guest (IoT)             |     |                |   |      | All_Local_IP |        |
+| 30 |30.0/24| IoT-shelly              |  X  |   X            | X | E&R <br/> HA_servers: UDP, PortGr=Shelly(5683) <br/>HA_servers:PortGr=MQTT(1883) | Any-Any||
+| 31 |31.0/24| NoT-simicam             |     |                |Yes | E&R | Any-Any      | manually configured ntp-ip |
+| 32 |32.0/24| NoT-espHome             |     |   X            |Yes | E&R | Any-Any      |        |
+| 33 |33.0/24| NoT-reolink             |  X  |                |    | E&R | Any-Any      | IP reservations, IP in Frigate/go2rtc-config|
+| 43 |43.0/24| TestSubnet              |  X  |   X            |Yes | E&R <br/> HA server, Shelly | Any-Any | |
 
 
 ## Shelly
