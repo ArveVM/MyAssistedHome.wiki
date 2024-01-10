@@ -25,8 +25,9 @@ General rules:
 |Vlan|Range|Description/<br/>purpose   |IA|DNS|MC|NTP|Allow   | Deny         |Comment |
 |----|-----|---------------------------|--|---|--|---|--------|--------------|--------|
 |Default|2.0/24|GW, server/HA, switches|  |   | X| X | AnyAny | AnyAny       |        |
-|  4 | 4.0/24| VPN L2TP                |  |   |  |   |        |              |        |
-| 10 |10.0/24| Parents                 |  |   | X| X | AnyAny | AnyAny       |        |
+| n/a| 4.0/24| VPN L2TP                |  |   |  |   |        |              |        |
+| n/a| 5.0/24| Wireguard VPN           |  |   |  |   |        |              |        |
+| 10 |10.0/24| Trusted                 |  |   | X| X | AnyAny | AnyAny       |        |
 | 11 |11.0/24| Kids                    | X| X | X| X | E&R    |              |        |
 |    |       |                         |  |      |   |        |              |        |
 | 20 |20.0/24| IoT 'general'           | X| X |  |   | E&R  | All_Local_IP |        |
