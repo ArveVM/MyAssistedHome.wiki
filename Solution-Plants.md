@@ -18,6 +18,7 @@ Install Sensor/integrations
   - Plant-01 = "Rubber plant"
   - Plant-02 = "Avokado"
   - Plant-03 = "Arroid Palm"
+  - Plant-04 = "Solveig"
 
 Combine sensors to plant
 - add integration Plant Monitor,, add name of plant and choose the sensors from the MiFlora (and possible a humidity-sensor from the room)
