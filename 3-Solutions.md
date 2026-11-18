@@ -23,6 +23,7 @@ Read more about solution in:
 - [[Solution Guest wifi code presentation]] - Present guest-wifi logon/QR
 - [[Solution Team Tracker]] - Favourite sport-team information
 - [[Solution Battery‐status]] - Sorted overview of sensor's battery-status
+- [[Solution-Coffeemaker]] - Button turns on 'dumb' coffeemaker, timer turns it off (draft)
 - Whole house:
   - [[Solution-House-Lights]]
   - All heaters 
