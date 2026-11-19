@@ -24,6 +24,7 @@ Read more about solution in:
 - [[Solution Team Tracker]] - Favourite sport-team information
 - [[Solution Battery‐status]] - Sorted overview of sensor's battery-status
 - [[Solution-Coffeemaker]] - Button turns on 'dumb' coffeemaker, timer turns it off (draft)
+- [[Solution-Notify]] - Send messages to speakers (one/floor) and phones (parents/kids/family) (testing)
 - Whole house:
   - [[Solution-House-Lights]]
   - All heaters 
